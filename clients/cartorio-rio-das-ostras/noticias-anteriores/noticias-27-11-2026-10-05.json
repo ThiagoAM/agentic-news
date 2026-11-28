@@ -1,0 +1,89 @@
+{
+  "data-busca": "2026-11-27T10:05:17-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio das Ostras atualiza cadastro imobiliário em Cidade Beira-Mar",
+      "descricao": "Equipes municipais seguem visitando imóveis até 5 de dezembro para atualizar informações territoriais e cadastrais. A prefeitura informa que a nova base geográfica apoiará o planejamento urbano e a integração de dados sobre infraestrutura, habitação e serviços.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-realiza-atualizacao-cadastral-dos-imoveis/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Agendamentos de Arquitetura e Saneamento passam a ser digitais",
+      "descricao": "Rio das Ostras ampliou pelo aplicativo Colab o agendamento de atendimentos de Arquitetura e Saneamento; os serviços registraram 160 solicitações nos primeiros 30 dias. O canal permite solicitar vistoria de obras e acompanhar a confirmação sem comparecer presencialmente apenas para marcar o atendimento.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/municipio-amplia-agendamentos-digitais-de-servicos-de-arquitetura-e-saneamento/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Prefeitura inicia desassoreamento na Boca da Barra",
+      "descricao": "A operação municipal, autorizada pelo Inea, remove sedimentos na foz do rio das Ostras para melhorar a drenagem e reduzir riscos de alagamento. A intervenção também busca facilitar a navegação e beneficiar localidades como Âncora, Nova Cidade e Liberdade.",
+      "data_publicacao": "2026-11-25T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/prefeitura-realiza-desassoreamento-na-boca-da-barra/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "TJRJ institui biometria neonatal em unidades interligadas",
+      "descricao": "Provimento da Corregedoria do Tribunal de Justiça do Rio de Janeiro cria parâmetros para coleta biométrica em unidades de saúde integradas ao registro civil. A norma busca tornar a identificação mais segura e proteger dados sensíveis conforme a legislação de proteção de dados.",
+      "data_publicacao": "2026-11-17T00:00:00-03:00",
+      "url": "https://www.tjrj.jus.br/documents/d/cgj/provimento-90-cgj-pdf",
+      "fonte": "TJRJ / Corregedoria-Geral da Justiça"
+    },
+    {
+      "titulo": "Cartório informa desconto na primeira compra residencial pelo SFH",
+      "descricao": "Orientação publicada por registro imobiliário da capital fluminense detalha a redução de 50% nos emolumentos para a primeira aquisição residencial financiada pelo SFH, observados os requisitos legais. O material relaciona a regra ao Aviso CGJ 498/2026 e explica documentos e critérios de comprovação.",
+      "data_publicacao": "2026-11-17T00:00:00-03:00",
+      "url": "https://3ri-rj.com.br/wp-content/uploads/2026/11/quadro_descontos_imoveis-13.pdf",
+      "fonte": "3º Registro de Imóveis do Rio de Janeiro / TJRJ"
+    },
+    {
+      "titulo": "TJRJ esclarece cobrança de emolumentos em atos de registro imobiliário",
+      "descricao": "Aviso da Corregedoria fluminense relaciona emolumentos de determinados atos de registro de imóveis aos itens específicos da tabela estadual vigente. A publicação foi divulgada em boletim oficial do tribunal e corrige a referência aplicável às serventias extrajudiciais.",
+      "data_publicacao": "2026-11-18T00:00:00-03:00",
+      "url": "https://emerj.tjrj.jus.br/files/pages/paginas/biblioteca_videoteca/boletimdosatosoficiais/2026/atos-oficiais-do-PJERJ-18-11-2026.pdf",
+      "fonte": "TJRJ / EMERJ"
+    },
+    {
+      "titulo": "CNJ publica regra para cessão de créditos de precatórios",
+      "descricao": "A Resolução CNJ 705/2026 disciplina a cessão de créditos de precatórios e estabelece procedimentos relacionados à formalização notarial. O CNB/CF publicou a atualização normativa em 19 de novembro.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Jornada Notarial orienta sobre segurança em transações imobiliárias",
+      "descricao": "A mobilização nacional realizada em 7 de novembro levou aos cidadãos orientações sobre escritura pública, documentos e regularização para compra e venda de imóveis. O CNB/CF apresentou ainda a Conta Notarial e seu uso condicionado às instruções das partes.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNB/SP analisa limites territoriais dos atos notariais eletrônicos",
+      "descricao": "Artigo técnico publicado pelo CNB/SP sustenta que a realização eletrônica não elimina os limites territoriais da delegação notarial. A análise reúne regras legais e decisões recentes do CNJ relacionadas ao e-Notariado.",
+      "data_publicacao": "2026-11-13T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/13/artigo-fundamentos-da-competencia-notarial-nos-atos-eletronicos-por-fernando-blasco/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "STJ pode levar discussão de seguro habitacional à mediação",
+      "descricao": "A Corte Especial avalia encaminhar à mediação a controvérsia sobre prescrição de indenização por danos estruturais em imóveis financiados pelo SFH. A discussão pode influenciar mutuários e seguradoras em processos de cobertura habitacional.",
+      "data_publicacao": "2026-11-07T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-07/stj-avalia-mediacao-para-resolver-tese-da-prescricao-do-seguro-habitacional/",
+      "fonte": "ConJur / reprodução OAB Guaçuí"
+    },
+    {
+      "titulo": "STJ discute taxa de fruição de lote não edificado",
+      "descricao": "A Terceira Turma admitiu retenção de taxa de fruição após a entrega da posse de lote não edificado, mesmo quando não houve exploração econômica. A controvérsia entre turmas deverá ser uniformizada em recurso repetitivo.",
+      "data_publicacao": "2026-11-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-23/taxa-de-fruicao-por-lote-nao-edificado-nao-exige-exploracao-do-imovel/",
+      "fonte": "ConJur / reprodução Baqueiro Feitosa & Jatahy"
+    },
+    {
+      "titulo": "STJ afasta usucapião de imóvel inundado por hidrelétrica",
+      "descricao": "A Terceira Turma do STJ considerou que área inundada para reservatório de usina passa ao domínio público da União e não pode ser adquirida por usucapião. A conclusão decorre da destinação pública do imóvel, ainda que a matrícula mantenha titular particular.",
+      "data_publicacao": "2026-11-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-23/nao-cabe-usucapiao-de-imovel-inundado-por-hidreletrica-diz-stj/",
+      "fonte": "ConJur / reprodução Horizonte Jurídico"
+    }
+  ]
+}
