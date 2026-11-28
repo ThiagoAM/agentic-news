@@ -1,89 +1,82 @@
 {
-  "data-busca": "2026-11-27T10:05:17-03:00",
+  "data-busca": "2026-11-28T10:02:37-03:00",
   "noticias": [
     {
-      "titulo": "Justiça estadual pode julgar impasse sobre imóvel adjudicado",
-      "descricao": "A Segunda Turma do STJ reconheceu que cabe à Justiça comum estadual examinar disputa sobre imóvel ocupado pelo poder público, mesmo após transferência determinada em execução trabalhista. O processo deverá avaliar a posse, o domínio e eventual indenização por desapropriação indireta.",
-      "data_publicacao": "2026-11-26T00:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/justica-estadual-pode-julgar-impasse-sobre-imovel-adjudicado",
-      "fonte": "Registro de Imóveis do Brasil / STJ"
+      "titulo": "STJ afasta responsabilidade de banco que apenas financia obra com entrega atrasada",
+      "descricao": "A Segunda Seção do STJ concluiu que o banco que atua somente como financiador de uma incorporação não responde pelo atraso da obra. A fiscalização para liberar parcelas do crédito, por si só, não transfere ao agente financeiro as obrigações de construir e entregar o imóvel.",
+      "data_publicacao": "2026-11-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-01/stj-nega-responsabilidade-do-banco-por-atraso-nas-obras-do-imovel/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Minha Casa, Minha Vida alcança participação recorde nos lançamentos",
-      "descricao": "No terceiro trimestre, o programa respondeu por 58,6% dos lançamentos residenciais verticais, maior participação desde sua criação, segundo indicadores da CBIC. A pesquisa também registrou crescimento anual de lançamentos e vendas associados ao programa, embora o estoque habitacional tenha permanecido elevado.",
-      "data_publicacao": "2026-11-26T00:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-alavanca-mercado-em-2026",
-      "fonte": "Registro de Imóveis do Brasil / CBIC"
+      "titulo": "Usucapião tabular: a visão de Ebert Vianna Chamoun",
+      "descricao": "Artigo da ConJur recupera a proposta de Ebert Vianna Chamoun para a aquisição em prazo reduzido quando o comprador confiou em registro depois cancelado. O texto examina a exigência de aquisição onerosa, posse e uso do imóvel para moradia ou investimento.",
+      "data_publicacao": "2026-11-02T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-02/usucapiao-tabular-a-visao-de-ebert-vianna-chamoun/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "CNJ publica regra para cessão de créditos de precatórios",
-      "descricao": "A Resolução CNJ 705/2026 disciplina a cessão de créditos de precatórios e estabelece regras para a atuação notarial nesses atos. A medida foi divulgada pelo CNB/CF em 19 de novembro e trata da formalização de negócios patrimoniais sujeitos à regulamentação nacional.",
-      "data_publicacao": "2026-11-19T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "CNJ define prazos para segurança digital em cartórios",
-      "descricao": "A Corregedoria Nacional de Justiça estabeleceu prazos progressivos para que serventias extrajudiciais implementem padrões mínimos de segurança digital. As medidas buscam proteger acervos e a continuidade dos serviços notariais e registrais.",
-      "data_publicacao": "2026-11-18T00:00:00-03:00",
-      "url": "https://www.cnj.jus.br/cnj-estabelece-prazos-para-cartorios-adotarem-padroes-minimos-de-seguranca-digital/",
-      "fonte": "Conselho Nacional de Justiça"
-    },
-    {
-      "titulo": "Notariado debate competência territorial dos atos eletrônicos",
-      "descricao": "Artigo publicado pelo CNB/SP analisa como os limites territoriais das delegações notariais se aplicam aos atos eletrônicos. O texto relaciona as regras da Lei 8.935/1994 e do Código Nacional de Normas às decisões recentes do CNJ sobre o e-Notariado.",
-      "data_publicacao": "2026-11-13T00:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/11/13/artigo-fundamentos-da-competencia-notarial-nos-atos-eletronicos-por-fernando-blasco/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "Jornada Notarial orienta população sobre negócios imobiliários",
-      "descricao": "A edição nacional da Jornada Notarial realizada em 7 de novembro ofereceu orientações sobre documentação, escritura pública e regularização antes da compra e venda de imóveis. O CNB/CF também apresentou a Conta Notarial como mecanismo para condicionar a liberação de valores às condições acordadas.",
+      "titulo": "Jornada Notarial 2026 orienta população sobre negócios imobiliários",
+      "descricao": "A mobilização do CNB/CF levou orientação gratuita sobre compra e venda, escrituras e regularização imobiliária a cidades de diferentes regiões. A edição também apresentou a Conta Notarial e seu simulador educativo para explicar a liberação de valores conforme condições pactuadas.",
       "data_publicacao": "2026-11-10T00:00:00-03:00",
       "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
       "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "STJ considera indevida taxa de lazer cobrada só de inquilinos",
-      "descricao": "A Quarta Turma entendeu que condomínio não pode cobrar taxa geral de lazer exclusivamente de locatários ou outros ocupantes sem demonstrar aumento específico das despesas. O informativo destaca que o direito de uso das áreas comuns acompanha a utilização da unidade imobiliária.",
-      "data_publicacao": "2026-11-03T00:00:00-03:00",
-      "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022699",
-      "fonte": "Superior Tribunal de Justiça"
+      "titulo": "Financiamentos imobiliários via Caixa crescem no terceiro trimestre",
+      "descricao": "Os financiamentos imobiliários concedidos pela Caixa cresceram 7,6% no terceiro trimestre, segundo os dados divulgados pelo banco e reunidos pelo Registro de Imóveis do Brasil. A publicação também registra que a instituição não descartou uma elevação dos juros.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/financiamentos-imobiliarios-via-caixa-crescem-no-terceiro-tri",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "STJ afasta usucapião de imóvel inundado por hidrelétrica",
-      "descricao": "A Terceira Turma decidiu que a área permanentemente inundada para formar reservatório de usina hidrelétrica se torna bem público da União e não pode ser adquirida por usucapião. O tribunal afirmou que essa transferência de domínio decorre da afetação pública, ainda que o registro imobiliário continue em nome particular.",
+      "titulo": "TRF-1 limita preferência de coproprietário ao momento da arrematação",
+      "descricao": "A 7ª Turma do TRF-1 decidiu que o coproprietário de imóvel penhorado deve exercer sua preferência durante a arrematação, em igualdade com os demais interessados. No caso, o tribunal afastou o pedido para adjudicar o bem antes do leilão por falta de previsão legal.",
+      "data_publicacao": "2026-11-13T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-13/coproprietario-de-imovel-deve-exercer-preferencia-na-arrematacao/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "CNB/CF lança Prêmio de Inovação Notarial 2026",
+      "descricao": "O CNB/CF abriu chamada para que tabeliães, substitutos e escreventes proponham melhorias para plataformas digitais do notariado. As propostas selecionadas poderão ser apresentadas durante o Congresso Notarial Brasileiro, em dezembro.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Vício estrutural em imóvel leva à rescisão de locação por culpa do locador",
+      "descricao": "Em ação de despejo, a locatária comprovou pagamentos e apontou infiltrações e outros defeitos não reparados. A juíza rescindiu o contrato por culpa da locadora e determinou devolução da caução e pagamento da multa contratual.",
       "data_publicacao": "2026-11-17T00:00:00-03:00",
-      "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022791",
-      "fonte": "Superior Tribunal de Justiça"
+      "url": "https://conjur.com.br/2026-nov-17/vicio-estrutural-em-imovel-rescinde-contrato-por-culpa-do-locador/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Partilha desigual não anula testamento, aponta decisão",
-      "descricao": "Decisão divulgada pelo ConJur manteve a validade de testamento que destinava imóveis em proporções diferentes aos filhos. Eventual invasão da legítima deve ser apurada no inventário e pode levar à redução do excesso, sem anulação automática do ato.",
-      "data_publicacao": "2026-11-23T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-23/partilha-desigual-entre-herdeiros-nao-gera-nulidade-do-testamento/",
-      "fonte": "ConJur / reprodução CNB-SP"
+      "titulo": "CARF mantém proprietário como contribuinte do ITR de terreno ocupado",
+      "descricao": "A Câmara Superior do CARF manteve a cobrança de ITR do titular que declarou e pagou o tributo mesmo com a área ocupada. A análise discute a relação entre titularidade, posse e a conduta fiscal do proprietário diante da ocupação.",
+      "data_publicacao": "2026-11-18T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-18/sexto-aniversario-na-conjur-itr-em-terrenos-ocupados/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "STJ discute taxa de fruição de lote não edificado",
-      "descricao": "A Terceira Turma manteve a possibilidade de retenção de taxa de fruição após a posse de lote não edificado, mesmo sem prova de exploração econômica. O tema continua sujeito a divergência entre turmas e será resolvido em recurso repetitivo.",
-      "data_publicacao": "2026-11-23T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-23/taxa-de-fruicao-por-lote-nao-edificado-nao-exige-exploracao-do-imovel/",
-      "fonte": "ConJur / reprodução Baqueiro Feitosa & Jatahy"
+      "titulo": "CNJ publica Resolução 705/2026 sobre cessão de créditos de precatórios",
+      "descricao": "A resolução publicada pelo CNJ regulamenta a cessão de créditos de precatórios e foi divulgada pelo CNB/CF com acesso ao texto integral do ato. A norma apresenta regras para a forma dos instrumentos e seus efeitos perante tribunais e entidades devedoras.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
+      "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "STJ pode levar seguro habitacional à mediação",
-      "descricao": "A Corte Especial do STJ avalia encaminhar à mediação a discussão sobre o início do prazo prescricional para pedir indenização de seguro habitacional do SFH por danos estruturais. A tese pode afetar mutuários e seguradoras em processos sobre imóveis financiados.",
-      "data_publicacao": "2026-11-07T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-07/stj-avalia-mediacao-para-resolver-tese-da-prescricao-do-seguro-habitacional/",
-      "fonte": "ConJur / reprodução OAB Guaçuí"
+      "titulo": "STJ afasta usucapião de área permanentemente inundada por hidrelétrica",
+      "descricao": "A 3ª Turma do STJ rejeitou pedido de usucapião de área submersa utilizada para geração de energia, por considerá-la bem público da União. A empresa recorrente reivindicava terreno de mais de 10 mil hectares ligado à usina de Lajeado, no Tocantins.",
+      "data_publicacao": "2026-11-25T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/imovel-inundado-por-hidreletrica-nao-pode-ser-usucapido",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "CNJ e STJ firmam cooperação para ampliar dados processuais",
-      "descricao": "O acordo de cooperação técnica prevê acesso do STJ a dados processuais armazenados pelo CNJ para apoiar a identificação de questões federais relevantes e a formação de precedentes. A iniciativa aproxima as bases estruturadas dos tribunais e pode orientar a uniformização da interpretação da lei federal.",
-      "data_publicacao": "2026-11-05T00:00:00-03:00",
-      "url": "https://www.cnj.jus.br/cnj-e-stj-firmam-acordo-para-ampliar-acesso-a-dados-processuais-e-fortalecer-precedentes/",
-      "fonte": "Conselho Nacional de Justiça"
+      "titulo": "Minha Casa, Minha Vida alcança participação recorde nos lançamentos",
+      "descricao": "No terceiro trimestre de 2026, o programa respondeu por 58,6% dos lançamentos residenciais verticais, de acordo com indicadores da CBIC reproduzidos pelo Registro de Imóveis do Brasil. As vendas ligadas ao programa também cresceram na comparação anual.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-alavanca-mercado-em-2026",
+      "fonte": "Registro de Imóveis do Brasil"
     }
   ]
 }
