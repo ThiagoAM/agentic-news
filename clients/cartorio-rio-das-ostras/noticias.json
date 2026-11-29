@@ -1,88 +1,81 @@
 {
-  "data-busca": "2026-11-28T10:02:37-03:00",
+  "data-busca": "2026-11-29T10:02:47-03:00",
   "noticias": [
     {
-      "titulo": "Prefeitura movimenta equipes para manutenção de ruas em Rio das Ostras",
-      "descricao": "Serviços de nivelamento, patrolamento e recuperação asfáltica atenderam bairros como Nova Cidade, Enseada das Gaivotas, Âncora e Cantagalo. A Prefeitura informou que os trabalhos seguem em diferentes vias do município.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=14992",
-      "fonte": "Portal Rio das Ostras"
+      "titulo": "Rio das Ostras intensifica serviços de limpeza urbana em diversos bairros",
+      "descricao": "Equipes municipais realizaram roçada, recolhimento de galhadas e limpeza de espaços públicos em várias localidades, entre elas Nova Cidade, Centro, Recanto e Jardim Campomar. A Prefeitura informou que os trabalhos fazem parte da manutenção urbana contínua.",
+      "data_publicacao": "2026-11-27T14:55:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-intensifica-servicos-de-limpeza-urbana/",
+      "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Rio das Ostras articula apoio ao artesanato no Âncora",
-      "descricao": "A Coordenação de Desenvolvimento Econômico se reuniu com artesãs da comunidade para discutir formação profissional e novas oportunidades de comercialização. O grupo local reúne 11 artesãs e conta com espaço de atendimento na Rua das Papoulas.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=14990",
-      "fonte": "Portal Rio das Ostras"
+      "titulo": "Atualização cadastral de imóveis segue em Cidade Beira-Mar",
+      "descricao": "Equipes técnicas continuam visitando imóveis da localidade até 5 de dezembro para atualizar a base territorial municipal. O procedimento inclui coleta de informações cadastrais e levantamento das áreas construídas; a Prefeitura orienta moradores sobre os documentos a apresentar e como confirmar a identificação dos agentes.",
+      "data_publicacao": "2026-11-26T10:49:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-realiza-atualizacao-cadastral-dos-imoveis/",
+      "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "SAAE realiza drenagem e desassoreamento em Rio das Ostras",
-      "descricao": "O SAAE atuou em bairros do município com limpeza de redes, recomposição de vias e intervenções para reduzir acúmulos de água. Em parceria com o Inea, também iniciou a limpeza e o desassoreamento da foz do rio das Ostras, em Boca da Barra.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/Noticias.php?noticia=14988",
-      "fonte": "Portal Rio das Ostras"
+      "titulo": "SAAE realiza intervenções de drenagem e desassoreamento em Rio das Ostras",
+      "descricao": "O serviço municipal executou ações em bairros como Nova Cidade, Nova Aliança, Santa Helena, Costazul e Jardim Mariléa, incluindo limpeza de redes e valas. Em parceria com o Inea, também começou o desassoreamento da foz do rio das Ostras, em Boca da Barra, com foco na prevenção de alagamentos.",
+      "data_publicacao": "2026-11-27T14:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/saae-realiza-servicos-de-drenagem-e-desassoreamento-em-rio-das-ostras/",
+      "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Rio das Ostras intensifica serviços de limpeza urbana",
-      "descricao": "Equipes municipais fizeram roçada, recolhimento de galhadas e limpeza de espaços públicos em diversas localidades. A ação foi apresentada como parte da manutenção urbana contínua da cidade.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/Noticias.php?noticia=14989",
-      "fonte": "Portal Rio das Ostras"
+      "titulo": "Niterói inaugura primeira Unidade Básica de Saúde em Icaraí",
+      "descricao": "A nova UBS de Icaraí terá capacidade prevista para 800 a mil consultas médicas e de enfermagem e de mil a 1.200 doses de vacinas por mês. O atendimento será aberto a moradores de todas as idades, com atenção especial a pessoas idosas e pacientes com doenças crônicas.",
+      "data_publicacao": "2026-11-23T00:00:00-03:00",
+      "url": "https://saude.niteroi.rj.gov.br/prefeitura-inaugura-1a-unidade-basica-de-saude-de-icarai/",
+      "fonte": "Secretaria Municipal de Saúde de Niterói"
     },
     {
-      "titulo": "Turismo do Rio de Janeiro soma mais de 26 mil empregos formais desde 2023",
-      "descricao": "Dados do Ministério do Turismo apontam que o estado chegou a 281.651 vínculos formais em atividades turísticas em setembro de 2026, alta de 10,5% em três anos. O crescimento acrescentou 26.660 empregos ao setor fluminense.",
-      "data_publicacao": "2026-11-06T00:00:00-03:00",
-      "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/turismo-do-rio-de-janeiro-soma-mais-de-26-mil-empregos-formais-adicionais-desde-2023",
-      "fonte": "Ministério do Turismo"
+      "titulo": "Lei de Niterói autoriza apoio financeiro a instituições de reabilitação pelo SUS",
+      "descricao": "O município sancionou lei que permite complementar o custeio de instituições sem fins lucrativos que oferecem serviços de reabilitação pelo SUS. A rede atende mais de cinco mil pessoas e recebe pacientes de 92 municípios do estado do Rio de Janeiro.",
+      "data_publicacao": "2026-11-09T00:00:00-03:00",
+      "url": "https://saude.niteroi.rj.gov.br/saude-amplia-apoio-a-instituicoes-de-reabilitacao/",
+      "fonte": "Secretaria Municipal de Saúde de Niterói"
     },
     {
-      "titulo": "Turismo na cidade do Rio movimenta R$ 28,4 bilhões até outubro",
-      "descricao": "A cidade recebeu 10,7 milhões de visitantes entre janeiro e outubro, 7,8% acima do mesmo período de 2025. Levantamento divulgado pela Riotur estima que o setor movimentou R$ 28,4 bilhões e alcançou comércio, hotelaria, transportes e serviços.",
-      "data_publicacao": "2026-11-16T00:00:00-03:00",
-      "url": "https://riotur.rio/editorial/turismo-rio-movimentacao-economica-2026/",
-      "fonte": "Riotur"
-    },
-    {
-      "titulo": "STJ afasta responsabilidade de banco que apenas financia obra com entrega atrasada",
-      "descricao": "A Segunda Seção do STJ concluiu que o banco que atua somente como financiador de uma incorporação não responde pelo atraso da obra. A fiscalização para liberar parcelas do crédito, por si só, não transfere ao agente financeiro as obrigações de construir e entregar o imóvel.",
-      "data_publicacao": "2026-11-01T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-01/stj-nega-responsabilidade-do-banco-por-atraso-nas-obras-do-imovel/",
+      "titulo": "Artigo analisa limites da imunidade do ITBI após decisão do STF",
+      "descricao": "Artigo publicado no ConJur examina o alcance da decisão do Supremo sobre a imunidade do ITBI na integralização de imóveis ao capital de empresas do setor imobiliário. Os autores discutem pontos ainda abertos, como valores destinados à reserva de capital, diferença entre valor venal e integralizado e eventual modulação dos efeitos.",
+      "data_publicacao": "2026-11-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-23/stf-amplia-imunidade-do-itbi-mas-questoes-relevantes-seguem-em-aberto/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "TRF-1 limita preferência de coproprietário ao momento da arrematação",
-      "descricao": "A 7ª Turma do TRF-1 decidiu que o coproprietário de imóvel penhorado deve exercer sua preferência durante a arrematação, em igualdade com os demais interessados. No caso, o tribunal afastou o pedido para adjudicar o bem antes do leilão por falta de previsão legal.",
-      "data_publicacao": "2026-11-13T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-13/coproprietario-de-imovel-deve-exercer-preferencia-na-arrematacao/",
+      "titulo": "STJ considera válida notificação eletrônica para comprovar mora em alienação fiduciária",
+      "descricao": "A Segunda Seção do STJ reafirmou que o envio de notificação extrajudicial ao endereço eletrônico informado pelo devedor pode comprovar a mora, sem exigir prova de leitura. O registro técnico verificável de aceite pelo sistema de destino é necessário, e a tese abrange contratos garantidos por alienação fiduciária.",
+      "data_publicacao": "2026-11-11T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-11/notificacao-por-meio-eletronico-comprova-a-mora-do-devedor-fiduciante/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Vício estrutural em imóvel leva à rescisão de locação por culpa do locador",
-      "descricao": "Em ação de despejo, a locatária comprovou pagamentos e apontou infiltrações e outros defeitos não reparados. A juíza rescindiu o contrato por culpa da locadora e determinou devolução da caução e pagamento da multa contratual.",
-      "data_publicacao": "2026-11-17T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-17/vicio-estrutural-em-imovel-rescinde-contrato-por-culpa-do-locador/",
+      "titulo": "Artigo explica a incidência de IBS e CBS na locação de imóveis",
+      "descricao": "O texto publicado no ConJur aborda a inclusão de locação, cessão onerosa e arrendamento de imóveis no regime de IBS e CBS e a emissão de notas fiscais eletrônicas a partir de dezembro de 2026. Também analisa limites para pessoas físicas, regras de transição para contratos antigos e pontos que ainda exigem atenção de locadores e locatários.",
+      "data_publicacao": "2026-11-11T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-11/aluguel-de-imoveis-com-nota-fiscal-o-que-muda-na-reforma-tributaria/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Jornada Notarial 2026 orienta população sobre negócios imobiliários",
-      "descricao": "A mobilização do CNB/CF levou orientação gratuita sobre compra e venda, escrituras e regularização imobiliária a cidades de diferentes regiões. A edição também apresentou a Conta Notarial e seu simulador educativo para explicar a liberação de valores conforme condições pactuadas.",
+      "titulo": "Jornada Notarial 2026 promoveu orientação sobre transações imobiliárias",
+      "descricao": "A mobilização nacional do CNB/CF levou orientação gratuita sobre compra e venda, escrituras e regularização de imóveis a cidades de diferentes regiões. A programação apresentou a Conta Notarial e recursos do e-Notariado para explicar alternativas de segurança nas negociações.",
       "data_publicacao": "2026-11-10T00:00:00-03:00",
       "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
       "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "CNB/CF lança Prêmio de Inovação Notarial 2026",
-      "descricao": "O CNB/CF abriu chamada para que tabeliães, substitutos e escreventes proponham melhorias para plataformas digitais do notariado. As propostas selecionadas poderão ser apresentadas durante o Congresso Notarial Brasileiro, em dezembro.",
-      "data_publicacao": "2026-11-16T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "titulo": "CNJ publica Resolução 705/2026 sobre cessão de créditos de precatórios",
+      "descricao": "O CNJ publicou resolução que regulamenta instrumentos de cessão de créditos de precatórios e seus efeitos perante tribunais e entidades devedoras. A notícia do CNB/CF disponibiliza o texto integral do ato, editado em 16 de novembro.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
       "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "CNJ publica Resolução 705/2026 sobre cessão de créditos de precatórios",
-      "descricao": "A resolução publicada pelo CNJ regulamenta a cessão de créditos de precatórios e foi divulgada pelo CNB/CF com acesso ao texto integral do ato. A norma apresenta regras para a forma dos instrumentos e seus efeitos perante tribunais e entidades devedoras.",
-      "data_publicacao": "2026-11-19T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
+      "titulo": "Notariado brasileiro apresenta alternativas extrajudiciais na Conferência Nacional da Advocacia",
+      "descricao": "O presidente do CNB/CF integrou painel sobre Justiça Multiportas na 25ª Conferência Nacional da Advocacia Brasileira. A apresentação abordou instrumentos como inventário, usucapião e adjudicação compulsória extrajudiciais, além do e-Not Provas para preservação de evidências digitais.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/",
       "fonte": "Colégio Notarial do Brasil"
     }
   ]
