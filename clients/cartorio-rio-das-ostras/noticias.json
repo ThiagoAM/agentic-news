@@ -1,79 +1,86 @@
 {
-  "data-busca": "2026-11-29T10:02:47-03:00",
+  "data-busca": "2026-11-30T10:02:49-03:00",
   "noticias": [
     {
-      "titulo": "Rio das Ostras intensifica serviços de limpeza urbana em diversos bairros",
-      "descricao": "Equipes municipais realizaram roçada, recolhimento de galhadas e limpeza de espaços públicos em várias localidades, entre elas Nova Cidade, Centro, Recanto e Jardim Campomar. A Prefeitura informou que os trabalhos fazem parte da manutenção urbana contínua.",
-      "data_publicacao": "2026-11-27T14:55:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-intensifica-servicos-de-limpeza-urbana/",
-      "fonte": "Prefeitura de Rio das Ostras"
+      "titulo": "Conferência de desenvolvimento rural e pesca ocorre hoje em Rio das Ostras",
+      "descricao": "A 6ª Conferência Municipal de Desenvolvimento Rural Sustentável e Pesca reúne neste dia pescadores, agricultores e produtores rurais para discutir propostas para o município. O tema desta edição é o associativismo como forma de ampliar a cooperação e valorizar as atividades locais.",
+      "data_publicacao": "2026-11-25T00:00:00-03:00",
+      "url": "https://riodasostras.com.br/eventos/index.php?Evento=3209",
+      "fonte": "Portal Rio das Ostras"
     },
     {
-      "titulo": "Atualização cadastral de imóveis segue em Cidade Beira-Mar",
-      "descricao": "Equipes técnicas continuam visitando imóveis da localidade até 5 de dezembro para atualizar a base territorial municipal. O procedimento inclui coleta de informações cadastrais e levantamento das áreas construídas; a Prefeitura orienta moradores sobre os documentos a apresentar e como confirmar a identificação dos agentes.",
-      "data_publicacao": "2026-11-26T10:49:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-realiza-atualizacao-cadastral-dos-imoveis/",
-      "fonte": "Prefeitura de Rio das Ostras"
+      "titulo": "FROC prorroga inscrições de edital para produção de espetáculos",
+      "descricao": "A Fundação Rio das Ostras de Cultura prorrogou até 5 de dezembro as inscrições para edital de cenários, figurinos e elementos cênicos. O chamamento destina R$ 40 mil a propostas ligadas a três montagens do Centro de Formação Artística municipal.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://riodasostrasemfoco.com.br/froc-prorroga-prazo-de-inscricoes-para-edital-para-producao-de-espetaculos/",
+      "fonte": "Rio das Ostras em Foco"
     },
     {
-      "titulo": "SAAE realiza intervenções de drenagem e desassoreamento em Rio das Ostras",
-      "descricao": "O serviço municipal executou ações em bairros como Nova Cidade, Nova Aliança, Santa Helena, Costazul e Jardim Mariléa, incluindo limpeza de redes e valas. Em parceria com o Inea, também começou o desassoreamento da foz do rio das Ostras, em Boca da Barra, com foco na prevenção de alagamentos.",
-      "data_publicacao": "2026-11-27T14:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/saae-realiza-servicos-de-drenagem-e-desassoreamento-em-rio-das-ostras/",
-      "fonte": "Prefeitura de Rio das Ostras"
+      "titulo": "Rio das Ostras articula apoio ao artesanato no Âncora",
+      "descricao": "A coordenação municipal de Desenvolvimento Econômico conversou com artesãs do Âncora sobre formação e novas oportunidades de comercialização. O grupo local reúne 11 profissionais, e a proposta prevê aproximá-las de gestores, pesquisadores e outros agentes da economia criativa.",
+      "data_publicacao": "2026-11-28T00:00:00-03:00",
+      "url": "https://riodasostrasemfoco.com.br/rio-das-ostras-articula-acoes-de-apoio-ao-artesanato-no-ancora/",
+      "fonte": "Rio das Ostras em Foco"
     },
     {
-      "titulo": "Niterói inaugura primeira Unidade Básica de Saúde em Icaraí",
-      "descricao": "A nova UBS de Icaraí terá capacidade prevista para 800 a mil consultas médicas e de enfermagem e de mil a 1.200 doses de vacinas por mês. O atendimento será aberto a moradores de todas as idades, com atenção especial a pessoas idosas e pacientes com doenças crônicas.",
-      "data_publicacao": "2026-11-23T00:00:00-03:00",
-      "url": "https://saude.niteroi.rj.gov.br/prefeitura-inaugura-1a-unidade-basica-de-saude-de-icarai/",
-      "fonte": "Secretaria Municipal de Saúde de Niterói"
+      "titulo": "Projeto Alma do Samba terá apresentação na Concha Acústica",
+      "descricao": "Rio das Ostras recebe em 3 de dezembro uma edição do projeto Alma do Samba, contemplado pela Política Nacional Aldir Blanc. A programação anunciada reúne artistas nacionais e locais na Concha Acústica da Praça São Pedro.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://riodasostrasemfoco.com.br/rio-das-ostras-recebe-projeto-alma-do-samba/",
+      "fonte": "Rio das Ostras em Foco"
     },
     {
-      "titulo": "Lei de Niterói autoriza apoio financeiro a instituições de reabilitação pelo SUS",
-      "descricao": "O município sancionou lei que permite complementar o custeio de instituições sem fins lucrativos que oferecem serviços de reabilitação pelo SUS. A rede atende mais de cinco mil pessoas e recebe pacientes de 92 municípios do estado do Rio de Janeiro.",
+      "titulo": "Rio de Janeiro supera 2 milhões de turistas internacionais em 2026",
+      "descricao": "O estado recebeu 2.004.519 visitantes estrangeiros entre janeiro e outubro, alta de 11,6% sobre o mesmo intervalo de 2025, segundo a Secretaria de Estado de Turismo. A reportagem também aponta expansão de voos e novas ações de promoção dos destinos fluminenses no exterior.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://odia.ig.com.br/rio-de-janeiro/2026/11/amp/7323883-rio-bate-recorde-de-turistas-internacionais-em-2026.html",
+      "fonte": "O Dia"
+    },
+    {
+      "titulo": "Estado do Rio promove destinos turísticos em mercados europeus",
+      "descricao": "A Setur-RJ e a TurisRio participam de um roadshow por cidades da França e da Itália para ampliar parcerias e a divulgação dos destinos fluminenses. A iniciativa acompanha o crescimento do fluxo internacional e busca fortalecer rotas aéreas e a oferta de viagens ao estado.",
       "data_publicacao": "2026-11-09T00:00:00-03:00",
-      "url": "https://saude.niteroi.rj.gov.br/saude-amplia-apoio-a-instituicoes-de-reabilitacao/",
-      "fonte": "Secretaria Municipal de Saúde de Niterói"
+      "url": "https://odia.ig.com.br/rio-de-janeiro/2026/11/7320621-rio-aposta-no-mercado-europeu-para-impulsionar-turismo.html",
+      "fonte": "O Dia"
     },
     {
-      "titulo": "Artigo analisa limites da imunidade do ITBI após decisão do STF",
-      "descricao": "Artigo publicado no ConJur examina o alcance da decisão do Supremo sobre a imunidade do ITBI na integralização de imóveis ao capital de empresas do setor imobiliário. Os autores discutem pontos ainda abertos, como valores destinados à reserva de capital, diferença entre valor venal e integralizado e eventual modulação dos efeitos.",
-      "data_publicacao": "2026-11-23T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-23/stf-amplia-imunidade-do-itbi-mas-questoes-relevantes-seguem-em-aberto/",
+      "titulo": "STJ define que débitos condominiais anteriores à recuperação são extraconcursais",
+      "descricao": "Em recurso repetitivo, a Segunda Seção do STJ decidiu que cotas condominiais podem ser cobradas no juízo cível mesmo quando anteriores ao pedido de recuperação judicial. A tese considera a natureza propter rem da obrigação e aplica-se nacionalmente, inclusive a processos relacionados ao Rio de Janeiro.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-27/tema-1-391-do-stj-debitos-condominiais-nao-se-submetem-a-recuperacao-judicial/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "STJ considera válida notificação eletrônica para comprovar mora em alienação fiduciária",
-      "descricao": "A Segunda Seção do STJ reafirmou que o envio de notificação extrajudicial ao endereço eletrônico informado pelo devedor pode comprovar a mora, sem exigir prova de leitura. O registro técnico verificável de aceite pelo sistema de destino é necessário, e a tese abrange contratos garantidos por alienação fiduciária.",
-      "data_publicacao": "2026-11-11T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-11/notificacao-por-meio-eletronico-comprova-a-mora-do-devedor-fiduciante/",
+      "titulo": "Cálculo aritmético pode dispensar liquidação na execução, decide STJ",
+      "descricao": "A Corte Especial do STJ reafirmou que o cumprimento de sentença pode seguir por cálculo aritmético quando os parâmetros já estiverem definidos, ainda que o título mencione liquidação. A tese preserva a liquidação quando forem necessárias avaliação técnica ou prova de fato novo.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-27/dispensa-da-liquidacao-na-execucao-nao-ofende-a-coisa-julgada-fixa-stj/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Artigo explica a incidência de IBS e CBS na locação de imóveis",
-      "descricao": "O texto publicado no ConJur aborda a inclusão de locação, cessão onerosa e arrendamento de imóveis no regime de IBS e CBS e a emissão de notas fiscais eletrônicas a partir de dezembro de 2026. Também analisa limites para pessoas físicas, regras de transição para contratos antigos e pontos que ainda exigem atenção de locadores e locatários.",
-      "data_publicacao": "2026-11-11T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-11/aluguel-de-imoveis-com-nota-fiscal-o-que-muda-na-reforma-tributaria/",
+      "titulo": "Tema sobre cessão de precatórios previdenciários é debatido no STJ",
+      "descricao": "Em audiência pública, participantes discutiram se o Judiciário pode controlar de ofício a regularidade e o deságio na cessão de precatórios previdenciários. A Primeira Seção ainda deverá julgar o Tema 1.418, que pode definir parâmetros nacionais para essas operações.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-27/mercado-avisa-stj-que-controlar-desagio-inviabiliza-cessao-de-precatorios/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Jornada Notarial 2026 promoveu orientação sobre transações imobiliárias",
-      "descricao": "A mobilização nacional do CNB/CF levou orientação gratuita sobre compra e venda, escrituras e regularização de imóveis a cidades de diferentes regiões. A programação apresentou a Conta Notarial e recursos do e-Notariado para explicar alternativas de segurança nas negociações.",
-      "data_publicacao": "2026-11-10T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "CNJ publica Resolução 705/2026 sobre cessão de créditos de precatórios",
-      "descricao": "O CNJ publicou resolução que regulamenta instrumentos de cessão de créditos de precatórios e seus efeitos perante tribunais e entidades devedoras. A notícia do CNB/CF disponibiliza o texto integral do ato, editado em 16 de novembro.",
+      "titulo": "CNJ publica resolução sobre cessão de créditos de precatórios",
+      "descricao": "A Resolução CNJ nº 705/2026 regulamenta a cessão de créditos de precatórios e foi publicada em 19 de novembro. O ato integra as regras nacionais que dão forma à transferência desses créditos.",
       "data_publicacao": "2026-11-19T00:00:00-03:00",
       "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
       "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Notariado brasileiro apresenta alternativas extrajudiciais na Conferência Nacional da Advocacia",
-      "descricao": "O presidente do CNB/CF integrou painel sobre Justiça Multiportas na 25ª Conferência Nacional da Advocacia Brasileira. A apresentação abordou instrumentos como inventário, usucapião e adjudicação compulsória extrajudiciais, além do e-Not Provas para preservação de evidências digitais.",
+      "titulo": "CNB/CF lança Prêmio de Inovação Notarial 2026",
+      "descricao": "O Colégio Notarial do Brasil – Conselho Federal abriu uma premiação para receber propostas de tabeliães, substitutos e escreventes sobre melhorias em plataformas digitais. As ideias selecionadas poderão ser apresentadas no Notariado Lab, durante o congresso nacional da entidade.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Notariado brasileiro apresenta alternativas extrajudiciais de acesso à Justiça",
+      "descricao": "O presidente do CNB/CF participou de painel nacional sobre Justiça Multiportas e apresentou o papel de inventários, partilhas, usucapião e outros atos extrajudiciais. A discussão também abordou ferramentas digitais do notariado e a atuação conjunta entre tabeliães e advocacia.",
       "data_publicacao": "2026-11-26T00:00:00-03:00",
       "url": "https://www.notariado.org.br/notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/",
       "fonte": "Colégio Notarial do Brasil"
