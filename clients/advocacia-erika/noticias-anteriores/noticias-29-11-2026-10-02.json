@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-11-29T10:02:47-03:00",
+  "noticias": [
+    {
+      "titulo": "CNJ estabelece prazos para padrões mínimos de segurança digital em cartórios",
+      "descricao": "O Conselho Nacional de Justiça divulgou o cronograma escalonado para que cartórios implantem padrões de tecnologia e segurança da informação previstos no Provimento CN 213/2026, com ajustes posteriores do Provimento 243/2026. As medidas incluem governança, controle de acesso, cópias de segurança e planejamento de continuidade dos serviços.",
+      "data_publicacao": "2026-11-18T00:00:00-03:00",
+      "url": "https://www.cnj.jus.br/cnj-estabelece-prazos-para-cartorios-adotarem-padroes-minimos-de-seguranca-digital/",
+      "fonte": "Conselho Nacional de Justiça"
+    },
+    {
+      "titulo": "Notariado brasileiro destaca atuação extrajudicial na Conferência Nacional da Advocacia",
+      "descricao": "O presidente do Colégio Notarial do Brasil participou de painel sobre Justiça Multiportas na 25ª Conferência Nacional da Advocacia Brasileira, realizada em Salvador. O debate abordou instrumentos extrajudiciais como inventário, usucapião, adjudicação compulsória e o uso de tecnologia para preservar evidências digitais.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Jornada Notarial 2026 promoveu orientação sobre transações imobiliárias",
+      "descricao": "A mobilização do CNB/CF e das seccionais levou atendimento e informação gratuitos sobre segurança em negócios imobiliários a cidades de diferentes regiões. A programação também apresentou a Conta Notarial e orientou o público sobre escrituras, documentação e regularização de imóveis.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "STF homologa acordo para regularizar terras de mais de duas mil famílias no Pará",
+      "descricao": "O ministro Nunes Marques homologou acordo entre a União e o Pará para avançar na solução de uma disputa fundiária na Gleba Maguari. O plano prevê mapear a área, preparar a titulação de agricultores familiares e identificar terras destinadas à reforma agrária; a execução depende dessas etapas.",
+      "data_publicacao": "2026-11-24T00:00:00-03:00",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-homologa-acordo-para-regularizar-terras-em-beneficio-de-mais-de-duas-mil-familias-no-para/",
+      "fonte": "Supremo Tribunal Federal"
+    },
+    {
+      "titulo": "STJ afasta usucapião de imóvel submerso por reservatório de hidrelétrica",
+      "descricao": "A Terceira Turma do STJ entendeu que a inundação permanente de imóvel para formar reservatório o vincula a uma finalidade pública e impede sua aquisição por usucapião. A decisão considerou que a permanência do registro em nome de particular não altera essa conclusão.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/27/irib-nao-e-possivel-usucapiao-de-imovel-submerso-em-decorrencia-de-inundacao-para-formacao-de-reservatorio-de-usina-hidreletrica/",
+      "fonte": "Colégio Notarial do Brasil – Seção São Paulo"
+    },
+    {
+      "titulo": "STJ afasta prescrição em disputa sobre desapropriação de área da Fazenda Sarandy",
+      "descricao": "A Segunda Turma do STJ decidiu que a ocupação de uma pequena parcela de uma propriedade não inicia, por si só, o prazo prescricional para pedir indenização pela desapropriação indireta de toda a área. O processo retorna à Justiça de origem para prosseguir na análise do pedido relativo à parte maior do imóvel.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "TJPI rejeita usucapião individual de área transferida ao município em REURB",
+      "descricao": "O Tribunal de Justiça do Piauí manteve decisão que considerou pública uma área transferida ao município por sentença coletiva de regularização fundiária urbana. Para o tribunal, o possuidor que não integrou o grupo de beneficiários deve discutir sua inclusão na REURB com o município, pois não cabe usucapião individual de bem público nas circunstâncias examinadas.",
+      "data_publicacao": "2026-11-25T00:00:00-03:00",
+      "url": "https://www.irib.org.br/usucapiao-individual-area-inserida-em-reurb-bem-publico-impossibilidade-vedacao-constitucional-e-legal/",
+      "fonte": "Instituto de Registro Imobiliário do Brasil"
+    },
+    {
+      "titulo": "STJ decide que sobrepartilha não revisa acordo consensual de separação",
+      "descricao": "A Terceira Turma do STJ concluiu que a sobrepartilha exige bem desconhecido ou ocultado no momento da divisão e não serve para rever acordo consensual. No caso, o imóvel havia sido a residência do casal por anos, o que demonstrava conhecimento prévio de sua existência.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://colegioregistralrs.org.br/noticias/21910/sobrepartilha-nao-serve-para-revisar-acordo-consensual-de-separacao-diz-stj/",
+      "fonte": "Colégio Registral do Rio Grande do Sul"
+    },
+    {
+      "titulo": "STJ reafirma exigência de pacto antenupcial por escritura pública",
+      "descricao": "Em decisão sobre partilha de imóvel adquirido antes do casamento, a Terceira Turma do STJ considerou insuficiente a anotação de comunhão universal na certidão de casamento sem a escritura pública do pacto antenupcial. Na ausência do pacto, aplicou-se o regime legal da comunhão parcial de bens.",
+      "data_publicacao": "2026-11-25T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/25/direito-news-imovel-comprado-antes-do-casamento-nao-entra-na-partilha-sem-pacto-antenupcial-mesmo-com-comunhao-universal-na-certidao-decide-stj/",
+      "fonte": "Colégio Notarial do Brasil – Seção São Paulo"
+    },
+    {
+      "titulo": "STJ esclarece responsabilidade pelo IPTU em imóvel com alienação fiduciária",
+      "descricao": "Em novo episódio do Rádio Decidendi, o STJ explica o Tema 1.158, que afasta a responsabilidade do credor fiduciário pelo IPTU antes da consolidação da propriedade e da imissão na posse. A discussão também trata das diferenças entre propriedade fiduciária e plena e dos efeitos do precedente para municípios, bancos e devedores.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-Cobranca-de-IPTU-em-imovel-com-alienacao-fiduciaria-e-tema-do-Radio-Decidendi.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "CBIC aponta desafios para a construção civil e o mercado imobiliário em 2027",
+      "descricao": "A CBIC avalia que juros elevados, mudanças na jornada de trabalho e incertezas da reforma tributária podem pressionar custos e adiar investimentos no setor em 2027. A entidade projeta que o Minha Casa, Minha Vida deve continuar sustentando lançamentos e vendas, embora os efeitos dependam das condições econômicas e regulatórias.",
+      "data_publicacao": "2026-11-23T00:00:00-03:00",
+      "url": "https://cbic.org.br/reducao-da-jornada-reforma-tributaria-e-juros-elevados-preocupam-construcao-civil-para-2027-aponta-cbic/",
+      "fonte": "Câmara Brasileira da Indústria da Construção"
+    }
+  ]
+}
