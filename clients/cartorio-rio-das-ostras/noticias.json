@@ -1,88 +1,81 @@
 {
-  "data-busca": "2026-11-30T10:02:49-03:00",
+  "data-busca": "2026-12-01T09:59:17-03:00",
   "noticias": [
     {
-      "titulo": "Conferência de desenvolvimento rural e pesca ocorre hoje em Rio das Ostras",
-      "descricao": "A 6ª Conferência Municipal de Desenvolvimento Rural Sustentável e Pesca reúne neste dia pescadores, agricultores e produtores rurais para discutir propostas para o município. O tema desta edição é o associativismo como forma de ampliar a cooperação e valorizar as atividades locais.",
-      "data_publicacao": "2026-11-25T00:00:00-03:00",
-      "url": "https://riodasostras.com.br/eventos/index.php?Evento=3209",
+      "titulo": "Rio das Ostras e DER anunciam reparos nas rodovias RJ-106 e RJ-162",
+      "descricao": "O diretor do DER-RJ visitou o município e anunciou intervenções de manutenção da sinalização, iluminação e pontos com erosão nas rodovias que atravessam a região. As ações deverão melhorar a circulação e as condições de mobilidade para quem utiliza as vias.",
+      "data_publicacao": "2026-11-30T12:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/Noticias.php?noticia=15003",
       "fonte": "Portal Rio das Ostras"
     },
     {
-      "titulo": "FROC prorroga inscrições de edital para produção de espetáculos",
-      "descricao": "A Fundação Rio das Ostras de Cultura prorrogou até 5 de dezembro as inscrições para edital de cenários, figurinos e elementos cênicos. O chamamento destina R$ 40 mil a propostas ligadas a três montagens do Centro de Formação Artística municipal.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://riodasostrasemfoco.com.br/froc-prorroga-prazo-de-inscricoes-para-edital-para-producao-de-espetaculos/",
-      "fonte": "Rio das Ostras em Foco"
+      "titulo": "Rio das Ostras Instrumental recebe Mark Lambert em 5 de dezembro",
+      "descricao": "A próxima edição do Rio das Ostras Instrumental terá o guitarrista Mark Lambert e os músicos locais Diogo Spadaro + Freetação na Concha Acústica. A apresentação gratuita está marcada para sábado, 5 de dezembro, às 16h.",
+      "data_publicacao": "2026-11-30T12:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/eventos/index.php?Evento=3213",
+      "fonte": "Portal Rio das Ostras"
     },
     {
-      "titulo": "Rio das Ostras articula apoio ao artesanato no Âncora",
-      "descricao": "A coordenação municipal de Desenvolvimento Econômico conversou com artesãs do Âncora sobre formação e novas oportunidades de comercialização. O grupo local reúne 11 profissionais, e a proposta prevê aproximá-las de gestores, pesquisadores e outros agentes da economia criativa.",
-      "data_publicacao": "2026-11-28T00:00:00-03:00",
-      "url": "https://riodasostrasemfoco.com.br/rio-das-ostras-articula-acoes-de-apoio-ao-artesanato-no-ancora/",
-      "fonte": "Rio das Ostras em Foco"
+      "titulo": "SAAE realiza intervenções de drenagem e desassoreamento no município",
+      "descricao": "O SAAE informou serviços de limpeza de valas, desobstrução de redes e drenagem em vários bairros, além de uma operação de desassoreamento na foz do Rio das Ostras. A ação na Boca da Barra busca melhorar o escoamento da água e facilitar a navegação.",
+      "data_publicacao": "2026-11-27T12:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/Noticias.php?noticia=14988",
+      "fonte": "Portal Rio das Ostras"
     },
     {
-      "titulo": "Projeto Alma do Samba terá apresentação na Concha Acústica",
-      "descricao": "Rio das Ostras recebe em 3 de dezembro uma edição do projeto Alma do Samba, contemplado pela Política Nacional Aldir Blanc. A programação anunciada reúne artistas nacionais e locais na Concha Acústica da Praça São Pedro.",
-      "data_publicacao": "2026-11-26T00:00:00-03:00",
-      "url": "https://riodasostrasemfoco.com.br/rio-das-ostras-recebe-projeto-alma-do-samba/",
-      "fonte": "Rio das Ostras em Foco"
+      "titulo": "Niterói ouve moradores para planejar o turismo pelos próximos dez anos",
+      "descricao": "Pesquisa conduzida pela Prefeitura de Niterói e pela UFF coleta opiniões sobre os efeitos do turismo no cotidiano, incluindo emprego, trânsito, preços e mobilidade. O questionário anônimo permanece disponível até 1º de dezembro e subsidiará o Plano Estratégico de Turismo Niterói +10 Anos.",
+      "data_publicacao": "2026-11-14T12:00:00-03:00",
+      "url": "https://niteroi.rj.gov.br/niteroi-ouve-moradores-para-planejar-o-turismo-e-fortalecer-a-economia-da-cidade/",
+      "fonte": "Prefeitura de Niterói"
     },
     {
-      "titulo": "Rio de Janeiro supera 2 milhões de turistas internacionais em 2026",
-      "descricao": "O estado recebeu 2.004.519 visitantes estrangeiros entre janeiro e outubro, alta de 11,6% sobre o mesmo intervalo de 2025, segundo a Secretaria de Estado de Turismo. A reportagem também aponta expansão de voos e novas ações de promoção dos destinos fluminenses no exterior.",
-      "data_publicacao": "2026-11-19T00:00:00-03:00",
-      "url": "https://odia.ig.com.br/rio-de-janeiro/2026/11/amp/7323883-rio-bate-recorde-de-turistas-internacionais-em-2026.html",
-      "fonte": "O Dia"
+      "titulo": "Atleta de Niterói conquista bicampeonato brasileiro de levantamento de peso",
+      "descricao": "Aos 14 anos, Maitê da Silva Braga venceu pelo segundo ano consecutivo as categorias Sub-15 e Sub-17 do campeonato brasileiro. A atleta, aluna de um projeto esportivo municipal, classificou-se para o Sul-Americano de 2027.",
+      "data_publicacao": "2026-11-26T12:00:00-03:00",
+      "url": "https://niteroi.rj.gov.br/do-morro-do-ceu-ao-podio-nacional-atleta-de-14-anos-do-caramujo-e-bicampea-brasileira-de-levantamento-de-peso/",
+      "fonte": "Prefeitura de Niterói"
     },
     {
-      "titulo": "Estado do Rio promove destinos turísticos em mercados europeus",
-      "descricao": "A Setur-RJ e a TurisRio participam de um roadshow por cidades da França e da Itália para ampliar parcerias e a divulgação dos destinos fluminenses. A iniciativa acompanha o crescimento do fluxo internacional e busca fortalecer rotas aéreas e a oferta de viagens ao estado.",
-      "data_publicacao": "2026-11-09T00:00:00-03:00",
-      "url": "https://odia.ig.com.br/rio-de-janeiro/2026/11/7320621-rio-aposta-no-mercado-europeu-para-impulsionar-turismo.html",
-      "fonte": "O Dia"
-    },
-    {
-      "titulo": "STJ define que débitos condominiais anteriores à recuperação são extraconcursais",
-      "descricao": "Em recurso repetitivo, a Segunda Seção do STJ decidiu que cotas condominiais podem ser cobradas no juízo cível mesmo quando anteriores ao pedido de recuperação judicial. A tese considera a natureza propter rem da obrigação e aplica-se nacionalmente, inclusive a processos relacionados ao Rio de Janeiro.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "titulo": "STJ define que cotas condominiais ficam fora da recuperação judicial",
+      "descricao": "No Tema 1.391, a Segunda Seção do STJ definiu que cotas condominiais são créditos extraconcursais e podem ser cobradas perante o juízo cível, mesmo quando vencidas antes do pedido de recuperação. A tese foi aplicada a uma controvérsia cujo recurso representativo veio do Rio de Janeiro.",
+      "data_publicacao": "2026-11-27T12:00:00-03:00",
       "url": "https://conjur.com.br/2026-nov-27/tema-1-391-do-stj-debitos-condominiais-nao-se-submetem-a-recuperacao-judicial/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Cálculo aritmético pode dispensar liquidação na execução, decide STJ",
-      "descricao": "A Corte Especial do STJ reafirmou que o cumprimento de sentença pode seguir por cálculo aritmético quando os parâmetros já estiverem definidos, ainda que o título mencione liquidação. A tese preserva a liquidação quando forem necessárias avaliação técnica ou prova de fato novo.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-27/dispensa-da-liquidacao-na-execucao-nao-ofende-a-coisa-julgada-fixa-stj/",
+      "titulo": "Artigo examina limites da imunidade do ITBI em integralizações imobiliárias",
+      "descricao": "Análise publicada no ConJur aborda a decisão do STF que estendeu a imunidade do ITBI na integralização de imóveis ao capital de empresas do ramo imobiliário. O texto também discute limites relacionados a valores destinados a reservas e questões de base de cálculo ainda em aberto.",
+      "data_publicacao": "2026-11-23T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-23/stf-amplia-imunidade-do-itbi-mas-questoes-relevantes-seguem-em-aberto/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Tema sobre cessão de precatórios previdenciários é debatido no STJ",
-      "descricao": "Em audiência pública, participantes discutiram se o Judiciário pode controlar de ofício a regularidade e o deságio na cessão de precatórios previdenciários. A Primeira Seção ainda deverá julgar o Tema 1.418, que pode definir parâmetros nacionais para essas operações.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-27/mercado-avisa-stj-que-controlar-desagio-inviabiliza-cessao-de-precatorios/",
+      "titulo": "TRF-2 mantém dever conjunto de garantir moradia a beneficiários do Minha Casa, Minha Vida no Rio",
+      "descricao": "A 5ª Turma Especializada do TRF-2 manteve a obrigação conjunta da União, do Município do Rio de Janeiro e do Banco do Brasil de garantir moradia a beneficiários selecionados para unidades do programa. A decisão destaca a atuação articulada dos responsáveis pela política habitacional.",
+      "data_publicacao": "2026-11-15T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-15/uniao-rio-e-bb-devem-garantir-moradia-apos-invasoes-no-minha-casa-minha-vida/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "CNJ publica resolução sobre cessão de créditos de precatórios",
-      "descricao": "A Resolução CNJ nº 705/2026 regulamenta a cessão de créditos de precatórios e foi publicada em 19 de novembro. O ato integra as regras nacionais que dão forma à transferência desses créditos.",
-      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "titulo": "CNB/CF debate acesso à Justiça por vias extrajudiciais",
+      "descricao": "O presidente do Colégio Notarial do Brasil participou de painel na Conferência Nacional da Advocacia sobre Justiça Multiportas e alternativas à judicialização. A discussão abordou instrumentos como inventário, usucapião e adjudicação compulsória extrajudiciais.",
+      "data_publicacao": "2026-11-26T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNJ publica Resolução 705 sobre cessão de créditos de precatórios",
+      "descricao": "A resolução regulamenta a cessão de créditos de precatórios e foi publicada pelo CNJ em novembro. O Colégio Notarial do Brasil disponibilizou o ato normativo para consulta no portal institucional.",
+      "data_publicacao": "2026-11-19T12:00:00-03:00",
       "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
       "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "CNB/CF lança Prêmio de Inovação Notarial 2026",
-      "descricao": "O Colégio Notarial do Brasil – Conselho Federal abriu uma premiação para receber propostas de tabeliães, substitutos e escreventes sobre melhorias em plataformas digitais. As ideias selecionadas poderão ser apresentadas no Notariado Lab, durante o congresso nacional da entidade.",
-      "data_publicacao": "2026-11-16T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "Notariado brasileiro apresenta alternativas extrajudiciais de acesso à Justiça",
-      "descricao": "O presidente do CNB/CF participou de painel nacional sobre Justiça Multiportas e apresentou o papel de inventários, partilhas, usucapião e outros atos extrajudiciais. A discussão também abordou ferramentas digitais do notariado e a atuação conjunta entre tabeliães e advocacia.",
-      "data_publicacao": "2026-11-26T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/",
+      "titulo": "Jornada Notarial 2026 orientou a população sobre transações imobiliárias",
+      "descricao": "A mobilização de 7 de novembro promoveu orientação gratuita em diferentes cidades sobre compra e venda de imóveis, documentação e regularização. A programação também apresentou a Conta Notarial como recurso para liberar valores conforme condições combinadas pelas partes.",
+      "data_publicacao": "2026-11-07T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
       "fonte": "Colégio Notarial do Brasil"
     }
   ]
