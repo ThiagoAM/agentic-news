@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-11-30T10:02:49-03:00",
+  "noticias": [
+    {
+      "titulo": "Proteção à pequena propriedade não comporta bloqueio do bem",
+      "descricao": "A Justiça de Ipameri (GO) impediu a inclusão na CNIB de pequena propriedade rural usada para sustento familiar. A decisão considerou que a indisponibilidade atípica exige o esgotamento prévio dos meios executivos e não deve impedir o acesso a crédito rural sem utilidade processual demonstrada.",
+      "data_publicacao": "2026-11-27T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/protecao-a-pequena-propriedade-nao-comporta-bloqueio-do-bem",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ reforça proteção a bem cultural inventariado",
+      "descricao": "O STJ entendeu que o inventário público pode proteger um bem de valor histórico mesmo sem tombamento ou lei municipal específica. No caso de um hotel em Uberaba, foram restabelecidas medidas de conservação definidas na primeira instância.",
+      "data_publicacao": "2026-11-27T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/tjmg-reforca-protecao-a-bem-cultural-inventariado",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Justiça estadual pode julgar impasse sobre imóvel adjudicado",
+      "descricao": "A Segunda Turma do STJ definiu que a Justiça comum estadual pode analisar disputa sobre posse ou propriedade de imóvel ocupado pelo poder público, mesmo após transferência determinada pela Justiça do Trabalho. O processo discute terreno no Rio Grande do Norte e possíveis efeitos de uma desapropriação indireta.",
+      "data_publicacao": "2026-11-26T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/justica-estadual-pode-julgar-impasse-sobre-imovel-adjudicado",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida amplia participação nos lançamentos residenciais",
+      "descricao": "No terceiro trimestre de 2026, 58,6% dos lançamentos residenciais verticais estavam associados ao Minha Casa, Minha Vida, segundo indicadores da CBIC. Foram 70.129 unidades lançadas pelo programa, crescimento anual de 28,2%, enquanto as vendas avançaram 21,6% na mesma comparação.",
+      "data_publicacao": "2026-11-26T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-alavanca-mercado-em-2026",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Área inundada por hidrelétrica não pode ser adquirida por usucapião",
+      "descricao": "A Terceira Turma do STJ negou pedido de usucapião de área permanentemente inundada por reservatório no Tocantins. O colegiado considerou que o imóvel foi afetado a finalidade pública de geração de energia e passou a integrar o patrimônio da União.",
+      "data_publicacao": "2026-11-25T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/imovel-inundado-por-hidreletrica-nao-pode-ser-usucapido",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Doação verbal não impede, por si só, ação de usucapião, decide TJSC",
+      "descricao": "A 8ª Câmara de Direito Civil do TJSC determinou o retorno de uma ação de usucapião extraordinária à vara de origem. Para o colegiado, a alegação de doação verbal não bastava, isoladamente, para impedir o exame do pedido, que ainda depende da comprovação dos requisitos legais.",
+      "data_publicacao": "2026-11-24T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/para-tjsc-doacao-verbal-nao-inviabiliza-acao-de-usucapiao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ reconhece meio eletrônico para comprovar mora de devedor fiduciante",
+      "descricao": "O STJ considerou suficiente a comunicação eletrônica para comprovar a mora quando o endereço virtual do devedor é verdadeiro e está disponível. A decisão trata de procedimento relacionado à alienação fiduciária de imóvel.",
+      "data_publicacao": "2026-11-16T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/meio-eletronico-basta-para-comprovar-mora-de-devedor-fiduciante",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Caravana da Reurb encerra edição de 2026 em Maceió",
+      "descricao": "A última etapa anual da Caravana da Regularização Fundiária reuniu profissionais em Maceió para discutir procedimentos e aplicação da Reurb nos municípios. A iniciativa promoveu orientação sobre regularização fundiária e atuação dos registros de imóveis.",
+      "data_publicacao": "2026-11-16T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/maceiorecebe-ultima-edicao-da-caravana-da-reurb-em-2026",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Titulares de cartório não precisam recolher salário-educação, fixa STJ",
+      "descricao": "Em julgamento repetitivo, a Primeira Seção do STJ afastou a cobrança de salário-educação de pessoas físicas titulares de cartórios. A tese considera a natureza estatal da atividade e orientará processos suspensos sobre o tema.",
+      "data_publicacao": "2026-11-19T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/titulares-de-cartorio-nao-precisam-recolher-salario-educacao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Financiamentos imobiliários da Caixa crescem no terceiro trimestre",
+      "descricao": "A Caixa contratou R$ 72,5 bilhões em crédito imobiliário no terceiro trimestre, alta anual de 7,6%, e R$ 210,1 bilhões nos nove primeiros meses do ano. O banco também informou que não descarta elevar taxas diante da pressão sobre a rentabilidade das operações.",
+      "data_publicacao": "2026-11-19T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/financiamentos-imobiliarios-via-caixa-crescem-no-terceiro-tri",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida responde por sete em cada dez imóveis vendidos em São Paulo",
+      "descricao": "O programa habitacional representou cerca de 70% das vendas de imóveis na capital paulista no período analisado, segundo dados repercutidos pelo Registro de Imóveis do Brasil. A mesma análise apontou recuo nas vendas de unidades de médio e alto padrão.",
+      "data_publicacao": "2026-11-11T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/mcmv-responde-por-sete-entre-dez-imoveis-vendidos-em-sp",
+      "fonte": "Registro de Imóveis do Brasil"
+    }
+  ]
+}

@@ -1,82 +1,96 @@
 {
-  "data-busca": "2026-11-30T10:02:49-03:00",
+  "data-busca": "2026-12-01T09:59:17-03:00",
   "noticias": [
     {
-      "titulo": "Proteção à pequena propriedade não comporta bloqueio do bem",
-      "descricao": "A Justiça de Ipameri (GO) impediu a inclusão na CNIB de pequena propriedade rural usada para sustento familiar. A decisão considerou que a indisponibilidade atípica exige o esgotamento prévio dos meios executivos e não deve impedir o acesso a crédito rural sem utilidade processual demonstrada.",
-      "data_publicacao": "2026-11-27T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/protecao-a-pequena-propriedade-nao-comporta-bloqueio-do-bem",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "CNB/CF lança Prêmio de Inovação Notarial para plataformas digitais",
+      "descricao": "O Colégio Notarial do Brasil anunciou uma iniciativa para receber propostas de tabeliães, substitutos e escreventes voltadas a melhorias nas plataformas digitais do notariado. As ideias selecionadas poderiam ser apresentadas no Congresso Notarial Brasileiro de dezembro.",
+      "data_publicacao": "2026-11-16T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "STJ reforça proteção a bem cultural inventariado",
-      "descricao": "O STJ entendeu que o inventário público pode proteger um bem de valor histórico mesmo sem tombamento ou lei municipal específica. No caso de um hotel em Uberaba, foram restabelecidas medidas de conservação definidas na primeira instância.",
-      "data_publicacao": "2026-11-27T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/tjmg-reforca-protecao-a-bem-cultural-inventariado",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "CNJ publica resolução sobre cessão de créditos de precatórios",
+      "descricao": "A Resolução CNJ nº 705/2026 regulamentou a cessão de créditos de precatórios e foi publicada pelo Conselho em novembro. O CNB disponibilizou o ato normativo para consulta em seu portal.",
+      "data_publicacao": "2026-11-19T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
+      "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Justiça estadual pode julgar impasse sobre imóvel adjudicado",
-      "descricao": "A Segunda Turma do STJ definiu que a Justiça comum estadual pode analisar disputa sobre posse ou propriedade de imóvel ocupado pelo poder público, mesmo após transferência determinada pela Justiça do Trabalho. O processo discute terreno no Rio Grande do Norte e possíveis efeitos de uma desapropriação indireta.",
-      "data_publicacao": "2026-11-26T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/justica-estadual-pode-julgar-impasse-sobre-imovel-adjudicado",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "Jornada Notarial 2026 orientou o público sobre transações imobiliárias",
+      "descricao": "A edição realizada em 7 de novembro reuniu tabelionatos e seccionais em ações de orientação sobre compra e venda de imóveis, documentação e regularização. A programação também apresentou a Conta Notarial como recurso para organizar a liberação de valores conforme condições acordadas.",
+      "data_publicacao": "2026-11-07T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Minha Casa, Minha Vida amplia participação nos lançamentos residenciais",
-      "descricao": "No terceiro trimestre de 2026, 58,6% dos lançamentos residenciais verticais estavam associados ao Minha Casa, Minha Vida, segundo indicadores da CBIC. Foram 70.129 unidades lançadas pelo programa, crescimento anual de 28,2%, enquanto as vendas avançaram 21,6% na mesma comparação.",
-      "data_publicacao": "2026-11-26T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-alavanca-mercado-em-2026",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "CNJ define prazos escalonados para segurança digital dos cartórios",
+      "descricao": "A Corregedoria Nacional estabeleceu prazos progressivos para serventias adotarem padrões mínimos de tecnologia da informação. As medidas tratam da proteção, integridade, disponibilidade e rastreabilidade de dados e documentos notariais e registrais.",
+      "data_publicacao": "2026-11-18T12:00:00-03:00",
+      "url": "https://www.cnj.jus.br/cnj-estabelece-prazos-para-cartorios-adotarem-padroes-minimos-de-seguranca-digital/",
+      "fonte": "Conselho Nacional de Justiça"
     },
     {
-      "titulo": "Área inundada por hidrelétrica não pode ser adquirida por usucapião",
-      "descricao": "A Terceira Turma do STJ negou pedido de usucapião de área permanentemente inundada por reservatório no Tocantins. O colegiado considerou que o imóvel foi afetado a finalidade pública de geração de energia e passou a integrar o patrimônio da União.",
+      "titulo": "TJ/GO mantém pagamentos previstos em contratos imobiliários com Tabela Price",
+      "descricao": "Decisões do Tribunal de Justiça de Goiás afastaram a substituição de parcelas contratuais por depósitos judiciais durante disputas sobre a Tabela Price. Os julgadores entenderam que o questionamento do contrato, por si só, não autoriza alterar a forma de pagamento pactuada.",
+      "data_publicacao": "2026-11-13T17:55:00-03:00",
+      "url": "https://www.migalhas.com.br/quentes/468599/tj-go-decisoes-mantem-pagamentos-de-contratos-com-tabela-price",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "STF ainda analisará proteção de pequena propriedade rural dada em garantia",
+      "descricao": "Artigo examina uma reclamação sobre leilão de terra familiar oferecida em alienação fiduciária e ressalta que a controvérsia ainda aguardava julgamento colegiado. A análise distingue a decisão monocrática do entendimento definitivo dos tribunais superiores.",
+      "data_publicacao": "2026-11-18T15:58:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/468219/a-garantia-que-nao-garante-terra-familiar-e-alienacao-fiduciaria",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "STJ define competência para ação sobre imóvel ocupado pelo poder público",
+      "descricao": "A Segunda Turma do STJ decidiu que a Justiça estadual pode examinar a posse ou propriedade de imóvel ocupado pelo poder público mesmo após adjudicação em execução trabalhista. A decisão não reconheceu domínio nem indenização; essas questões serão avaliadas no prosseguimento da ação.",
+      "data_publicacao": "2026-11-24T07:05:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-Justica-estadual-pode-julgar-disputa-sobre-imovel-ocupado-pelo-poder-publico-mesmo-apos-adjudicacao-trabalhista.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "STJ afasta usucapião de imóvel inundado para reservatório de hidrelétrica",
+      "descricao": "A Terceira Turma do STJ negou usucapião de área permanentemente inundada para a construção de reservatório de uma usina no Tocantins. Para o colegiado, a vinculação do imóvel à geração de energia caracteriza bem público da União, insuscetível de usucapião.",
       "data_publicacao": "2026-11-25T12:00:00-03:00",
       "url": "https://www.registrodeimoveis.org.br/imovel-inundado-por-hidreletrica-nao-pode-ser-usucapido",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Doação verbal não impede, por si só, ação de usucapião, decide TJSC",
-      "descricao": "A 8ª Câmara de Direito Civil do TJSC determinou o retorno de uma ação de usucapião extraordinária à vara de origem. Para o colegiado, a alegação de doação verbal não bastava, isoladamente, para impedir o exame do pedido, que ainda depende da comprovação dos requisitos legais.",
-      "data_publicacao": "2026-11-24T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/para-tjsc-doacao-verbal-nao-inviabiliza-acao-de-usucapiao",
+      "titulo": "TJ/SP admite alvará para suprir assinatura de vendedor falecido",
+      "descricao": "A Quarta Câmara de Direito Privado do TJ/SP autorizou alvará para suprir a assinatura de um vendedor falecido em negócio imobiliário. O documento apresentado como concordância dos herdeiros se referia a outro imóvel, segundo a notícia.",
+      "data_publicacao": "2026-11-30T09:28:00-03:00",
+      "url": "https://www.migalhas.com.br/quentes/469467/tj-sp-admite-alvara-para-suprir-assinatura-de-vendedor-falecido",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "STJ analisa prescrição em desapropriação indireta de área extensa",
+      "descricao": "A Segunda Turma do STJ entendeu que a ocupação de uma parte do imóvel pelo poder público não inicia automaticamente o prazo prescricional para pedir indenização por toda a propriedade. Com isso, a ação relativa a uma fazenda no Distrito Federal retornou à origem para prosseguir.",
+      "data_publicacao": "2026-11-30T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/prazo-prescricional-nao-comeca-com-ocupacao-parcial-de-imovel",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "STJ reconhece meio eletrônico para comprovar mora de devedor fiduciante",
-      "descricao": "O STJ considerou suficiente a comunicação eletrônica para comprovar a mora quando o endereço virtual do devedor é verdadeiro e está disponível. A decisão trata de procedimento relacionado à alienação fiduciária de imóvel.",
-      "data_publicacao": "2026-11-16T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/meio-eletronico-basta-para-comprovar-mora-de-devedor-fiduciante",
+      "titulo": "Vendas de imóveis de médio e alto padrão recuam no terceiro trimestre",
+      "descricao": "Dados apresentados pela CBIC apontaram redução anual nas vendas de imóveis de médio e alto padrão no terceiro trimestre de 2026. Juros elevados, crédito mais caro e aumento dos custos de produção foram citados como fatores que pressionam esse segmento.",
+      "data_publicacao": "2026-11-30T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/vendas-de-imoveis-para-a-classe-media-desaceleram",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Caravana da Reurb encerra edição de 2026 em Maceió",
-      "descricao": "A última etapa anual da Caravana da Regularização Fundiária reuniu profissionais em Maceió para discutir procedimentos e aplicação da Reurb nos municípios. A iniciativa promoveu orientação sobre regularização fundiária e atuação dos registros de imóveis.",
-      "data_publicacao": "2026-11-16T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/maceiorecebe-ultima-edicao-da-caravana-da-reurb-em-2026",
+      "titulo": "Minha Casa, Minha Vida registra participação recorde em lançamentos",
+      "descricao": "No terceiro trimestre, 58,6% dos lançamentos residenciais verticais estavam associados ao Minha Casa, Minha Vida, segundo indicadores da CBIC. As vendas do programa também cresceram na comparação anual, embora tenham recuado ante o trimestre imediatamente anterior.",
+      "data_publicacao": "2026-11-26T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-alavanca-mercado-em-2026",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Titulares de cartório não precisam recolher salário-educação, fixa STJ",
-      "descricao": "Em julgamento repetitivo, a Primeira Seção do STJ afastou a cobrança de salário-educação de pessoas físicas titulares de cartórios. A tese considera a natureza estatal da atividade e orientará processos suspensos sobre o tema.",
-      "data_publicacao": "2026-11-19T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/titulares-de-cartorio-nao-precisam-recolher-salario-educacao",
-      "fonte": "Registro de Imóveis do Brasil"
-    },
-    {
-      "titulo": "Financiamentos imobiliários da Caixa crescem no terceiro trimestre",
-      "descricao": "A Caixa contratou R$ 72,5 bilhões em crédito imobiliário no terceiro trimestre, alta anual de 7,6%, e R$ 210,1 bilhões nos nove primeiros meses do ano. O banco também informou que não descarta elevar taxas diante da pressão sobre a rentabilidade das operações.",
-      "data_publicacao": "2026-11-19T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/financiamentos-imobiliarios-via-caixa-crescem-no-terceiro-tri",
-      "fonte": "Registro de Imóveis do Brasil"
-    },
-    {
-      "titulo": "Minha Casa, Minha Vida responde por sete em cada dez imóveis vendidos em São Paulo",
-      "descricao": "O programa habitacional representou cerca de 70% das vendas de imóveis na capital paulista no período analisado, segundo dados repercutidos pelo Registro de Imóveis do Brasil. A mesma análise apontou recuo nas vendas de unidades de médio e alto padrão.",
-      "data_publicacao": "2026-11-11T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/mcmv-responde-por-sete-entre-dez-imoveis-vendidos-em-sp",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "Notariado participa de debate sobre acesso à Justiça e desjudicialização",
+      "descricao": "O presidente do CNB/CF participou de painel da 25ª Conferência Nacional da Advocacia sobre Justiça Multiportas e soluções para demandas jurídicas. A exposição destacou instrumentos extrajudiciais como inventário, usucapião e adjudicação compulsória, além de ferramentas digitais do notariado.",
+      "data_publicacao": "2026-11-25T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/",
+      "fonte": "Colégio Notarial do Brasil"
     }
   ]
 }
