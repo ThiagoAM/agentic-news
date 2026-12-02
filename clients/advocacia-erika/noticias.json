@@ -1,96 +1,89 @@
 {
-  "data-busca": "2026-12-01T09:59:17-03:00",
+  "data-busca": "2026-12-02T10:03:32-03:00",
   "noticias": [
     {
-      "titulo": "CNB/CF lança Prêmio de Inovação Notarial para plataformas digitais",
-      "descricao": "O Colégio Notarial do Brasil anunciou uma iniciativa para receber propostas de tabeliães, substitutos e escreventes voltadas a melhorias nas plataformas digitais do notariado. As ideias selecionadas poderiam ser apresentadas no Congresso Notarial Brasileiro de dezembro.",
-      "data_publicacao": "2026-11-16T12:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "CNJ publica resolução sobre cessão de créditos de precatórios",
-      "descricao": "A Resolução CNJ nº 705/2026 regulamentou a cessão de créditos de precatórios e foi publicada pelo Conselho em novembro. O CNB disponibilizou o ato normativo para consulta em seu portal.",
-      "data_publicacao": "2026-11-19T12:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "Jornada Notarial 2026 orientou o público sobre transações imobiliárias",
-      "descricao": "A edição realizada em 7 de novembro reuniu tabelionatos e seccionais em ações de orientação sobre compra e venda de imóveis, documentação e regularização. A programação também apresentou a Conta Notarial como recurso para organizar a liberação de valores conforme condições acordadas.",
-      "data_publicacao": "2026-11-07T12:00:00-03:00",
-      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "CNJ define prazos escalonados para segurança digital dos cartórios",
-      "descricao": "A Corregedoria Nacional estabeleceu prazos progressivos para serventias adotarem padrões mínimos de tecnologia da informação. As medidas tratam da proteção, integridade, disponibilidade e rastreabilidade de dados e documentos notariais e registrais.",
-      "data_publicacao": "2026-11-18T12:00:00-03:00",
-      "url": "https://www.cnj.jus.br/cnj-estabelece-prazos-para-cartorios-adotarem-padroes-minimos-de-seguranca-digital/",
-      "fonte": "Conselho Nacional de Justiça"
-    },
-    {
-      "titulo": "TJ/GO mantém pagamentos previstos em contratos imobiliários com Tabela Price",
-      "descricao": "Decisões do Tribunal de Justiça de Goiás afastaram a substituição de parcelas contratuais por depósitos judiciais durante disputas sobre a Tabela Price. Os julgadores entenderam que o questionamento do contrato, por si só, não autoriza alterar a forma de pagamento pactuada.",
-      "data_publicacao": "2026-11-13T17:55:00-03:00",
-      "url": "https://www.migalhas.com.br/quentes/468599/tj-go-decisoes-mantem-pagamentos-de-contratos-com-tabela-price",
-      "fonte": "Migalhas"
-    },
-    {
-      "titulo": "STF ainda analisará proteção de pequena propriedade rural dada em garantia",
-      "descricao": "Artigo examina uma reclamação sobre leilão de terra familiar oferecida em alienação fiduciária e ressalta que a controvérsia ainda aguardava julgamento colegiado. A análise distingue a decisão monocrática do entendimento definitivo dos tribunais superiores.",
-      "data_publicacao": "2026-11-18T15:58:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/468219/a-garantia-que-nao-garante-terra-familiar-e-alienacao-fiduciaria",
-      "fonte": "Migalhas"
-    },
-    {
-      "titulo": "STJ define competência para ação sobre imóvel ocupado pelo poder público",
-      "descricao": "A Segunda Turma do STJ decidiu que a Justiça estadual pode examinar a posse ou propriedade de imóvel ocupado pelo poder público mesmo após adjudicação em execução trabalhista. A decisão não reconheceu domínio nem indenização; essas questões serão avaliadas no prosseguimento da ação.",
-      "data_publicacao": "2026-11-24T07:05:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-Justica-estadual-pode-julgar-disputa-sobre-imovel-ocupado-pelo-poder-publico-mesmo-apos-adjudicacao-trabalhista.aspx",
+      "titulo": "STJ fixa início dos lucros cessantes em depósito judicial do preço do imóvel",
+      "descricao": "Em informativo publicado em 1º de dezembro, a Quarta Turma do STJ apontou que, se a entrega do imóvel depende da quitação, o depósito judicial das parcelas pode marcar o início da mora da construtora. O colegiado considerou que um aditivo posteriormente declarado nulo não posterga esse marco.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=022816",
       "fonte": "Superior Tribunal de Justiça"
     },
     {
-      "titulo": "STJ afasta usucapião de imóvel inundado para reservatório de hidrelétrica",
-      "descricao": "A Terceira Turma do STJ negou usucapião de área permanentemente inundada para a construção de reservatório de uma usina no Tocantins. Para o colegiado, a vinculação do imóvel à geração de energia caracteriza bem público da União, insuscetível de usucapião.",
-      "data_publicacao": "2026-11-25T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/imovel-inundado-por-hidreletrica-nao-pode-ser-usucapido",
+      "titulo": "Justiça afasta hipoteca de construtora contra comprador de boa-fé",
+      "descricao": "A 16ª Vara Cível de São Paulo declarou ineficaz, perante os compradores de um imóvel quitado, uma hipoteca constituída entre a incorporadora e o agente financiador. A decisão também determinou o cancelamento da restrição na matrícula, com base na Súmula 308 do STJ.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/consumidor-nao-e-responsavel-por-hipoteca-alheia",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "TJ/SP admite alvará para suprir assinatura de vendedor falecido",
-      "descricao": "A Quarta Câmara de Direito Privado do TJ/SP autorizou alvará para suprir a assinatura de um vendedor falecido em negócio imobiliário. O documento apresentado como concordância dos herdeiros se referia a outro imóvel, segundo a notícia.",
-      "data_publicacao": "2026-11-30T09:28:00-03:00",
-      "url": "https://www.migalhas.com.br/quentes/469467/tj-sp-admite-alvara-para-suprir-assinatura-de-vendedor-falecido",
-      "fonte": "Migalhas"
+      "titulo": "Regra de transição tributária pode afetar holdings imobiliárias em 2026",
+      "descricao": "Artigo do JOTA examina a regra da reforma tributária que permite escolher um valor de referência como redutor para IBS e CBS na venda de determinados imóveis. A possibilidade se relaciona a bens pertencentes ao contribuinte em 31 de dezembro de 2026, conforme a análise da legislação de transição.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/por-que-31-de-dezembro-de-2026-importa-para-as-holdings-imobiliarias",
+      "fonte": "JOTA"
     },
     {
-      "titulo": "STJ analisa prescrição em desapropriação indireta de área extensa",
-      "descricao": "A Segunda Turma do STJ entendeu que a ocupação de uma parte do imóvel pelo poder público não inicia automaticamente o prazo prescricional para pedir indenização por toda a propriedade. Com isso, a ação relativa a uma fazenda no Distrito Federal retornou à origem para prosseguir.",
+      "titulo": "Registro imobiliário brasileiro participa de congresso internacional na África do Sul",
+      "descricao": "O congresso IPRA-CINDER, iniciado em 30 de novembro na Cidade do Cabo, reúne representantes de diferentes países para discutir tecnologia, acesso à propriedade e segurança jurídica. A programação brasileira inclui temas como interoperabilidade registral, regularização fundiária e direitos territoriais.",
       "data_publicacao": "2026-11-30T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/prazo-prescricional-nao-comeca-com-ocupacao-parcial-de-imovel",
+      "url": "https://www.irib.org.br/registro-de-imoveis-brasileiro-integra-debate-internacional-sobre-o-futuro-da-propriedade-na-africa-do-sul/",
+      "fonte": "Instituto de Registro Imobiliário do Brasil"
+    },
+    {
+      "titulo": "STJ discute responsabilidade por IPTU em imóvel com alienação fiduciária",
+      "descricao": "Em episódio do Rádio Decidendi, o STJ revisita o Tema 1.158, segundo o qual o credor fiduciário não responde pelo IPTU antes da consolidação da propriedade e da imissão na posse. A conversa aborda as diferenças entre propriedade fiduciária e plena e os efeitos do precedente para municípios, instituições financeiras e devedores.",
+      "data_publicacao": "2026-11-26T07:45:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-Cobranca-de-IPTU-em-imovel-com-alienacao-fiduciaria-e-tema-do-Radio-Decidendi.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "STJ reconhece inventário público como instrumento autônomo de proteção cultural",
+      "descricao": "A Primeira Turma decidiu que o inventário realizado pelo poder público pode proteger um bem cultural mesmo sem lei local específica ou tombamento. O entendimento foi aplicado a um hotel histórico de Uberaba e reconheceu a ação civil pública como instrumento de tutela.",
+      "data_publicacao": "2026-11-23T06:50:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/23112026-protecao-de-bem-cultural-inventariado-pelo-poder-publico-independe-de-lei-ou-tombamento.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "Registro de Imóveis é apontado como via de mediação de conflitos fundiários",
+      "descricao": "Episódio do RIBCast apresenta experiências de serventias na identificação das origens de disputas fundiárias e na sustentação de soluções ao longo do tempo. O programa também aborda a atuação extrajudicial de registradores como mediadores e conciliadores, autorizada pelo CNJ.",
+      "data_publicacao": "2026-11-23T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/ribcast-destaca-ri-como-ator-de-pacificacao-social",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Vendas de imóveis de médio e alto padrão recuam no terceiro trimestre",
-      "descricao": "Dados apresentados pela CBIC apontaram redução anual nas vendas de imóveis de médio e alto padrão no terceiro trimestre de 2026. Juros elevados, crédito mais caro e aumento dos custos de produção foram citados como fatores que pressionam esse segmento.",
-      "data_publicacao": "2026-11-30T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/vendas-de-imoveis-para-a-classe-media-desaceleram",
+      "titulo": "Prêmio de qualidade reconhece 273 cartórios em todo o país",
+      "descricao": "A 22ª edição do Prêmio de Qualidade Total Anoreg reconheceu 273 serventias, entre 296 inscritas, segundo o Registro de Imóveis do Brasil. A avaliação considera gestão e atendimento, com auditorias baseadas em normas técnicas, padrões ISO, LGPD e regras do CNJ.",
+      "data_publicacao": "2026-11-23T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/pqta-contempla-273-cartorios-de-todo-o-pais",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Minha Casa, Minha Vida registra participação recorde em lançamentos",
-      "descricao": "No terceiro trimestre, 58,6% dos lançamentos residenciais verticais estavam associados ao Minha Casa, Minha Vida, segundo indicadores da CBIC. As vendas do programa também cresceram na comparação anual, embora tenham recuado ante o trimestre imediatamente anterior.",
-      "data_publicacao": "2026-11-26T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-alavanca-mercado-em-2026",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "STJ define efeitos do regime de bens em união estável encerrada antes de tese do STF",
+      "descricao": "A Terceira Turma decidiu que a mudança de entendimento do STF sobre o regime de bens de pessoas com mais de 70 anos não altera retroativamente os efeitos patrimoniais de uma união já encerrada. O colegiado também reafirmou que a falta de inventário e partilha anteriores pode impor separação obrigatória de bens à nova união enquanto persistir a pendência.",
+      "data_publicacao": "2026-11-19T07:05:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/19112026-terceira-turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
+      "fonte": "Superior Tribunal de Justiça"
     },
     {
-      "titulo": "Notariado participa de debate sobre acesso à Justiça e desjudicialização",
-      "descricao": "O presidente do CNB/CF participou de painel da 25ª Conferência Nacional da Advocacia sobre Justiça Multiportas e soluções para demandas jurídicas. A exposição destacou instrumentos extrajudiciais como inventário, usucapião e adjudicação compulsória, além de ferramentas digitais do notariado.",
-      "data_publicacao": "2026-11-25T12:00:00-03:00",
-      "url": "https://www.notariado.org.br/notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/",
-      "fonte": "Colégio Notarial do Brasil"
+      "titulo": "STJ afasta salário-educação para titulares de cartório como pessoas físicas",
+      "descricao": "Em recurso repetitivo, a Primeira Seção do STJ fixou que pessoas físicas titulares de cartórios não precisam recolher a contribuição do salário-educação. O tribunal entendeu que a delegação de serviço notarial ou registral não transforma o titular em empresa, ainda que exista CNPJ vinculado à atividade.",
+      "data_publicacao": "2026-11-18T06:50:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/18112026-primeira-secao-fixa-tese-e-define-que-salario-educacao-nao-pode-ser-exigido-de-titulares-de-cartorio.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "STJ admite indenização coletiva por degradação de imóveis tombados",
+      "descricao": "A Primeira Turma reconheceu que danos a imóveis tombados podem gerar reparação moral coletiva, inclusive pelo período em que persistiu a degradação antes de medidas de restauro. O caso retornou ao Tribunal de Justiça de Minas Gerais para definição do valor da indenização.",
+      "data_publicacao": "2026-11-16T06:55:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/16112026-primeira-turma-reconhece-dano-moral-coletivo-presumido-por-degradacao-de-patrimonio-tombado-ate-tutela-de-urgencia.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "Dúvida registral é apontada como caminho para imóveis sem registro",
+      "descricao": "Em entrevista publicada pela Anoreg/BR, o desembargador Carlos Cini Marchionatti explica como a dúvida registral pode levar ao exame judicial de títulos que o cartório não consegue registrar. A matéria apresenta exemplos de imóveis cuja regularização foi autorizada após análise das particularidades do caso.",
+      "data_publicacao": "2026-11-27T12:00:00-03:00",
+      "url": "https://www.anoreg.org.br/site/desembargador-defende-em-livro-a-propriedade-como-direito-fundamental-e-aponta-saida-para-imovel-sem-registro/",
+      "fonte": "ANOREG/BR"
     }
   ]
 }
