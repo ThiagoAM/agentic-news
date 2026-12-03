@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-02T10:03:32-03:00",
+  "noticias": [
+    {
+      "titulo": "Festival de Frutos do Mar terá quatro dias extras em Rio das Ostras",
+      "descricao": "O 27º Festival de Frutos do Mar foi estendido e terá programação de 4 a 7 de dezembro. A agenda será retomada na sexta-feira, véspera do feriado municipal de Nossa Senhora da Conceição.",
+      "data_publicacao": "2026-11-30T15:28:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/festival-de-frutos-do-mar-ganha-mais-quatro-dias/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Banco de Empregos de Rio das Ostras informa 402 vagas",
+      "descricao": "A Prefeitura informou que o banco municipal reunia 402 oportunidades em 30 de novembro, em funções como vendas, pintura, recreação e serviços de cozinha. A inscrição era gratuita e presencial no Centro de Cidadania, com a relação de vagas e requisitos disponível no portal municipal.",
+      "data_publicacao": "2026-11-30T09:40:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/banco-de-empregos-oferece-402-vagas-de-emprego/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Rio das Ostras define diretrizes para políticas de pesca e agropecuária",
+      "descricao": "A 6ª Conferência Municipal de Desenvolvimento Rural Sustentável e Pesca reuniu representantes do setor em 30 de novembro. O encontro discutiu diretrizes para as políticas municipais de desenvolvimento rural, pesca e agropecuária no biênio 2027–2028.",
+      "data_publicacao": "2026-12-01T13:07:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/municipio-debate-estrategias-para-o-desenvolvimento-rural-sustentavel/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Agenersa autoriza reajustes de até 7,74% nas tarifas de água no RJ",
+      "descricao": "Os reajustes para clientes da Águas do Rio, Iguá e Rio+ Saneamento passaram a valer em 1º de dezembro e variam conforme a concessionária e a área atendida. Os percentuais informados pela Agenersa vão de 5,26% a 7,74% e seguem critérios previstos nos contratos de concessão.",
+      "data_publicacao": "2026-12-01T16:29:00-03:00",
+      "url": "https://www.cnnbrasil.com.br/infra/agenersa-define-reajuste-de-ate-774-para-conta-de-agua-no-rj/",
+      "fonte": "CNN Brasil"
+    },
+    {
+      "titulo": "Projeto de tênis de mesa atenderá 120 jovens em Niterói",
+      "descricao": "Prefeitura de Niterói e Transpetro lançaram no Cantagalo um projeto gratuito de tênis de mesa para crianças e adolescentes de 6 a 17 anos. A iniciativa prevê atendimento a 120 alunos no Espaço Nova Geração Esther Botelho, com atividades e acompanhamento técnico.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://niteroi.rj.gov.br/prefeitura-de-niteroi-e-transpetro-inauguram-no-cantagalo-novo-espaco-de-projeto-de-inclusao-social-por-meio-do-tenis-de-mesa/",
+      "fonte": "Prefeitura de Niterói"
+    },
+    {
+      "titulo": "STJ avalia inverter a ordem de análise da relevância em recursos especiais",
+      "descricao": "Em encontro sobre o filtro da relevância, foi levantada a hipótese de o STJ analisar primeiro a relevância da questão federal e depois os demais requisitos de admissibilidade. A mudança foi apresentada como possibilidade em debate, sem indicação de que o tribunal já tenha adotado essa nova ordem.",
+      "data_publicacao": "2026-11-18T08:54:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-18/stj-avalia-mudar-ordem-de-admissibilidade-para-priorizar-relevancia/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Parte pode recorrer para pedir majoração de honorários sucumbenciais",
+      "descricao": "A Corte Especial do STJ fixou, no Tema 1.242, que a parte pode pedir a fixação, a majoração ou a execução dos honorários de sucumbência de seu advogado, inclusive por recurso. A tese vinculante esclarece que a legitimidade do advogado sobre a verba não exclui a legitimidade extraordinária da parte.",
+      "data_publicacao": "2026-11-26T14:13:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-26/parte-pode-recorrer-para-aumentar-honorarios-para-o-proprio-advogado/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Silvia Souza representará a advocacia no CNJ no biênio 2027–2029",
+      "descricao": "O Conselho Federal da OAB escolheu a conselheira federal Silvia Souza para representar a advocacia no Conselho Nacional de Justiça. Ela será a primeira mulher negra a ocupar essa representação no órgão.",
+      "data_publicacao": "2026-11-27T14:52:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-27/silvia-souza-sera-a-primeira-mulher-negra-a-representar-a-advocacia-no-cnj/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "CNB/CF integra iniciativa para estruturar o mercado brasileiro de créditos de carbono",
+      "descricao": "Representantes do notariado passaram a integrar grupos de trabalho do RCGI-USP Carbon Registry voltados à regulação, tributação e segurança jurídica do mercado de carbono. O trabalho combina a fé pública notarial na verificação de documentos com análise técnica dos projetos.",
+      "data_publicacao": "2026-11-11T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/notariado-brasileiro-fortalece-o-mercado-de-carbono/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Provimento CNJ 259 atualiza o livro auxiliar de receitas e despesas dos cartórios",
+      "descricao": "O ato reorganiza as regras do Livro Diário Auxiliar e prevê lançamento das despesas até o encerramento do mês em que ocorrerem, com identificação e comprovação. Também disciplina a fiscalização da escrituração e da conformidade tributária relacionada aos serviços notariais e de registro.",
+      "data_publicacao": "2026-11-12T12:00:00-03:00",
+      "url": "https://cnbpb.org.br/provimento-no-259-2026-do-cnj-dispoe-sobre-escrituracao-e-fiscalizacao-tributaria-dos-servicos-notariais-e-de-registro/",
+      "fonte": "Colégio Notarial do Brasil – Seção Paraíba"
+    },
+    {
+      "titulo": "CNB/CF lançou prêmio para propostas de inovação no e-Notariado",
+      "descricao": "O prêmio convidou tabeliães, substitutos e escreventes a sugerirem melhorias para as plataformas digitais da atividade notarial. O anúncio previa que propostas selecionadas poderiam ser apresentadas no Congresso Notarial Brasileiro, marcado para 3 e 4 de dezembro; o prazo de inscrição terminou em 25 de novembro.",
+      "data_publicacao": "2026-11-16T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
+    }
+  ]
+}
