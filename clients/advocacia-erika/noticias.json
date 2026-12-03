@@ -1,89 +1,82 @@
 {
-  "data-busca": "2026-12-02T10:03:32-03:00",
+  "data-busca": "2026-12-03T09:58:00-03:00",
   "noticias": [
     {
-      "titulo": "STJ fixa início dos lucros cessantes em depósito judicial do preço do imóvel",
-      "descricao": "Em informativo publicado em 1º de dezembro, a Quarta Turma do STJ apontou que, se a entrega do imóvel depende da quitação, o depósito judicial das parcelas pode marcar o início da mora da construtora. O colegiado considerou que um aditivo posteriormente declarado nulo não posterga esse marco.",
-      "data_publicacao": "2026-12-01T12:00:00-03:00",
-      "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=022816",
-      "fonte": "Superior Tribunal de Justiça"
+      "titulo": "TJ-SP reconhece usucapião extraordinária de terreno ocupado há mais de 30 anos",
+      "descricao": "A Justiça de São Paulo reconheceu a usucapião extraordinária de um lote ocupado pela autora por mais de três décadas. A decisão considerou a continuidade da posse e o pagamento das parcelas do financiamento, IPTU e contas do imóvel.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-02/juiza-concede-usucapiao-extraordinaria-sobre-imovel-de-irmao-falecido/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Justiça afasta hipoteca de construtora contra comprador de boa-fé",
-      "descricao": "A 16ª Vara Cível de São Paulo declarou ineficaz, perante os compradores de um imóvel quitado, uma hipoteca constituída entre a incorporadora e o agente financiador. A decisão também determinou o cancelamento da restrição na matrícula, com base na Súmula 308 do STJ.",
-      "data_publicacao": "2026-12-01T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/consumidor-nao-e-responsavel-por-hipoteca-alheia",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "Juiz rejeita multa de condomínio contra fundo que encerrou antecipação de cotas",
+      "descricao": "Uma vara cível de Praia Grande rejeitou a multa pedida por um condomínio após o encerramento antecipado de contrato de cessão de créditos condominiais. O juiz entendeu que o instrumento permitia a denúncia sem ônus e que o fundo tinha discricionariedade para adquirir os créditos.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-02/juiz-nega-pedido-de-multa-de-condominio-contra-fidc/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Regra de transição tributária pode afetar holdings imobiliárias em 2026",
-      "descricao": "Artigo do JOTA examina a regra da reforma tributária que permite escolher um valor de referência como redutor para IBS e CBS na venda de determinados imóveis. A possibilidade se relaciona a bens pertencentes ao contribuinte em 31 de dezembro de 2026, conforme a análise da legislação de transição.",
-      "data_publicacao": "2026-12-01T12:00:00-03:00",
-      "url": "https://www.jota.info/opiniao-e-analise/artigos/por-que-31-de-dezembro-de-2026-importa-para-as-holdings-imobiliarias",
-      "fonte": "JOTA"
+      "titulo": "Artigo examina entrega de chaves a terceiro em ação de reintegração de posse",
+      "descricao": "Artigo publicado no ConJur analisa se a entrega das chaves do imóvel a alguém que não integra a relação possessória encerra a posse indireta. Os autores sustentam que a ação só perde o objeto quando o autor efetivamente recupera a posse, à luz do Código Civil e do CPC.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-02/a-entrega-das-chaves-a-terceiro-e-a-sobrevivencia-da-posse-indireta/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Registro imobiliário brasileiro participa de congresso internacional na África do Sul",
-      "descricao": "O congresso IPRA-CINDER, iniciado em 30 de novembro na Cidade do Cabo, reúne representantes de diferentes países para discutir tecnologia, acesso à propriedade e segurança jurídica. A programação brasileira inclui temas como interoperabilidade registral, regularização fundiária e direitos territoriais.",
-      "data_publicacao": "2026-11-30T12:00:00-03:00",
-      "url": "https://www.irib.org.br/registro-de-imoveis-brasileiro-integra-debate-internacional-sobre-o-futuro-da-propriedade-na-africa-do-sul/",
-      "fonte": "Instituto de Registro Imobiliário do Brasil"
+      "titulo": "Artigo discute redutor de ajuste da reforma tributária em holdings imobiliárias",
+      "descricao": "Análise publicada no ConJur explica como o redutor de ajuste da LC 214/2025 afeta a base de IBS e CBS na alienação de imóveis. O texto também ressalta que a referência a 31 de dezembro de 2026 não cria prazo geral para integralizações em holdings nem altera automaticamente o custo do bem para o Imposto de Renda.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://www.conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "STJ discute responsabilidade por IPTU em imóvel com alienação fiduciária",
-      "descricao": "Em episódio do Rádio Decidendi, o STJ revisita o Tema 1.158, segundo o qual o credor fiduciário não responde pelo IPTU antes da consolidação da propriedade e da imissão na posse. A conversa aborda as diferenças entre propriedade fiduciária e plena e os efeitos do precedente para municípios, instituições financeiras e devedores.",
-      "data_publicacao": "2026-11-26T07:45:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-Cobranca-de-IPTU-em-imovel-com-alienacao-fiduciaria-e-tema-do-Radio-Decidendi.aspx",
-      "fonte": "Superior Tribunal de Justiça"
+      "titulo": "STJ afasta usucapião em área com destinação urbanística de risco",
+      "descricao": "A Terceira Turma do STJ afastou o reconhecimento de usucapião sobre área destinada ao armazenamento e comércio de inflamáveis em Brasília. A decisão também retirou indenização por benfeitorias úteis e o direito de retenção, com divergência registrada no julgamento.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/quentes/469634/stj-autoriza-retomada-de-area-de-risco-ocupada-por-familias-ha-20-anos",
+      "fonte": "Migalhas"
     },
     {
-      "titulo": "STJ reconhece inventário público como instrumento autônomo de proteção cultural",
-      "descricao": "A Primeira Turma decidiu que o inventário realizado pelo poder público pode proteger um bem cultural mesmo sem lei local específica ou tombamento. O entendimento foi aplicado a um hotel histórico de Uberaba e reconheceu a ação civil pública como instrumento de tutela.",
-      "data_publicacao": "2026-11-23T06:50:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/23112026-protecao-de-bem-cultural-inventariado-pelo-poder-publico-independe-de-lei-ou-tombamento.aspx",
-      "fonte": "Superior Tribunal de Justiça"
+      "titulo": "Partilha de inventário pode prosseguir apesar de disputa sobre custo de construção",
+      "descricao": "Juízo de sucessões de Joinville homologou a partilha de terreno particular da falecida e da casa construída durante união estável. A controvérsia sobre quem custeou a obra foi remetida a ação própria por exigir produção de provas além do rito do inventário.",
+      "data_publicacao": "2026-11-29T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-29/disputa-sobre-quem-pagou-por-construcao-de-casa-nao-impede-partilha-de-heranca/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Registro de Imóveis é apontado como via de mediação de conflitos fundiários",
-      "descricao": "Episódio do RIBCast apresenta experiências de serventias na identificação das origens de disputas fundiárias e na sustentação de soluções ao longo do tempo. O programa também aborda a atuação extrajudicial de registradores como mediadores e conciliadores, autorizada pelo CNJ.",
-      "data_publicacao": "2026-11-23T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/ribcast-destaca-ri-como-ator-de-pacificacao-social",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "Justiça determina restituição de ITBI calculado acima do preço pago pelo imóvel",
+      "descricao": "Uma sentença em Campinas determinou a devolução de R$ 4.589,93 cobrados a mais de um comprador a título de ITBI. Com base no Tema 1.113 do STJ, o juízo afirmou que a prefeitura deve instaurar procedimento próprio antes de afastar o valor declarado na transação.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Prêmio de qualidade reconhece 273 cartórios em todo o país",
-      "descricao": "A 22ª edição do Prêmio de Qualidade Total Anoreg reconheceu 273 serventias, entre 296 inscritas, segundo o Registro de Imóveis do Brasil. A avaliação considera gestão e atendimento, com auditorias baseadas em normas técnicas, padrões ISO, LGPD e regras do CNJ.",
-      "data_publicacao": "2026-11-23T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/pqta-contempla-273-cartorios-de-todo-o-pais",
-      "fonte": "Registro de Imóveis do Brasil"
+      "titulo": "STJ define que cotas condominiais ficam fora da recuperação judicial",
+      "descricao": "Artigo no ConJur aborda o Tema 1.391, no qual a Segunda Seção do STJ definiu que cotas condominiais são créditos extraconcursais mesmo quando vencidas antes do pedido de recuperação. A análise destaca que a obrigação acompanha o imóvel e pode ser cobrada perante o juízo cível competente.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-27/tema-1-391-do-stj-debitos-condominiais-nao-se-submetem-a-recuperacao-judicial/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "STJ define efeitos do regime de bens em união estável encerrada antes de tese do STF",
-      "descricao": "A Terceira Turma decidiu que a mudança de entendimento do STF sobre o regime de bens de pessoas com mais de 70 anos não altera retroativamente os efeitos patrimoniais de uma união já encerrada. O colegiado também reafirmou que a falta de inventário e partilha anteriores pode impor separação obrigatória de bens à nova união enquanto persistir a pendência.",
-      "data_publicacao": "2026-11-19T07:05:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/19112026-terceira-turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
-      "fonte": "Superior Tribunal de Justiça"
+      "titulo": "ANOREG/BR divulga orientação sobre CNPJ de titulares e interinos para IBS e CBS",
+      "descricao": "A ANOREG/BR publicou recomendação sobre a inscrição no CNPJ de titulares e interinos de serventias para fins de IBS e CBS. O material organiza orientações tributárias relacionadas à Reforma Tributária para a atividade extrajudicial.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://www.irib.org.br/anoreg-br-divulga-recomendacao-sobre-inscricao-no-cnpj-de-titulares-e-interinos-para-fins-de-ibs-e-cbs/",
+      "fonte": "IRIB"
     },
     {
-      "titulo": "STJ afasta salário-educação para titulares de cartório como pessoas físicas",
-      "descricao": "Em recurso repetitivo, a Primeira Seção do STJ fixou que pessoas físicas titulares de cartórios não precisam recolher a contribuição do salário-educação. O tribunal entendeu que a delegação de serviço notarial ou registral não transforma o titular em empresa, ainda que exista CNPJ vinculado à atividade.",
-      "data_publicacao": "2026-11-18T06:50:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/18112026-primeira-secao-fixa-tese-e-define-que-salario-educacao-nao-pode-ser-exigido-de-titulares-de-cartorio.aspx",
-      "fonte": "Superior Tribunal de Justiça"
+      "titulo": "Projeto propõe instrumento particular para transmissão de imóveis de até 60 salários mínimos",
+      "descricao": "Projeto de lei em tramitação propõe alterar o Código Civil para permitir instrumento particular na transmissão de imóveis cujo valor seja igual ou inferior a 60 salários mínimos. A proposta parte do argumento de que a valorização imobiliária tornou defasado o limite vigente para a exigência de escritura pública.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://www.irib.org.br/pl-altera-codigo-civil-para-permitir-instrumento-particular-na-transmissao-de-imoveis-com-valor-igual-ou-inferior-a-60-salarios-minimos/",
+      "fonte": "IRIB"
     },
     {
-      "titulo": "STJ admite indenização coletiva por degradação de imóveis tombados",
-      "descricao": "A Primeira Turma reconheceu que danos a imóveis tombados podem gerar reparação moral coletiva, inclusive pelo período em que persistiu a degradação antes de medidas de restauro. O caso retornou ao Tribunal de Justiça de Minas Gerais para definição do valor da indenização.",
-      "data_publicacao": "2026-11-16T06:55:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/16112026-primeira-turma-reconhece-dano-moral-coletivo-presumido-por-degradacao-de-patrimonio-tombado-ate-tutela-de-urgencia.aspx",
-      "fonte": "Superior Tribunal de Justiça"
-    },
-    {
-      "titulo": "Dúvida registral é apontada como caminho para imóveis sem registro",
-      "descricao": "Em entrevista publicada pela Anoreg/BR, o desembargador Carlos Cini Marchionatti explica como a dúvida registral pode levar ao exame judicial de títulos que o cartório não consegue registrar. A matéria apresenta exemplos de imóveis cuja regularização foi autorizada após análise das particularidades do caso.",
-      "data_publicacao": "2026-11-27T12:00:00-03:00",
-      "url": "https://www.anoreg.org.br/site/desembargador-defende-em-livro-a-propriedade-como-direito-fundamental-e-aponta-saida-para-imovel-sem-registro/",
-      "fonte": "ANOREG/BR"
+      "titulo": "IRIB divulga decisão sobre inventário, cessão de direitos hereditários e registro de imóveis",
+      "descricao": "O IRIB publicou ementa do Conselho Superior da Magistratura de São Paulo sobre escritura de inventário e partilha, cessão de direitos hereditários, doação e indisponibilidade de bens. A decisão aborda a legalidade e a prioridade dos atos registrais conforme o princípio tempus regit actum.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://www.irib.org.br/escritura-publica-de-inventario-e-partilha-cessao-de-direitos-hereditarios-doacao-renuncia-abdicativa-indisponibilidade-de-bens-legalidade-prioridade-tempus-regit-actum/",
+      "fonte": "IRIB"
     }
   ]
 }

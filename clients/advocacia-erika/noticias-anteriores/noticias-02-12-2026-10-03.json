@@ -1,0 +1,89 @@
+{
+  "data-busca": "2026-12-02T10:03:32-03:00",
+  "noticias": [
+    {
+      "titulo": "STJ fixa início dos lucros cessantes em depósito judicial do preço do imóvel",
+      "descricao": "Em informativo publicado em 1º de dezembro, a Quarta Turma do STJ apontou que, se a entrega do imóvel depende da quitação, o depósito judicial das parcelas pode marcar o início da mora da construtora. O colegiado considerou que um aditivo posteriormente declarado nulo não posterga esse marco.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT=022816",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "Justiça afasta hipoteca de construtora contra comprador de boa-fé",
+      "descricao": "A 16ª Vara Cível de São Paulo declarou ineficaz, perante os compradores de um imóvel quitado, uma hipoteca constituída entre a incorporadora e o agente financiador. A decisão também determinou o cancelamento da restrição na matrícula, com base na Súmula 308 do STJ.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/consumidor-nao-e-responsavel-por-hipoteca-alheia",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Regra de transição tributária pode afetar holdings imobiliárias em 2026",
+      "descricao": "Artigo do JOTA examina a regra da reforma tributária que permite escolher um valor de referência como redutor para IBS e CBS na venda de determinados imóveis. A possibilidade se relaciona a bens pertencentes ao contribuinte em 31 de dezembro de 2026, conforme a análise da legislação de transição.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/por-que-31-de-dezembro-de-2026-importa-para-as-holdings-imobiliarias",
+      "fonte": "JOTA"
+    },
+    {
+      "titulo": "Registro imobiliário brasileiro participa de congresso internacional na África do Sul",
+      "descricao": "O congresso IPRA-CINDER, iniciado em 30 de novembro na Cidade do Cabo, reúne representantes de diferentes países para discutir tecnologia, acesso à propriedade e segurança jurídica. A programação brasileira inclui temas como interoperabilidade registral, regularização fundiária e direitos territoriais.",
+      "data_publicacao": "2026-11-30T12:00:00-03:00",
+      "url": "https://www.irib.org.br/registro-de-imoveis-brasileiro-integra-debate-internacional-sobre-o-futuro-da-propriedade-na-africa-do-sul/",
+      "fonte": "Instituto de Registro Imobiliário do Brasil"
+    },
+    {
+      "titulo": "STJ discute responsabilidade por IPTU em imóvel com alienação fiduciária",
+      "descricao": "Em episódio do Rádio Decidendi, o STJ revisita o Tema 1.158, segundo o qual o credor fiduciário não responde pelo IPTU antes da consolidação da propriedade e da imissão na posse. A conversa aborda as diferenças entre propriedade fiduciária e plena e os efeitos do precedente para municípios, instituições financeiras e devedores.",
+      "data_publicacao": "2026-11-26T07:45:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-Cobranca-de-IPTU-em-imovel-com-alienacao-fiduciaria-e-tema-do-Radio-Decidendi.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "STJ reconhece inventário público como instrumento autônomo de proteção cultural",
+      "descricao": "A Primeira Turma decidiu que o inventário realizado pelo poder público pode proteger um bem cultural mesmo sem lei local específica ou tombamento. O entendimento foi aplicado a um hotel histórico de Uberaba e reconheceu a ação civil pública como instrumento de tutela.",
+      "data_publicacao": "2026-11-23T06:50:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/23112026-protecao-de-bem-cultural-inventariado-pelo-poder-publico-independe-de-lei-ou-tombamento.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "Registro de Imóveis é apontado como via de mediação de conflitos fundiários",
+      "descricao": "Episódio do RIBCast apresenta experiências de serventias na identificação das origens de disputas fundiárias e na sustentação de soluções ao longo do tempo. O programa também aborda a atuação extrajudicial de registradores como mediadores e conciliadores, autorizada pelo CNJ.",
+      "data_publicacao": "2026-11-23T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/ribcast-destaca-ri-como-ator-de-pacificacao-social",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Prêmio de qualidade reconhece 273 cartórios em todo o país",
+      "descricao": "A 22ª edição do Prêmio de Qualidade Total Anoreg reconheceu 273 serventias, entre 296 inscritas, segundo o Registro de Imóveis do Brasil. A avaliação considera gestão e atendimento, com auditorias baseadas em normas técnicas, padrões ISO, LGPD e regras do CNJ.",
+      "data_publicacao": "2026-11-23T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/pqta-contempla-273-cartorios-de-todo-o-pais",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ define efeitos do regime de bens em união estável encerrada antes de tese do STF",
+      "descricao": "A Terceira Turma decidiu que a mudança de entendimento do STF sobre o regime de bens de pessoas com mais de 70 anos não altera retroativamente os efeitos patrimoniais de uma união já encerrada. O colegiado também reafirmou que a falta de inventário e partilha anteriores pode impor separação obrigatória de bens à nova união enquanto persistir a pendência.",
+      "data_publicacao": "2026-11-19T07:05:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/19112026-terceira-turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "STJ afasta salário-educação para titulares de cartório como pessoas físicas",
+      "descricao": "Em recurso repetitivo, a Primeira Seção do STJ fixou que pessoas físicas titulares de cartórios não precisam recolher a contribuição do salário-educação. O tribunal entendeu que a delegação de serviço notarial ou registral não transforma o titular em empresa, ainda que exista CNPJ vinculado à atividade.",
+      "data_publicacao": "2026-11-18T06:50:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/18112026-primeira-secao-fixa-tese-e-define-que-salario-educacao-nao-pode-ser-exigido-de-titulares-de-cartorio.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "STJ admite indenização coletiva por degradação de imóveis tombados",
+      "descricao": "A Primeira Turma reconheceu que danos a imóveis tombados podem gerar reparação moral coletiva, inclusive pelo período em que persistiu a degradação antes de medidas de restauro. O caso retornou ao Tribunal de Justiça de Minas Gerais para definição do valor da indenização.",
+      "data_publicacao": "2026-11-16T06:55:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/16112026-primeira-turma-reconhece-dano-moral-coletivo-presumido-por-degradacao-de-patrimonio-tombado-ate-tutela-de-urgencia.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    },
+    {
+      "titulo": "Dúvida registral é apontada como caminho para imóveis sem registro",
+      "descricao": "Em entrevista publicada pela Anoreg/BR, o desembargador Carlos Cini Marchionatti explica como a dúvida registral pode levar ao exame judicial de títulos que o cartório não consegue registrar. A matéria apresenta exemplos de imóveis cuja regularização foi autorizada após análise das particularidades do caso.",
+      "data_publicacao": "2026-11-27T12:00:00-03:00",
+      "url": "https://www.anoreg.org.br/site/desembargador-defende-em-livro-a-propriedade-como-direito-fundamental-e-aponta-saida-para-imovel-sem-registro/",
+      "fonte": "ANOREG/BR"
+    }
+  ]
+}
