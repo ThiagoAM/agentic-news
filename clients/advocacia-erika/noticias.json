@@ -1,82 +1,82 @@
 {
-  "data-busca": "2026-12-03T09:58:00-03:00",
+  "data-busca": "2026-12-04T10:04:38-03:00",
   "noticias": [
     {
-      "titulo": "TJ-SP reconhece usucapião extraordinária de terreno ocupado há mais de 30 anos",
-      "descricao": "A Justiça de São Paulo reconheceu a usucapião extraordinária de um lote ocupado pela autora por mais de três décadas. A decisão considerou a continuidade da posse e o pagamento das parcelas do financiamento, IPTU e contas do imóvel.",
+      "titulo": "Conjur: bem conhecido e fora do inventário pode ser incluído em sobrepartilha, defende artigo",
+      "descricao": "Artigo publicado pela ConJur sustenta que um bem omitido do inventário pode ser objeto de sobrepartilha mesmo quando os herdeiros já o conheciam. O texto aponta divergência jurisprudencial sobre a aplicação da pena de sonegados e discute os limites do PL 4/2025.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "STJ: vínculo familiar não basta para reconhecer usucapião de imóvel de ascendente",
+      "descricao": "A Quarta Turma do STJ afastou a usucapião porque a ocupação do imóvel de um ascendente foi considerada precária diante da tolerância familiar e da oposição de outros herdeiros. A decisão ressalva que a usucapião entre herdeiros não é proibida, mas exige prova de posse exclusiva como proprietário e sem oposição.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.anoreg.org.br/site/vinculo-familiar-nao-assegura-direito-a-usucapiao/",
+      "fonte": "ANOREG-BR"
+    },
+    {
+      "titulo": "Cadastro de Imóveis Brasileiros alcançará imóveis de todos os municípios em janeiro de 2027",
+      "descricao": "A inscrição no Cadastro de Imóveis Brasileiros passará a abranger os imóveis de todos os municípios em janeiro de 2027, após a implantação inicial nas capitais e no Distrito Federal. O código deverá ser usado gradualmente em operações imobiliárias e depende, inicialmente, da atualização cadastral municipal.",
       "data_publicacao": "2026-12-02T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-02/juiza-concede-usucapiao-extraordinaria-sobre-imovel-de-irmao-falecido/",
-      "fonte": "ConJur"
+      "url": "https://colegioregistralrs.org.br/noticias/21957/cpf-do-imovel-cib-passa-a-ser-obrigatorio-em-todo-o-pais-em-janeiro-de-2027-entenda-o-que-muda/",
+      "fonte": "Colégio Registral do Rio Grande do Sul"
     },
     {
-      "titulo": "Juiz rejeita multa de condomínio contra fundo que encerrou antecipação de cotas",
-      "descricao": "Uma vara cível de Praia Grande rejeitou a multa pedida por um condomínio após o encerramento antecipado de contrato de cessão de créditos condominiais. O juiz entendeu que o instrumento permitia a denúncia sem ônus e que o fundo tinha discricionariedade para adquirir os créditos.",
+      "titulo": "Decreto altera regras da CBS para construção civil e mercado imobiliário",
+      "descricao": "Decreto publicado pelo governo federal alterou regras da Contribuição sobre Bens e Serviços aplicáveis ao regime de bens imóveis. Em incorporações e parcelamentos do solo, cada pagamento passa a considerar a alíquota vigente na data de alienação da unidade.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/",
+      "fonte": "CBIC"
+    },
+    {
+      "titulo": "Itaú passa a oferecer financiamento do Minha Casa, Minha Vida para imóveis usados na Faixa 3",
+      "descricao": "O Itaú confirmou a entrada no Minha Casa, Minha Vida com uma linha voltada a imóveis usados da Faixa 3, para famílias com renda mensal de R$ 5 mil a R$ 9,6 mil e imóveis de até R$ 400 mil. O banco também passará a operar a linha Pró-Cotista, financiada com recursos do FGTS fora do programa.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://imoveis.grupoolx.com.br/datazap/estudos-e-pesquisas/datazap-report-141",
+      "fonte": "DataZAP"
+    },
+    {
+      "titulo": "Financiamentos imobiliários com recursos da poupança crescem 11,1% em outubro",
+      "descricao": "Segundo dados da Abecip, os financiamentos imobiliários com recursos da poupança avançaram 11,1% em outubro ante setembro e 2% na comparação anual. No acumulado de janeiro a outubro, foram financiados 456,3 mil imóveis, alta de 23,7% em relação ao mesmo período de 2025.",
       "data_publicacao": "2026-12-02T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-02/juiz-nega-pedido-de-multa-de-condominio-contra-fidc/",
-      "fonte": "ConJur"
+      "url": "https://www.registrodeimoveis.org.br/credito-imobiliario-custeado-por-poupanca-cresce",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Artigo examina entrega de chaves a terceiro em ação de reintegração de posse",
-      "descricao": "Artigo publicado no ConJur analisa se a entrega das chaves do imóvel a alguém que não integra a relação possessória encerra a posse indireta. Os autores sustentam que a ação só perde o objeto quando o autor efetivamente recupera a posse, à luz do Código Civil e do CPC.",
-      "data_publicacao": "2026-12-02T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-02/a-entrega-das-chaves-a-terceiro-e-a-sobrevivencia-da-posse-indireta/",
-      "fonte": "ConJur"
+      "titulo": "Vendas de imóveis de médio e alto padrão recuam 12,4% no terceiro trimestre",
+      "descricao": "Dados apresentados em evento da CBIC indicam queda anual de 12,4% nas vendas de imóveis de médio e alto padrão e de luxo no terceiro trimestre. No mercado imobiliário total, as vendas cresceram 2,7% no período, enquanto os lançamentos desses segmentos recuaram 22,3%.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/vendas-de-imoveis-para-a-classe-media-desaceleram",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Artigo discute redutor de ajuste da reforma tributária em holdings imobiliárias",
-      "descricao": "Análise publicada no ConJur explica como o redutor de ajuste da LC 214/2025 afeta a base de IBS e CBS na alienação de imóveis. O texto também ressalta que a referência a 31 de dezembro de 2026 não cria prazo geral para integralizações em holdings nem altera automaticamente o custo do bem para o Imposto de Renda.",
-      "data_publicacao": "2026-12-01T00:00:00-03:00",
-      "url": "https://www.conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
-      "fonte": "ConJur"
+      "titulo": "ONR lança e-Protocolo que permite ao registro de imóveis iniciar solicitações",
+      "descricao": "O novo e-Protocolo permite que o próprio Registro de Imóveis inicie o protocolo eletrônico e libere acesso às partes para acompanhamento das etapas e pagamentos. A implantação começou em fase de testes no Distrito Federal e será estendida aos demais estados conforme o cronograma regional.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://portaldori.com.br/2026/11/16/novo-e-protocolo-amplia-autonomia-e-transparencia-no-registro-de-imoveis/",
+      "fonte": "Portal RI"
     },
     {
-      "titulo": "STJ afasta usucapião em área com destinação urbanística de risco",
-      "descricao": "A Terceira Turma do STJ afastou o reconhecimento de usucapião sobre área destinada ao armazenamento e comércio de inflamáveis em Brasília. A decisão também retirou indenização por benfeitorias úteis e o direito de retenção, com divergência registrada no julgamento.",
-      "data_publicacao": "2026-12-01T00:00:00-03:00",
-      "url": "https://www.migalhas.com.br/quentes/469634/stj-autoriza-retomada-de-area-de-risco-ocupada-por-familias-ha-20-anos",
-      "fonte": "Migalhas"
+      "titulo": "Jornada Notarial orienta população sobre segurança nas transações imobiliárias",
+      "descricao": "A Jornada Notarial 2026 levou orientações gratuitas sobre compra, venda, escrituras públicas e regularização imobiliária a diferentes cidades. A programação também apresentou a Conta Notarial e recursos do e-Notariado para apoiar operações com segurança jurídica.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Partilha de inventário pode prosseguir apesar de disputa sobre custo de construção",
-      "descricao": "Juízo de sucessões de Joinville homologou a partilha de terreno particular da falecida e da casa construída durante união estável. A controvérsia sobre quem custeou a obra foi remetida a ação própria por exigir produção de provas além do rito do inventário.",
-      "data_publicacao": "2026-11-29T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-29/disputa-sobre-quem-pagou-por-construcao-de-casa-nao-impede-partilha-de-heranca/",
-      "fonte": "ConJur"
+      "titulo": "CNB/CF lança prêmio para propostas de inovação em plataformas notariais",
+      "descricao": "O Colégio Notarial do Brasil lançou o Prêmio de Inovação Notarial 2026 para reunir ideias de tabeliães, substitutos e escreventes sobre as centrais e plataformas digitais do setor. As propostas selecionadas poderiam ser apresentadas no Congresso Notarial Brasileiro de 3 e 4 de dezembro.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Justiça determina restituição de ITBI calculado acima do preço pago pelo imóvel",
-      "descricao": "Uma sentença em Campinas determinou a devolução de R$ 4.589,93 cobrados a mais de um comprador a título de ITBI. Com base no Tema 1.113 do STJ, o juízo afirmou que a prefeitura deve instaurar procedimento próprio antes de afastar o valor declarado na transação.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "STJ define que cotas condominiais ficam fora da recuperação judicial",
-      "descricao": "Artigo no ConJur aborda o Tema 1.391, no qual a Segunda Seção do STJ definiu que cotas condominiais são créditos extraconcursais mesmo quando vencidas antes do pedido de recuperação. A análise destaca que a obrigação acompanha o imóvel e pode ser cobrada perante o juízo cível competente.",
-      "data_publicacao": "2026-11-27T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-27/tema-1-391-do-stj-debitos-condominiais-nao-se-submetem-a-recuperacao-judicial/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "ANOREG/BR divulga orientação sobre CNPJ de titulares e interinos para IBS e CBS",
-      "descricao": "A ANOREG/BR publicou recomendação sobre a inscrição no CNPJ de titulares e interinos de serventias para fins de IBS e CBS. O material organiza orientações tributárias relacionadas à Reforma Tributária para a atividade extrajudicial.",
-      "data_publicacao": "2026-12-02T00:00:00-03:00",
-      "url": "https://www.irib.org.br/anoreg-br-divulga-recomendacao-sobre-inscricao-no-cnpj-de-titulares-e-interinos-para-fins-de-ibs-e-cbs/",
-      "fonte": "IRIB"
-    },
-    {
-      "titulo": "Projeto propõe instrumento particular para transmissão de imóveis de até 60 salários mínimos",
-      "descricao": "Projeto de lei em tramitação propõe alterar o Código Civil para permitir instrumento particular na transmissão de imóveis cujo valor seja igual ou inferior a 60 salários mínimos. A proposta parte do argumento de que a valorização imobiliária tornou defasado o limite vigente para a exigência de escritura pública.",
-      "data_publicacao": "2026-12-02T00:00:00-03:00",
-      "url": "https://www.irib.org.br/pl-altera-codigo-civil-para-permitir-instrumento-particular-na-transmissao-de-imoveis-com-valor-igual-ou-inferior-a-60-salarios-minimos/",
-      "fonte": "IRIB"
-    },
-    {
-      "titulo": "IRIB divulga decisão sobre inventário, cessão de direitos hereditários e registro de imóveis",
-      "descricao": "O IRIB publicou ementa do Conselho Superior da Magistratura de São Paulo sobre escritura de inventário e partilha, cessão de direitos hereditários, doação e indisponibilidade de bens. A decisão aborda a legalidade e a prioridade dos atos registrais conforme o princípio tempus regit actum.",
-      "data_publicacao": "2026-12-02T00:00:00-03:00",
-      "url": "https://www.irib.org.br/escritura-publica-de-inventario-e-partilha-cessao-de-direitos-hereditarios-doacao-renuncia-abdicativa-indisponibilidade-de-bens-legalidade-prioridade-tempus-regit-actum/",
-      "fonte": "IRIB"
+      "titulo": "Artigo discute cautelas patrimoniais em inventários extrajudiciais com menores",
+      "descricao": "Artigo publicado pelo CNB/SP analisa a participação de menores e incapazes em inventários extrajudiciais e os deveres de proteção patrimonial envolvidos. Os autores discutem a atribuição de frações dos bens, a manifestação do Ministério Público e o tratamento do ITCMD após as mudanças normativas recentes.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/30/artigo-inventario-em-cartorio-com-menores-exige-protecao-patrimonial-por-andre-quindere-castelo-branco-domingos-e-guilherme-naoum-pertence-constante/",
+      "fonte": "CNB/SP"
     }
   ]
 }
