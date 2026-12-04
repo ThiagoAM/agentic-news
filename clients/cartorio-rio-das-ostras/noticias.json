@@ -1,16 +1,82 @@
 {
-  "data-busca": "2026-12-03T09:58:00-03:00",
+  "data-busca": "2026-12-04T10:04:38-03:00",
   "noticias": [
-    {"titulo":"Rio das Ostras propõe observatórios de turismo e integração regional","descricao":"O município apresentou, em reunião dos secretários de Turismo da Costa do Sol, a proposta de criar observatórios municipais para reunir dados e apoiar o planejamento do setor. Os participantes também discutiram integração de transportes e avaliação de resultados de ações promocionais.","data_publicacao":"2026-12-02T00:00:00-03:00","url":"https://www.riodasostras.rj.gov.br/rio-das-ostras-propoe-observatorios-de-turismo-e-defende-integracao-na-costa-do-sol/","fonte":"Prefeitura de Rio das Ostras"},
-    {"titulo":"Centro de Formação Artística de Rio das Ostras registra 1.408 inscrições","descricao":"Os cursos de Música, Teatro e Dança para o ano letivo de 2027 somaram 1.408 inscrições, acima do total registrado no ano anterior. A prefeitura informou as datas das provas práticas e do sorteio para os cursos sem avaliação prática ou teórica.","data_publicacao":"2026-12-02T00:00:00-03:00","url":"https://www.riodasostras.rj.gov.br/centro-de-formacao-artistica-tem-mais-de-1400-inscritos-no-processo-seletivo/","fonte":"Prefeitura de Rio das Ostras"},
-    {"titulo":"Monitores escolares concluem formação sobre cidadania e cultura de paz","descricao":"A rede municipal concluiu o curso Escolas Cidadãs, voltado a monitores escolares, com atividades sobre acolhimento e encaminhamento de demandas no ambiente escolar. A formação combinou encontros presenciais, estudos online e uma etapa de troca e avaliação das experiências.","data_publicacao":"2026-12-02T00:00:00-03:00","url":"https://www.riodasostras.rj.gov.br/monitores-escolares-de-rio-das-ostras-participam-de-formacao-sobre-cidadania-e-cultura-de-paz/","fonte":"Prefeitura de Rio das Ostras"},
-    {"titulo":"Rio cria programa de regularização de dívidas de ICMS com descontos","descricao":"A Lei Complementar estadual 234/2026 instituiu programa para regularizar créditos de ICMS, com redução de até 95% de juros e multas para pagamento à vista em determinadas condições. O prazo de adesão vai até 23 de dezembro, e a norma também prevê medidas específicas para débitos dos setores de petróleo e gás.","data_publicacao":"2026-12-01T00:00:00-03:00","url":"https://www.alerj.rj.gov.br/Visualizar/Noticia/89272","fonte":"Agência Alerj"},
-    {"titulo":"Lei do Rio estabelece regras para renegociação de dívidas com o Estado","descricao":"A Lei Complementar estadual 233/2026 permite transações de débitos tributários e não tributários, com descontos e parcelamentos que variam conforme o perfil do devedor. A norma também prevê compensação de parte de dívidas de ICMS com precatórios e créditos acumulados, observados os limites legais.","data_publicacao":"2026-11-17T00:00:00-03:00","url":"https://www.alerj.rj.gov.br/Visualizar/Noticia/89051","fonte":"Agência Alerj"},
-    {"titulo":"TJ-SP reconhece usucapião extraordinária de terreno ocupado há mais de 30 anos","descricao":"A Justiça de São Paulo reconheceu a usucapião extraordinária de um lote ocupado pela autora por mais de três décadas. A decisão considerou a continuidade da posse e o pagamento das parcelas do financiamento, IPTU e contas do imóvel.","data_publicacao":"2026-12-02T00:00:00-03:00","url":"https://conjur.com.br/2026-dez-02/juiza-concede-usucapiao-extraordinaria-sobre-imovel-de-irmao-falecido/","fonte":"ConJur"},
-    {"titulo":"Juiz rejeita multa de condomínio contra fundo que encerrou antecipação de cotas","descricao":"Uma vara cível de Praia Grande rejeitou a multa pedida por um condomínio após o encerramento antecipado de contrato de cessão de créditos condominiais. O juiz entendeu que o instrumento permitia a denúncia sem ônus e que o fundo tinha discricionariedade para adquirir os créditos.","data_publicacao":"2026-12-02T00:00:00-03:00","url":"https://conjur.com.br/2026-dez-02/juiz-nega-pedido-de-multa-de-condominio-contra-fidc/","fonte":"ConJur"},
-    {"titulo":"Artigo examina entrega de chaves a terceiro em ação de reintegração de posse","descricao":"Artigo publicado no ConJur analisa se a entrega das chaves do imóvel a alguém que não integra a relação possessória encerra a posse indireta. Os autores sustentam que a ação só perde o objeto quando o autor efetivamente recupera a posse, à luz do Código Civil e do CPC.","data_publicacao":"2026-12-02T00:00:00-03:00","url":"https://conjur.com.br/2026-dez-02/a-entrega-das-chaves-a-terceiro-e-a-sobrevivencia-da-posse-indireta/","fonte":"ConJur"},
-    {"titulo":"CNJ publica resolução sobre cessão de créditos de precatórios","descricao":"A Resolução CNJ 705/2026 regulamenta a cessão de créditos de precatórios. O Colégio Notarial do Brasil divulgou a norma, que trata de um tema relacionado à formalização e à segurança jurídica de transferências de créditos.","data_publicacao":"2026-11-19T00:00:00-03:00","url":"https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/","fonte":"Colégio Notarial do Brasil"},
-    {"titulo":"CNB lança prêmio para propostas de inovação em plataformas notariais","descricao":"O Conselho Federal do Colégio Notarial do Brasil lançou prêmio para receber propostas de melhoria das centrais e plataformas digitais usadas pelos tabelionatos. Ideias selecionadas poderão ser apresentadas no Notariado Lab durante o Congresso Notarial Brasileiro de dezembro.","data_publicacao":"2026-11-16T00:00:00-03:00","url":"https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/","fonte":"Colégio Notarial do Brasil"},
-    {"titulo":"Jornada Notarial 2026 orienta população sobre segurança em negócios imobiliários","descricao":"A Jornada Notarial promovida pelo CNB/CF e pelas seccionais realizou ações de orientação sobre compra, venda e documentação de imóveis. A programação também apresentou a Conta Notarial e recursos do e-Notariado ao público.","data_publicacao":"2026-11-10T00:00:00-03:00","url":"https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/","fonte":"Colégio Notarial do Brasil"}
+    {
+      "titulo": "Rio das Ostras estende o Festival de Frutos do Mar neste fim de semana",
+      "descricao": "O Festival de Frutos do Mar retorna à Praia do Cemitério entre 4 e 6 de dezembro, com gastronomia e música. A programação vai até a noite de domingo, com horários diferentes para cada dia.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15012",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Sala do Empreendedor de Rio das Ostras registra mil atendimentos em quatro meses",
+      "descricao": "A Sala do Empreendedor municipal alcançou mil atendimentos nos primeiros quatro meses de funcionamento. O serviço oferece orientação, apoio à formalização e regularização de negócios e esclarecimento de dúvidas de empresários e trabalhadores.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15010",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Rio das Ostras abre inscrições para a 5ª Regata de Vela Partiu Verão",
+      "descricao": "A regata será realizada em 13 de dezembro na Praia do Centro e espera reunir cerca de 60 velejadores da região. As inscrições são gratuitas e incluem diferentes classes de embarcações.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15006",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Águas do Rio levará atendimento itinerante a seis municípios fluminenses em dezembro",
+      "descricao": "Equipes da concessionária atenderão moradores do Rio de Janeiro, Nova Iguaçu, Belford Roxo, São João de Meriti, São Gonçalo e Itaboraí ao longo de dezembro. O serviço inclui esclarecimento de dúvidas, solicitações comerciais e negociação de débitos.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.aguasdorio.com.br/na-reta-final-do-ano-atendimento-itinerante-da-aguas-do-rio-percorre-seis-municipios-fluminenses/",
+      "fonte": "Águas do Rio"
+    },
+    {
+      "titulo": "Rio+Saneamento fará atendimento itinerante em nove municípios do interior do estado",
+      "descricao": "O programa Rio+Perto de Você realizará ações em dezembro nas regiões Norte e Serrana do Rio de Janeiro. Os moradores poderão pedir serviços comerciais, atualizar cadastros, solicitar ligações de água e consultar os critérios da Tarifa Social.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://riodasostras.com.br/noticias/index.php?noticia=15005",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "ConJur: bem conhecido e fora do inventário pode ser incluído em sobrepartilha, defende artigo",
+      "descricao": "Artigo publicado pela ConJur sustenta que um bem omitido do inventário pode ser objeto de sobrepartilha mesmo quando os herdeiros já o conheciam. O texto aponta divergência jurisprudencial sobre a pena de sonegados e discute os limites do PL 4/2025.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "ConJur: artigo analisa o tratamento de recebíveis imobiliários na transição tributária",
+      "descricao": "Artigo da ConJur examina como PIS, Cofins, IBS e CBS podem incidir sobre aluguéis e pagamentos de vendas imobiliárias que atravessam a mudança tributária de 2026 para 2027. O texto destaca a necessidade de distinguir o período da operação, o momento do recebimento e as obrigações fiscais e documentais aplicáveis.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "ConJur: condenações definitivas por improbidade culposa não podem ser rescindidas, decide STJ",
+      "descricao": "A Segunda Turma do STJ afastou a rescisão de uma condenação definitiva por improbidade culposa, ao aplicar os entendimentos do STF sobre a antiga Lei de Improbidade Administrativa. O julgamento tratou da preservação da coisa julgada em processos encerrados antes da nova lei.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/nao-cabe-a-rescisao-de-condenacao-por-improbidade-culposa/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Jornada Notarial orientou moradores sobre segurança em transações imobiliárias",
+      "descricao": "A Jornada Notarial 2026 promoveu atendimentos gratuitos em diferentes cidades para explicar cuidados em compras e vendas de imóveis, escrituras e regularização imobiliária. A programação também apresentou a Conta Notarial e recursos do e-Notariado.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNB/CF lança prêmio para ideias de inovação em plataformas notariais",
+      "descricao": "O Colégio Notarial do Brasil lançou um prêmio para reunir propostas de tabeliães, substitutos e escreventes sobre as centrais e plataformas digitais do notariado. As ideias selecionadas poderiam ser apresentadas durante o Congresso Notarial Brasileiro, realizado em 3 e 4 de dezembro.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Artigo do CNB/SP analisa proteção patrimonial em inventários com menores",
+      "descricao": "Artigo publicado pelo CNB/SP discute cautelas em inventários extrajudiciais com menores ou incapazes, incluindo a composição da partilha e a atuação do Ministério Público. Os autores também comentam os efeitos da dispensa de pagamento antecipado do ITCMD para a escritura.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/30/artigo-inventario-em-cartorio-com-menores-exige-protecao-patrimonial-por-andre-quindere-castelo-branco-domingos-e-guilherme-naoum-pertence-constante/",
+      "fonte": "CNB/SP"
+    }
   ]
 }
