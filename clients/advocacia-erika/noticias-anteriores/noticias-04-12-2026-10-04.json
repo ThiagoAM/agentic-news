@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-04T10:04:38-03:00",
+  "noticias": [
+    {
+      "titulo": "Conjur: bem conhecido e fora do inventário pode ser incluído em sobrepartilha, defende artigo",
+      "descricao": "Artigo publicado pela ConJur sustenta que um bem omitido do inventário pode ser objeto de sobrepartilha mesmo quando os herdeiros já o conheciam. O texto aponta divergência jurisprudencial sobre a aplicação da pena de sonegados e discute os limites do PL 4/2025.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "STJ: vínculo familiar não basta para reconhecer usucapião de imóvel de ascendente",
+      "descricao": "A Quarta Turma do STJ afastou a usucapião porque a ocupação do imóvel de um ascendente foi considerada precária diante da tolerância familiar e da oposição de outros herdeiros. A decisão ressalva que a usucapião entre herdeiros não é proibida, mas exige prova de posse exclusiva como proprietário e sem oposição.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.anoreg.org.br/site/vinculo-familiar-nao-assegura-direito-a-usucapiao/",
+      "fonte": "ANOREG-BR"
+    },
+    {
+      "titulo": "Cadastro de Imóveis Brasileiros alcançará imóveis de todos os municípios em janeiro de 2027",
+      "descricao": "A inscrição no Cadastro de Imóveis Brasileiros passará a abranger os imóveis de todos os municípios em janeiro de 2027, após a implantação inicial nas capitais e no Distrito Federal. O código deverá ser usado gradualmente em operações imobiliárias e depende, inicialmente, da atualização cadastral municipal.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://colegioregistralrs.org.br/noticias/21957/cpf-do-imovel-cib-passa-a-ser-obrigatorio-em-todo-o-pais-em-janeiro-de-2027-entenda-o-que-muda/",
+      "fonte": "Colégio Registral do Rio Grande do Sul"
+    },
+    {
+      "titulo": "Decreto altera regras da CBS para construção civil e mercado imobiliário",
+      "descricao": "Decreto publicado pelo governo federal alterou regras da Contribuição sobre Bens e Serviços aplicáveis ao regime de bens imóveis. Em incorporações e parcelamentos do solo, cada pagamento passa a considerar a alíquota vigente na data de alienação da unidade.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/",
+      "fonte": "CBIC"
+    },
+    {
+      "titulo": "Itaú passa a oferecer financiamento do Minha Casa, Minha Vida para imóveis usados na Faixa 3",
+      "descricao": "O Itaú confirmou a entrada no Minha Casa, Minha Vida com uma linha voltada a imóveis usados da Faixa 3, para famílias com renda mensal de R$ 5 mil a R$ 9,6 mil e imóveis de até R$ 400 mil. O banco também passará a operar a linha Pró-Cotista, financiada com recursos do FGTS fora do programa.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://imoveis.grupoolx.com.br/datazap/estudos-e-pesquisas/datazap-report-141",
+      "fonte": "DataZAP"
+    },
+    {
+      "titulo": "Financiamentos imobiliários com recursos da poupança crescem 11,1% em outubro",
+      "descricao": "Segundo dados da Abecip, os financiamentos imobiliários com recursos da poupança avançaram 11,1% em outubro ante setembro e 2% na comparação anual. No acumulado de janeiro a outubro, foram financiados 456,3 mil imóveis, alta de 23,7% em relação ao mesmo período de 2025.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/credito-imobiliario-custeado-por-poupanca-cresce",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Vendas de imóveis de médio e alto padrão recuam 12,4% no terceiro trimestre",
+      "descricao": "Dados apresentados em evento da CBIC indicam queda anual de 12,4% nas vendas de imóveis de médio e alto padrão e de luxo no terceiro trimestre. No mercado imobiliário total, as vendas cresceram 2,7% no período, enquanto os lançamentos desses segmentos recuaram 22,3%.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/vendas-de-imoveis-para-a-classe-media-desaceleram",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "ONR lança e-Protocolo que permite ao registro de imóveis iniciar solicitações",
+      "descricao": "O novo e-Protocolo permite que o próprio Registro de Imóveis inicie o protocolo eletrônico e libere acesso às partes para acompanhamento das etapas e pagamentos. A implantação começou em fase de testes no Distrito Federal e será estendida aos demais estados conforme o cronograma regional.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://portaldori.com.br/2026/11/16/novo-e-protocolo-amplia-autonomia-e-transparencia-no-registro-de-imoveis/",
+      "fonte": "Portal RI"
+    },
+    {
+      "titulo": "Jornada Notarial orienta população sobre segurança nas transações imobiliárias",
+      "descricao": "A Jornada Notarial 2026 levou orientações gratuitas sobre compra, venda, escrituras públicas e regularização imobiliária a diferentes cidades. A programação também apresentou a Conta Notarial e recursos do e-Notariado para apoiar operações com segurança jurídica.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNB/CF lança prêmio para propostas de inovação em plataformas notariais",
+      "descricao": "O Colégio Notarial do Brasil lançou o Prêmio de Inovação Notarial 2026 para reunir ideias de tabeliães, substitutos e escreventes sobre as centrais e plataformas digitais do setor. As propostas selecionadas poderiam ser apresentadas no Congresso Notarial Brasileiro de 3 e 4 de dezembro.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Artigo discute cautelas patrimoniais em inventários extrajudiciais com menores",
+      "descricao": "Artigo publicado pelo CNB/SP analisa a participação de menores e incapazes em inventários extrajudiciais e os deveres de proteção patrimonial envolvidos. Os autores discutem a atribuição de frações dos bens, a manifestação do Ministério Público e o tratamento do ITCMD após as mudanças normativas recentes.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/30/artigo-inventario-em-cartorio-com-menores-exige-protecao-patrimonial-por-andre-quindere-castelo-branco-domingos-e-guilherme-naoum-pertence-constante/",
+      "fonte": "CNB/SP"
+    }
+  ]
+}
