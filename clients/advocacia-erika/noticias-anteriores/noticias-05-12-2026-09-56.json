@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-05T09:56:46-03:00",
+  "noticias": [
+    {
+      "titulo": "ConJur: insumos da construção não podem ser deduzidos do ISS",
+      "descricao": "A ConJur relata entendimento do STJ de que materiais adquiridos de terceiros para obras não podem ser abatidos da base do ISS. A discussão delimita a incidência municipal sobre serviços de construção civil.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/insumos-da-construcao-civil-nao-sao-dedutiveis-da-base-de-calculo-do-iss/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "ConJur analisa o redutor de ajuste para holdings imobiliárias",
+      "descricao": "Artigo da ConJur examina como o redutor de ajuste da reforma tributária pode afetar a futura tributação de imóveis mantidos por holdings. O texto destaca as regras de transição do IBS e da CBS e a necessidade de observar os requisitos legais para cada patrimônio.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "ConJur discute tributação de aluguéis e recebíveis na transição para 2027",
+      "descricao": "Artigo publicado pela ConJur analisa como a passagem do PIS e da Cofins para IBS e CBS afeta aluguéis e pagamentos imobiliários entre 2026 e 2027. A análise diferencia a origem das receitas e o momento de recebimento para discutir as regras aplicáveis.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Migalhas questiona a urgência de integralizar imóveis até o fim de 2026",
+      "descricao": "Artigo do Migalhas avalia os efeitos da data de 31 de dezembro de 2026 para imóveis transferidos a holdings. O texto ressalta que a mudança não elimina todo mecanismo de redutor após essa data e recomenda distinguir a constituição, a manutenção e a formação futura do benefício.",
+      "data_publicacao": "2026-11-23T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/468614/integralizar-imoveis-ate-dezembro-de-2026-oportunidade-ou-uma-decisao-precipitada",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Cadastro Imobiliário Brasileiro alcançará todos os municípios em 2027",
+      "descricao": "A partir de janeiro, municípios ainda fora da primeira etapa passarão a integrar o Cadastro Imobiliário Brasileiro, que atribui um identificador a cada imóvel. A expansão nacional deve ocorrer de forma gradual e depende da integração dos dados cadastrais locais.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/Noticias.php?noticia=15041",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Decreto atualiza regras da CBS para construção civil e mercado imobiliário",
+      "descricao": "Decreto federal alterou disposições da CBS para operações com imóveis e construção civil. Entre os efeitos descritos pela CBIC, pagamentos em incorporações e parcelamentos do solo passam a considerar a alíquota vigente na data de alienação da unidade.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/",
+      "fonte": "CBIC"
+    },
+    {
+      "titulo": "STJ afasta usucapião de imóvel de ascendente por tolerância familiar",
+      "descricao": "A Quarta Turma do STJ considerou insuficiente a ocupação de imóvel de ascendente diante da tolerância familiar e da oposição de outros herdeiros. O tribunal ressaltou que a usucapião entre herdeiros exige demonstração de posse exclusiva, exercida como proprietário e sem oposição.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.anoreg.org.br/site/vinculo-familiar-nao-assegura-direito-a-usucapiao/",
+      "fonte": "ANOREG-BR"
+    },
+    {
+      "titulo": "Jornada Notarial orienta sobre segurança em transações imobiliárias",
+      "descricao": "A mobilização nacional do CNB/CF levou orientações gratuitas sobre compra e venda de imóveis, escrituras e regularização a diferentes localidades. A programação apresentou a Conta Notarial como recurso para vincular pagamentos às condições pactuadas pelas partes.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNB/CF lança prêmio para inovação nas plataformas digitais notariais",
+      "descricao": "O Colégio Notarial do Brasil abriu chamada para que tabeliães, substitutos e escreventes apresentassem propostas de melhorias para plataformas do notariado. Ideias selecionadas poderiam ser apresentadas no espaço de inovação do Congresso Notarial Brasileiro.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNJ aprova parâmetros nacionais para cessões de precatórios",
+      "descricao": "A resolução aprovada pelo CNJ prevê escritura pública para que a cessão de créditos produza efeitos perante os tribunais, além de registro e comunicação eletrônica. O CNB/CF destaca o papel dos tabeliães no registro e na rastreabilidade dessas operações.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnj-aprova-resolucao-nacional-sobre-cessao-de-precatorios/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNB/SP analisa cautelas em inventários extrajudiciais com menores",
+      "descricao": "Artigo divulgado pelo CNB/SP discute a proteção patrimonial de menores e incapazes em inventários feitos em cartório. Os autores tratam da composição das frações dos bens, da atuação do Ministério Público e dos efeitos das mudanças sobre o ITCMD.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/30/artigo-inventario-em-cartorio-com-menores-exige-protecao-patrimonial-por-andre-quindere-castelo-branco-domingos-e-guilherme-naoum-pertence-constante/",
+      "fonte": "CNB/SP"
+    }
+  ]
+}

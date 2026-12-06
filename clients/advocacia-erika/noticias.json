@@ -1,82 +1,89 @@
 {
-  "data-busca": "2026-12-05T09:56:46-03:00",
+  "data-busca": "2026-12-06T10:03:19-03:00",
   "noticias": [
     {
-      "titulo": "ConJur: insumos da construção não podem ser deduzidos do ISS",
-      "descricao": "A ConJur relata entendimento do STJ de que materiais adquiridos de terceiros para obras não podem ser abatidos da base do ISS. A discussão delimita a incidência municipal sobre serviços de construção civil.",
+      "titulo": "Novo regulamento do IBS e da CBS traz regras para operações imobiliárias",
+      "descricao": "Reportagem do Portas explica alterações do Decreto nº 13.194/2026 para vendas na planta, sinal, caução, permutas, administração imobiliária e redutor de ajuste. O texto também destaca pontos operacionais que ainda dependem de esclarecimento para a transição tributária.",
+      "data_publicacao": "2026-12-04T11:14:00-03:00",
+      "url": "https://portas.com.br/noticias/reforma-tributaria-mercado-imobiliario-novas-regras/",
+      "fonte": "Portas"
+    },
+    {
+      "titulo": "Regulamento do IBS e da CBS esclarece questões de locação e venda de imóveis",
+      "descricao": "A Loft resume mudanças recentes sobre caução, sinal, venda parcelada e administração de condomínios no regime imobiliário. A análise também aponta que a emissão da nota fiscal de aluguel e outros procedimentos ainda aguardam definições específicas.",
+      "data_publicacao": "2026-12-05T00:00:00-03:00",
+      "url": "https://portal.loft.com.br/regulamento-do-ibs-e-da-cbs/",
+      "fonte": "Loft"
+    },
+    {
+      "titulo": "Distratos alcançam 17,4% das vendas de imóveis novos no terceiro trimestre",
+      "descricao": "Levantamento com 19 incorporadoras apontou R$ 1,8 bilhão em vendas canceladas, com participação expressiva do Minha Casa, Minha Vida. O setor também acompanha discussão no STJ sobre a Lei do Distrato, cujo julgamento previsto para dezembro foi adiado.",
+      "data_publicacao": "2026-12-03T10:13:00-03:00",
+      "url": "https://portas.com.br/noticias/distratos-sobem-a-174-das-vendas-com-avanco-no-mcmv/",
+      "fonte": "Portas"
+    },
+    {
+      "titulo": "CGJ/SP solicita informações sobre ações envolvendo delegações de cartórios",
+      "descricao": "A Corregedoria-Geral da Justiça de São Paulo pediu aos juízes que informem, em dez dias, ações em que ex-titulares ou interinos busquem reintegração ou efetivação em serventias extrajudiciais. A medida pretende dar ciência da situação das unidades aos candidatos na sessão de escolha dos concursos.",
+      "data_publicacao": "2026-12-04T08:07:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/04/cgj-sp-pede-aos-juizes-que-informem-em-10-dias-acoes-de-ex-titulares-e-interinos-que-buscam-reintegracao-ou-efetivacao-em-cartorios-para-ciencia-dos-candidatos-dos-concursos/",
+      "fonte": "Portal do RI"
+    },
+    {
+      "titulo": "Decisão registral trata da prova de sub-rogação de imóvel adquirido com doação",
+      "descricao": "A 1ª Vara de Registros Públicos de São Paulo manteve a recusa de averbação de nua-propriedade como exclusiva porque os documentos apresentados não comprovaram a anuência do ex-cônjuge nem trouxeram decisão judicial homologatória adequada. A decisão indicou os documentos que poderiam suprir a exigência no caso analisado.",
+      "data_publicacao": "2026-12-04T08:06:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/04/1avrp-sp-exclusao-da-nua-propriedade-da-comunhao-por-sub-rogacao-de-numerario-doado-exige-anuencia-do-ex-conjuge-ou-titulo-judicial-termo-de-audiencia-sem-homologacao-nao-basta-qu/",
+      "fonte": "Portal do RI"
+    },
+    {
+      "titulo": "Permuta de frações imobiliárias exige regularização de sucessões anteriores",
+      "descricao": "Em dúvida registral, a 1ª Vara de Registros Públicos de São Paulo manteve a recusa de registro de acordo de permuta de frações ideais entre familiares. O juízo entendeu que a homologação do acordo não substituía a formalização das transmissões hereditárias intermediárias necessárias para preservar a continuidade registral.",
+      "data_publicacao": "2026-12-04T08:06:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/04/1avrp-sp-permuta-de-fracoes-ideais-homologada-judicialmente-nao-ingressa-no-registro-sem-a-previa-regularizacao-das-sucessoes-que-antecederam-o-acordo-continuidade-duvida-proceden/",
+      "fonte": "Portal do RI"
+    },
+    {
+      "titulo": "Registro de imóveis é apontado como possível suporte ao mercado de créditos de carbono",
+      "descricao": "Em congresso internacional, uma registradora brasileira apresentou proposta de usar o Livro 3 e as matrículas para acompanhar créditos de carbono vinculados a imóveis e projetos florestais. A certificação e a mensuração permaneceriam com os órgãos ambientais, enquanto a iniciativa ainda depende de regulamentação do CNJ.",
+      "data_publicacao": "2026-12-04T08:05:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/04/registro-de-imoveis-brasileiro-propoe-em-congresso-internacional-na-africa-do-sul-usar-o-livro-3-e-as-matriculas-para-dar-seguranca-juridica-ao-mercado-de-creditos-de-carbono/",
+      "fonte": "Portal do RI"
+    },
+    {
+      "titulo": "IRIB elege nova diretoria para o biênio 2027–2028",
+      "descricao": "Associados do Instituto de Registro Imobiliário do Brasil elegeram a chapa Integração para o Futuro para o próximo biênio. Ana Cristina de Souza Maia, registradora em Mariana (MG), foi escolhida para presidir o Instituto.",
+      "data_publicacao": "2026-12-04T08:05:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/04/irib-elege-a-chapa-integracao-para-o-futuro-para-a-gestao-2027-2028-ana-cristina-de-souza-maia-sera-a-primeira-registradora-a-presidir-o-instituto/",
+      "fonte": "Portal do RI"
+    },
+    {
+      "titulo": "Projeto propõe elevar limite para transferir imóveis por instrumento particular",
+      "descricao": "O Projeto de Lei nº 2.103/2026 propõe aumentar de 30 para 60 salários mínimos o valor até o qual negócios imobiliários poderiam ser formalizados sem escritura pública. A proposta ainda tramita na Câmara e mantém obrigatório o registro do título no Registro de Imóveis para a transferência da propriedade.",
+      "data_publicacao": "2026-12-04T08:07:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/04/projeto-de-lei-eleva-de-30-para-60-salarios-minimos-o-limite-para-transferir-imovel-por-instrumento-particular-sem-escritura-publica/",
+      "fonte": "Portal do RI"
+    },
+    {
+      "titulo": "Justiça admite registro de arrematação após ciência dos titulares do imóvel",
+      "descricao": "A 1ª Vara de Registros Públicos de São Paulo determinou o registro de carta de arrematação de imóvel oferecido à penhora por coproprietário e levado a leilão em execução fiscal contra uma empresa. A sentença considerou relevante a ciência dos coproprietários e do cônjuge sobre a alienação, sem afastar a qualificação registral dos títulos judiciais.",
+      "data_publicacao": "2026-12-04T08:07:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/04/1avrp-sp-carta-de-arrematacao-extraida-de-execucao-fiscal-contra-pessoa-juridica-pode-ser-registrada-quando-o-coproprietario-ofereceu-o-imovel-a-penhora-e-os-titulares-foram-cientificados-do-leilao/",
+      "fonte": "Portal do RI"
+    },
+    {
+      "titulo": "Terrenos contaminados reabilitados ampliam opções de uso imobiliário em São Paulo",
+      "descricao": "Reportagem informa que 103 áreas da capital paulista receberam termos de reabilitação da Cetesb em 2025, em sua maioria para usos residenciais, comerciais ou mistos. A liberação é vinculada à finalidade declarada e depende de avaliação ambiental e das medidas de controle previstas para cada terreno.",
       "data_publicacao": "2026-12-01T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-01/insumos-da-construcao-civil-nao-sao-dedutiveis-da-base-de-calculo-do-iss/",
-      "fonte": "ConJur"
+      "url": "https://exame.com/mercado-imobiliario/antiga-fabrica-da-kibon-esta-entre-terrenos-contaminados-recuperados-em-sp-em-2025/",
+      "fonte": "Exame"
     },
     {
-      "titulo": "ConJur analisa o redutor de ajuste para holdings imobiliárias",
-      "descricao": "Artigo da ConJur examina como o redutor de ajuste da reforma tributária pode afetar a futura tributação de imóveis mantidos por holdings. O texto destaca as regras de transição do IBS e da CBS e a necessidade de observar os requisitos legais para cada patrimônio.",
-      "data_publicacao": "2026-12-01T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "ConJur discute tributação de aluguéis e recebíveis na transição para 2027",
-      "descricao": "Artigo publicado pela ConJur analisa como a passagem do PIS e da Cofins para IBS e CBS afeta aluguéis e pagamentos imobiliários entre 2026 e 2027. A análise diferencia a origem das receitas e o momento de recebimento para discutir as regras aplicáveis.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Migalhas questiona a urgência de integralizar imóveis até o fim de 2026",
-      "descricao": "Artigo do Migalhas avalia os efeitos da data de 31 de dezembro de 2026 para imóveis transferidos a holdings. O texto ressalta que a mudança não elimina todo mecanismo de redutor após essa data e recomenda distinguir a constituição, a manutenção e a formação futura do benefício.",
-      "data_publicacao": "2026-11-23T00:00:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/468614/integralizar-imoveis-ate-dezembro-de-2026-oportunidade-ou-uma-decisao-precipitada",
+      "titulo": "Artigo analisa efeito da data de registro de imóveis em holdings na transição tributária",
+      "descricao": "Artigo do Migalhas examina como o registro da titularidade até 31 de dezembro de 2026 pode afetar o cálculo do redutor de ajuste para imóveis mantidos por empresas contribuintes de IBS e CBS. O texto ressalta que o efeito depende do perfil do vendedor e da operação, e distingue holdings imobiliárias de pessoas físicas que vendem eventualmente.",
+      "data_publicacao": "2026-11-17T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/468760/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026",
       "fonte": "Migalhas"
-    },
-    {
-      "titulo": "Cadastro Imobiliário Brasileiro alcançará todos os municípios em 2027",
-      "descricao": "A partir de janeiro, municípios ainda fora da primeira etapa passarão a integrar o Cadastro Imobiliário Brasileiro, que atribui um identificador a cada imóvel. A expansão nacional deve ocorrer de forma gradual e depende da integração dos dados cadastrais locais.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/Noticias.php?noticia=15041",
-      "fonte": "Portal Rio das Ostras"
-    },
-    {
-      "titulo": "Decreto atualiza regras da CBS para construção civil e mercado imobiliário",
-      "descricao": "Decreto federal alterou disposições da CBS para operações com imóveis e construção civil. Entre os efeitos descritos pela CBIC, pagamentos em incorporações e parcelamentos do solo passam a considerar a alíquota vigente na data de alienação da unidade.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/",
-      "fonte": "CBIC"
-    },
-    {
-      "titulo": "STJ afasta usucapião de imóvel de ascendente por tolerância familiar",
-      "descricao": "A Quarta Turma do STJ considerou insuficiente a ocupação de imóvel de ascendente diante da tolerância familiar e da oposição de outros herdeiros. O tribunal ressaltou que a usucapião entre herdeiros exige demonstração de posse exclusiva, exercida como proprietário e sem oposição.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://www.anoreg.org.br/site/vinculo-familiar-nao-assegura-direito-a-usucapiao/",
-      "fonte": "ANOREG-BR"
-    },
-    {
-      "titulo": "Jornada Notarial orienta sobre segurança em transações imobiliárias",
-      "descricao": "A mobilização nacional do CNB/CF levou orientações gratuitas sobre compra e venda de imóveis, escrituras e regularização a diferentes localidades. A programação apresentou a Conta Notarial como recurso para vincular pagamentos às condições pactuadas pelas partes.",
-      "data_publicacao": "2026-11-10T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "CNB/CF lança prêmio para inovação nas plataformas digitais notariais",
-      "descricao": "O Colégio Notarial do Brasil abriu chamada para que tabeliães, substitutos e escreventes apresentassem propostas de melhorias para plataformas do notariado. Ideias selecionadas poderiam ser apresentadas no espaço de inovação do Congresso Notarial Brasileiro.",
-      "data_publicacao": "2026-11-16T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "CNJ aprova parâmetros nacionais para cessões de precatórios",
-      "descricao": "A resolução aprovada pelo CNJ prevê escritura pública para que a cessão de créditos produza efeitos perante os tribunais, além de registro e comunicação eletrônica. O CNB/CF destaca o papel dos tabeliães no registro e na rastreabilidade dessas operações.",
-      "data_publicacao": "2026-11-10T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnj-aprova-resolucao-nacional-sobre-cessao-de-precatorios/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "CNB/SP analisa cautelas em inventários extrajudiciais com menores",
-      "descricao": "Artigo divulgado pelo CNB/SP discute a proteção patrimonial de menores e incapazes em inventários feitos em cartório. Os autores tratam da composição das frações dos bens, da atuação do Ministério Público e dos efeitos das mudanças sobre o ITCMD.",
-      "data_publicacao": "2026-11-30T00:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/11/30/artigo-inventario-em-cartorio-com-menores-exige-protecao-patrimonial-por-andre-quindere-castelo-branco-domingos-e-guilherme-naoum-pertence-constante/",
-      "fonte": "CNB/SP"
     }
   ]
 }
