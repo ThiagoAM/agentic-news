@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-05T09:56:46-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio das Ostras organiza dois departamentos para planejar o turismo",
+      "descricao": "O município estruturou um Observatório do Turismo para acompanhar indicadores e apoiar o planejamento setorial, além de uma Film Commission para orientar produções audiovisuais interessadas em gravar na cidade. Segundo a notícia, as novas áreas reorganizam a secretaria sem criar cargos.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15038",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Rio das Ostras oferece apoio presencial para acessar serviços digitais",
+      "descricao": "O Centro de Cidadania no Âncora passou a orientar moradores sobre o aplicativo Colab e o Portal de Serviços Digitais do município. O local também oferece acesso gratuito à internet e suporte para utilizar serviços e agendamentos municipais.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://riodasostras.com.br/noticias/index.php?noticia=15040",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Estudantes de Rio das Ostras recebem medalhas em olimpíada financeira",
+      "descricao": "Cinco alunos da rede municipal foram premiados na edição de 2026 da Olimpíada do Tesouro Direto de Educação Financeira, entre 778 participantes da cidade. A prova abordou inflação, orçamento, investimentos e uso consciente do dinheiro.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://riodasostras.com.br/noticias/index.php?noticia=15033",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Seeduc e UNICEF ampliam formação profissional na rede estadual do RJ",
+      "descricao": "Uma iniciativa da Secretaria de Estado de Educação, UNICEF e Roda Educativa alcançou 15 escolas e ouviu mais de 400 estudantes ao longo de 2026. O projeto inclui oficinas, formação de educadores e atividades para aproximar jovens do trabalho e de oportunidades de capacitação.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://www.seeduc.rj.gov.br/not%C3%ADcias?fromSearch=true",
+      "fonte": "Seeduc-RJ"
+    },
+    {
+      "titulo": "Árvore de Natal de Botafogo será inaugurada neste domingo",
+      "descricao": "A estrutura de 80 metros na Praia de Botafogo será inaugurada em 6 de dezembro, com apresentação musical e iluminação diária até 6 de janeiro. A CET-Rio programou operação de trânsito e recomenda que o público priorize o transporte coletivo.",
+      "data_publicacao": "2026-12-04T17:14:00-03:00",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/rj-arvore-de-natal-da-enseada-de-botafogo-e-inaugurada-neste-domingo",
+      "fonte": "Radioagência Nacional"
+    },
+    {
+      "titulo": "ConJur: insumos da construção civil não podem ser deduzidos do ISS",
+      "descricao": "A ConJur informa que o STJ afastou a dedução, da base do ISS, de materiais comprados de terceiros e empregados em obras. A decisão trata dos limites da tributação municipal dos serviços de construção civil.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/insumos-da-construcao-civil-nao-sao-dedutiveis-da-base-de-calculo-do-iss/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "ConJur examina o redutor tributário aplicável às holdings imobiliárias",
+      "descricao": "Artigo da ConJur explica como o redutor de ajuste pode reduzir a base de IBS e CBS em futuras vendas de imóveis por empresas no regime regular. O texto discute os parâmetros de transição e observa que o marco de 2026 não obriga a antecipar integralizações.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "ConJur analisa recebíveis imobiliários na transição para IBS e CBS",
+      "descricao": "Artigo da ConJur discute como a mudança tributária pode alcançar aluguéis e vendas cuja origem é anterior a 2027, considerando quando cada receita se torna tributável. A análise destaca dúvidas distintas sobre PIS/Cofins, CBS e IBS em receitas recebidas após a transição.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Jornada Notarial promove orientação sobre compra e venda segura de imóveis",
+      "descricao": "A iniciativa nacional do CNB/CF reuniu cartórios e seccionais para orientar a população sobre escrituras, documentação e regularização imobiliária. A edição também apresentou a Conta Notarial como instrumento para condicionar a liberação de valores aos termos negociados.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNB/CF abre prêmio para propostas de inovação notarial",
+      "descricao": "O Colégio Notarial do Brasil lançou uma premiação para reunir ideias de profissionais sobre melhorias nas plataformas digitais do setor. As propostas selecionadas poderiam ser apresentadas no espaço Notariado Lab do Congresso Notarial Brasileiro.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "CNJ aprova regra nacional para cessão de créditos de precatórios",
+      "descricao": "A nova resolução prevê escritura pública para dar eficácia às cessões de precatórios perante os tribunais, além de registro e comunicação eletrônica. O CNB/CF destaca a participação do tabelião na comunicação da negociação e na rastreabilidade dos atos.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnj-aprova-resolucao-nacional-sobre-cessao-de-precatorios/",
+      "fonte": "Colégio Notarial do Brasil"
+    }
+  ]
+}
