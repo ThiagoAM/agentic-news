@@ -1,89 +1,103 @@
 {
-  "data-busca": "2026-12-08T10:01:36-03:00",
+  "data-busca": "2026-12-09T10:02:29-03:00",
   "noticias": [
     {
-      "titulo": "Rio das Ostras recebe especialista para estruturar promoção turística internacional",
-      "descricao": "Uma profissional argentina de marketing de destinos visitou atrativos, áreas rurais e espaços culturais do município. A agenda também abriu conversas sobre a estruturação de pacotes para o mercado latino-americano, com participação de representantes locais do setor.",
-      "data_publicacao": "2026-12-07T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/Noticias.php?noticia=15047",
-      "fonte": "Portal Rio das Ostras"
+      "titulo": "Rio das Ostras oferece 392 vagas de emprego",
+      "descricao": "O Banco de Empregos municipal abriu 392 oportunidades em diferentes áreas, incluindo turismo, qualidade, comércio e funções operacionais. As inscrições são gratuitas e presenciais no Centro de Cidadania, com consulta às exigências de cada vaga no portal da Prefeitura.",
+      "data_publicacao": "2026-12-07T09:30:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-oferece-392-vagas-de-emprego-nesta-segunda/",
+      "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Festival Circo de Rua terá programação gratuita em diferentes bairros",
-      "descricao": "A sexta edição do festival está prevista para 9 a 13 de dezembro, com oficinas e apresentações circenses em espaços públicos de Rio das Ostras. O encerramento será na Concha Acústica, no Centro.",
+      "titulo": "Rio das Ostras recebe especialista em marketing de destinos",
+      "descricao": "Uma especialista argentina em promoção turística visitou atrativos, áreas rurais e iniciativas culturais do município. A agenda abriu conversas para estruturar pacotes voltados ao público argentino e aproximar operadores do mercado local.",
+      "data_publicacao": "2026-12-04T16:15:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-recebe-especialista-argentina-em-marketing-de-destinos/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Rio das Ostras cria observatório e Film Commission para o turismo",
+      "descricao": "O município instituiu o Observatório do Turismo e a Rio das Ostras Film Commission na estrutura da Secretaria de Desenvolvimento Econômico e Turismo. Os novos departamentos devem organizar indicadores do setor e facilitar autorizações e apoio logístico para produções audiovisuais, sem criação de novos cargos.",
+      "data_publicacao": "2026-12-04T10:46:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-fortalece-planejamento-do-turismo-no-municipio/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Festival Circo de Rua terá apresentações gratuitas em Rio das Ostras",
+      "descricao": "A sexta edição do festival acontece de 9 a 13 de dezembro, com espetáculos, oficinas e atividades em diferentes localidades do município. A programação gratuita termina com um cortejo e apresentação na Concha Acústica, no Centro.",
       "data_publicacao": "2026-12-03T09:07:00-03:00",
       "url": "https://www.riodasostras.rj.gov.br/mais-uma-edicao-do-festival-circo-de-rua-movimenta-rio-das-ostras/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Concurso de marchinhas abre inscrições para compositores de Rio das Ostras",
-      "descricao": "O concurso de Carnaval 2027 aceita composições inéditas que tenham o município como tema, com inscrições até 31 de dezembro. A programação prevê seleção de finalistas em janeiro e premiação para os três primeiros colocados.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/eventos/index.php?Evento=3229",
-      "fonte": "Portal Rio das Ostras"
+      "titulo": "Estado do Rio registra recorde de turistas internacionais",
+      "descricao": "O estado recebeu pouco mais de 2 milhões de visitantes estrangeiros entre janeiro e outubro, alta de 11,6% em relação ao mesmo período de 2025. A Secretaria de Estado de Turismo atribuiu parte do resultado à divulgação dos destinos fluminenses no exterior e informou expectativa de expansão da malha aérea.",
+      "data_publicacao": "2026-11-19T10:25:00-03:00",
+      "url": "https://odia.ig.com.br/rio-de-janeiro/2026/11/amp/7323883-rio-bate-recorde-de-turistas-internacionais-em-2026.html",
+      "fonte": "O Dia"
     },
     {
-      "titulo": "Turismo no Rio movimenta R$ 28,4 bilhões nos dez primeiros meses do ano",
-      "descricao": "A cidade do Rio recebeu 10,7 milhões de visitantes entre janeiro e outubro de 2026, segundo levantamento municipal divulgado pela Riotur. O estudo estima R$ 28,4 bilhões em movimentação turística, considerando gastos de visitantes nacionais e internacionais.",
-      "data_publicacao": "2026-11-16T00:00:00-03:00",
-      "url": "https://riotur.rio/editorial/turismo-rio-movimentacao-economica-2026/",
-      "fonte": "Riotur"
+      "titulo": "Turismo movimenta R$ 7,7 bilhões na economia fluminense",
+      "descricao": "Pesquisa do IFec RJ estimou que o turismo gerou R$ 7,7 bilhões na economia do estado em agosto de 2026, crescimento de 26,2% sobre o mesmo mês do ano anterior, além de cerca de 48 mil empregos. O levantamento também identificou visitantes em destinos da Região dos Lagos e da Costa Verde, além da capital.",
+      "data_publicacao": "2026-12-04T14:55:00-03:00",
+      "url": "https://diariodorio.com/economia/2026/12/04/turismo-movimenta-rs-77-bilhoes-no-rio-e-gera-cerca-de-48-mil-empregos.html",
+      "fonte": "Diário do Rio"
     },
     {
-      "titulo": "MIS Copacabana recebe programação cultural gratuita em dezembro",
-      "descricao": "A Secretaria estadual de Cultura organizou 15 dias de atividades no Museu da Imagem e do Som, com música, palestras, encontros e exibições audiovisuais. A programação inclui atrações abertas ao público e atividades institucionais realizadas ao longo do mês.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
-      "fonte": "Secretaria de Estado de Cultura e Economia Criativa do Rio de Janeiro"
+      "titulo": "ConJur: ITBI deve considerar valor declarado na compra do imóvel",
+      "descricao": "A Justiça de Campinas determinou a restituição de parte do ITBI cobrado com base em valor de referência superior ao preço informado pelo comprador. A sentença aplicou o Tema 1.113 do STJ e indicou que eventual divergência deve ser apurada pelo Fisco em procedimento próprio.",
+      "data_publicacao": "2026-11-27T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Programa estadual apoiou 30 iniciativas de economia criativa em várias regiões",
-      "descricao": "O programa Caminhos Criativos, da Secretaria de Estado de Cultura e Economia Criativa, encerrou um ciclo de formação e aceleração para empreendedores culturais fluminenses. A iniciativa selecionou projetos de 17 municípios e realizou oficinas em diferentes regiões do estado.",
-      "data_publicacao": "2026-11-09T00:00:00-03:00",
-      "url": "https://cultura.rj.gov.br/caminhos-criativos-encerra-ciclo-com-30-iniciativas-incentivadas-e-alcance-em-diferentes-regioes-do-estado-do-rio/",
-      "fonte": "Secretaria de Estado de Cultura e Economia Criativa do Rio de Janeiro"
+      "titulo": "ConJur analisa tratamento de cotas condominiais na recuperação judicial",
+      "descricao": "Artigo examina a tese repetitiva do STJ de que cotas condominiais vencidas antes do pedido de recuperação judicial constituem créditos extraconcursais. Segundo o entendimento apresentado, elas podem ser cobradas no juízo cível competente, mesmo quando o proprietário está em recuperação.",
+      "data_publicacao": "2026-11-27T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-27/tema-1-391-do-stj-debitos-condominiais-nao-se-submetem-a-recuperacao-judicial/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "CNJ regulamenta cessão de créditos de precatórios por resolução",
-      "descricao": "A Resolução CNJ 705/2026 estabelece parâmetros nacionais para a cessão de créditos de precatórios. O CNB destacou a previsão de escritura pública e de etapas de registro e comunicação relacionadas às operações.",
-      "data_publicacao": "2026-11-19T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
-      "fonte": "Colégio Notarial do Brasil"
+      "titulo": "ConJur: alegação sobre custo de construção não impede partilha em inventário",
+      "descricao": "Juiz de Joinville homologou a partilha de terreno pertencente à falecida antes da união e de uma casa construída durante a convivência. A discussão sobre quem custeou a obra e qual era seu valor foi remetida a ação própria, sem impedir o encerramento do inventário.",
+      "data_publicacao": "2026-11-29T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-29/disputa-sobre-quem-pagou-por-construcao-de-casa-nao-impede-partilha-de-heranca/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Prêmio do CNB incentiva propostas para plataformas digitais notariais",
-      "descricao": "O Colégio Notarial do Brasil abriu uma iniciativa para que tabeliães, substitutos e escreventes apresentem propostas de melhoria para centrais e ferramentas digitais. As ideias selecionadas poderiam ser apresentadas durante o XXVII Congresso Notarial Brasileiro.",
-      "data_publicacao": "2026-11-16T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
-      "fonte": "Colégio Notarial do Brasil"
+      "titulo": "CNB/MG participa do XXVII Congresso Notarial Brasileiro",
+      "descricao": "Uma delegação do Colégio Notarial do Brasil – Seção Minas Gerais participou do congresso realizado em Recife nos dias 3 e 4 de dezembro. A programação tratou de tecnologia, inteligência artificial, e-Notariado, reforma tributária e gestão dos tabelionatos.",
+      "data_publicacao": "2026-12-07T12:00:00-03:00",
+      "url": "https://cnbmg.org.br/cnb-mg-marca-presenca-no-xxvii-congresso-notarial-brasileiro-em-recife/",
+      "fonte": "Colégio Notarial do Brasil – Seção Minas Gerais"
     },
     {
-      "titulo": "Jornada Notarial aproximou cartórios da população em ações pelo país",
-      "descricao": "A mobilização nacional de novembro levou orientações sobre documentação, escrituras e regularização imobiliária a diferentes comunidades. A iniciativa do CNB e das seccionais também apresentou recursos digitais disponíveis para atos notariais.",
-      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "titulo": "Jornada Notarial levou orientação sobre transações imobiliárias ao país",
+      "descricao": "A iniciativa do CNB/CF, das seccionais e dos tabelionatos ofereceu orientação gratuita em diferentes cidades sobre cuidados na compra e venda de imóveis e documentação. A edição também apresentou a Conta Notarial e recursos do e-Notariado ao público.",
+      "data_publicacao": "2026-11-10T12:00:00-03:00",
       "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
-      "fonte": "Colégio Notarial do Brasil"
+      "fonte": "Colégio Notarial do Brasil – Conselho Federal"
     },
     {
-      "titulo": "TJRJ permite locação por temporada em apartamento enquanto STJ não define o tema",
-      "descricao": "O Tribunal de Justiça do Rio de Janeiro admitiu locações por temporada em um condomínio enquanto aguarda definição do Superior Tribunal de Justiça sobre o assunto. A decisão trata da aplicação das regras condominiais a esse tipo de uso da unidade.",
-      "data_publicacao": "2026-12-05T16:48:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-05/tj-rj-permite-locacoes-por-temporada-enquanto-stj-nao-define-o-tema/",
-      "fonte": "ConJur"
+      "titulo": "CNB/MG leva Jornada Notarial a municípios do interior",
+      "descricao": "Tabeliãs de Três Pontas e Igarapé realizaram atendimentos e esclareceram dúvidas sobre escritura pública e segurança jurídica em transações imobiliárias. A ação integrou a Jornada Notarial 2026 e a rede de delegacias regionais do CNB/MG.",
+      "data_publicacao": "2026-11-30T12:00:00-03:00",
+      "url": "https://cnbmg.org.br/jornada-notarial-2026-chega-ao-interior-de-minas-e-reforca-a-atuacao-das-delegacias-regionais-do-cnb-mg/",
+      "fonte": "Colégio Notarial do Brasil – Seção Minas Gerais"
     },
     {
-      "titulo": "ConJur analisa ação renovatória em contratos built to suit",
-      "descricao": "Artigo jurídico examina a ação renovatória em contratos de locação built to suit, que envolvem a construção ou adaptação de imóvel às necessidades do ocupante. O tema abrange a continuidade da locação e a relação entre as regras contratuais e a Lei do Inquilinato.",
-      "data_publicacao": "2026-12-07T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-07/acao-renovatoria-nos-contratos-built-to-suit/",
-      "fonte": "ConJur"
+      "titulo": "CNJ aprova regras nacionais para cessão de créditos de precatórios",
+      "descricao": "O CNJ aprovou uma resolução que prevê escritura pública e registro eletrônico para cessões de créditos de precatórios, além de instituir uma central nacional. O Colégio Notarial do Brasil informou que o tabelião terá papel na comunicação da operação aos tribunais, conforme a Lei 8.935/1994.",
+      "data_publicacao": "2026-11-12T12:00:00-03:00",
+      "url": "https://cnbmg.org.br/cnj-aprova-resolucao-nacional-sobre-cessao-de-precatorios/",
+      "fonte": "Colégio Notarial do Brasil – Seção Minas Gerais"
     },
     {
-      "titulo": "Artigo discute a data de avaliação do patrimônio em doações sucessivas",
-      "descricao": "Texto jurídico aborda o critério temporal para avaliar o patrimônio disponível do doador no cálculo de eventual doação inoficiosa. A análise discute como a sucessão de doações pode influenciar a apuração dos limites legais.",
-      "data_publicacao": "2026-12-06T06:30:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-06/doacoes-sucessivas-e-o-calculo-da-inoficiosidade-o-problema-da-data-de-avaliacao-do-patrimonio-disponivel-do-doador-2/",
-      "fonte": "ConJur"
+      "titulo": "Portaria de Minas define expediente de cartórios no recesso",
+      "descricao": "A Portaria Conjunta 1.891/PR/2026 estabelece horários de funcionamento dos serviços notariais e de registro de Minas Gerais no período de fim de ano. Em alguns dias entre 28 e 30 de dezembro haverá expediente reduzido, e em outras datas não haverá atendimento, ressalvadas as regras específicas para determinados serviços.",
+      "data_publicacao": "2026-12-07T12:00:00-03:00",
+      "url": "https://cnbmg.org.br/portaria-conjunta-no-1-891-pr-2026/",
+      "fonte": "Colégio Notarial do Brasil – Seção Minas Gerais"
     }
   ]
 }

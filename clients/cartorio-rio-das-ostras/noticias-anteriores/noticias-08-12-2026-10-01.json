@@ -1,0 +1,89 @@
+{
+  "data-busca": "2026-12-08T10:01:36-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio das Ostras recebe especialista para estruturar promoção turística internacional",
+      "descricao": "Uma profissional argentina de marketing de destinos visitou atrativos, áreas rurais e espaços culturais do município. A agenda também abriu conversas sobre a estruturação de pacotes para o mercado latino-americano, com participação de representantes locais do setor.",
+      "data_publicacao": "2026-12-07T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/Noticias.php?noticia=15047",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Festival Circo de Rua terá programação gratuita em diferentes bairros",
+      "descricao": "A sexta edição do festival está prevista para 9 a 13 de dezembro, com oficinas e apresentações circenses em espaços públicos de Rio das Ostras. O encerramento será na Concha Acústica, no Centro.",
+      "data_publicacao": "2026-12-03T09:07:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/mais-uma-edicao-do-festival-circo-de-rua-movimenta-rio-das-ostras/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Concurso de marchinhas abre inscrições para compositores de Rio das Ostras",
+      "descricao": "O concurso de Carnaval 2027 aceita composições inéditas que tenham o município como tema, com inscrições até 31 de dezembro. A programação prevê seleção de finalistas em janeiro e premiação para os três primeiros colocados.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/eventos/index.php?Evento=3229",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Turismo no Rio movimenta R$ 28,4 bilhões nos dez primeiros meses do ano",
+      "descricao": "A cidade do Rio recebeu 10,7 milhões de visitantes entre janeiro e outubro de 2026, segundo levantamento municipal divulgado pela Riotur. O estudo estima R$ 28,4 bilhões em movimentação turística, considerando gastos de visitantes nacionais e internacionais.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://riotur.rio/editorial/turismo-rio-movimentacao-economica-2026/",
+      "fonte": "Riotur"
+    },
+    {
+      "titulo": "MIS Copacabana recebe programação cultural gratuita em dezembro",
+      "descricao": "A Secretaria estadual de Cultura organizou 15 dias de atividades no Museu da Imagem e do Som, com música, palestras, encontros e exibições audiovisuais. A programação inclui atrações abertas ao público e atividades institucionais realizadas ao longo do mês.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
+      "fonte": "Secretaria de Estado de Cultura e Economia Criativa do Rio de Janeiro"
+    },
+    {
+      "titulo": "Programa estadual apoiou 30 iniciativas de economia criativa em várias regiões",
+      "descricao": "O programa Caminhos Criativos, da Secretaria de Estado de Cultura e Economia Criativa, encerrou um ciclo de formação e aceleração para empreendedores culturais fluminenses. A iniciativa selecionou projetos de 17 municípios e realizou oficinas em diferentes regiões do estado.",
+      "data_publicacao": "2026-11-09T00:00:00-03:00",
+      "url": "https://cultura.rj.gov.br/caminhos-criativos-encerra-ciclo-com-30-iniciativas-incentivadas-e-alcance-em-diferentes-regioes-do-estado-do-rio/",
+      "fonte": "Secretaria de Estado de Cultura e Economia Criativa do Rio de Janeiro"
+    },
+    {
+      "titulo": "CNJ regulamenta cessão de créditos de precatórios por resolução",
+      "descricao": "A Resolução CNJ 705/2026 estabelece parâmetros nacionais para a cessão de créditos de precatórios. O CNB destacou a previsão de escritura pública e de etapas de registro e comunicação relacionadas às operações.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Prêmio do CNB incentiva propostas para plataformas digitais notariais",
+      "descricao": "O Colégio Notarial do Brasil abriu uma iniciativa para que tabeliães, substitutos e escreventes apresentem propostas de melhoria para centrais e ferramentas digitais. As ideias selecionadas poderiam ser apresentadas durante o XXVII Congresso Notarial Brasileiro.",
+      "data_publicacao": "2026-11-16T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Jornada Notarial aproximou cartórios da população em ações pelo país",
+      "descricao": "A mobilização nacional de novembro levou orientações sobre documentação, escrituras e regularização imobiliária a diferentes comunidades. A iniciativa do CNB e das seccionais também apresentou recursos digitais disponíveis para atos notariais.",
+      "data_publicacao": "2026-11-10T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "TJRJ permite locação por temporada em apartamento enquanto STJ não define o tema",
+      "descricao": "O Tribunal de Justiça do Rio de Janeiro admitiu locações por temporada em um condomínio enquanto aguarda definição do Superior Tribunal de Justiça sobre o assunto. A decisão trata da aplicação das regras condominiais a esse tipo de uso da unidade.",
+      "data_publicacao": "2026-12-05T16:48:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-05/tj-rj-permite-locacoes-por-temporada-enquanto-stj-nao-define-o-tema/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "ConJur analisa ação renovatória em contratos built to suit",
+      "descricao": "Artigo jurídico examina a ação renovatória em contratos de locação built to suit, que envolvem a construção ou adaptação de imóvel às necessidades do ocupante. O tema abrange a continuidade da locação e a relação entre as regras contratuais e a Lei do Inquilinato.",
+      "data_publicacao": "2026-12-07T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-07/acao-renovatoria-nos-contratos-built-to-suit/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Artigo discute a data de avaliação do patrimônio em doações sucessivas",
+      "descricao": "Texto jurídico aborda o critério temporal para avaliar o patrimônio disponível do doador no cálculo de eventual doação inoficiosa. A análise discute como a sucessão de doações pode influenciar a apuração dos limites legais.",
+      "data_publicacao": "2026-12-06T06:30:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-06/doacoes-sucessivas-e-o-calculo-da-inoficiosidade-o-problema-da-data-de-avaliacao-do-patrimonio-disponivel-do-doador-2/",
+      "fonte": "ConJur"
+    }
+  ]
+}
