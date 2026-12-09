@@ -1,89 +1,103 @@
 {
-  "data-busca": "2026-12-08T10:01:36-03:00",
+  "data-busca": "2026-12-09T10:02:29-03:00",
   "noticias": [
     {
-      "titulo": "Registradores aprovam reforma do estatuto do ONR",
-      "descricao": "A assembleia extraordinária do Operador Nacional do Registro Eletrônico de Imóveis aprovou mudanças em seu estatuto após votação eletrônica. A proposta busca atualizar a governança e as competências internas diante da expansão do sistema de registro eletrônico.",
-      "data_publicacao": "2026-12-08T00:00:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/08/onr-assembleia-de-registradores-aprova-reforma-do-estatuto-social-do-operador-nacional-do-registro-eletronico-de-imoveis/",
-      "fonte": "Portal do RI"
+      "titulo": "Migalhas analisa regras territoriais para escritura de cessão de precatórios",
+      "descricao": "Artigo publicado na coluna Migalhas Notariais e Registrais examina o art. 16 da Resolução CNJ 705/2026, que vincula a lavratura eletrônica da escritura ao domicílio do cedente ou cessionário. O texto discute como a regra se relaciona com a liberdade de escolha do tabelião prevista na Lei 8.935/1994.",
+      "data_publicacao": "2026-12-09T12:00:00-03:00",
+      "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/470064/cessao-de-precatorios-a-resolucao-cnj-705-26-protege-o-cedente",
+      "fonte": "Migalhas"
     },
     {
-      "titulo": "Regras da CBS e do IBS para operações imobiliárias são ajustadas",
-      "descricao": "Decreto e resolução publicados em dezembro detalham regras para permutas, redutor de ajuste e incorporações imobiliárias no contexto da reforma tributária. As alterações também abordam documentos fiscais e outros procedimentos que devem ser considerados nas operações sujeitas aos novos tributos.",
-      "data_publicacao": "2026-12-04T08:07:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/04/reforma-tributaria-decreto-no-13-194-2026-e-resolucao-cgibs-no-23-2026-ajustam-os-regulamentos-da-cbs-e-do-ibs-com-novas-regras-para-permutas-redutor-de-ajuste-e-incorporacoes-imobiliarias/",
-      "fonte": "Portal do RI"
+      "titulo": "IRIB lança plataforma de inteligência artificial para pesquisa registral",
+      "descricao": "O Instituto de Registro Imobiliário do Brasil disponibilizou o IRIB Lúmen, ferramenta que reúne mais de cinco décadas de produção doutrinária sobre direito registral imobiliário. A fase inicial usa a base IRIB Responde e prevê incorporar futuramente fontes oficiais de jurisprudência e legislação.",
+      "data_publicacao": "2026-12-08T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/irib-poe-no-ar-plataforma-de-inteligencia-artificial",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "CGJ de São Paulo pede informações sobre ações de antigos titulares e interinos",
-      "descricao": "A Corregedoria paulista solicitou que juízes informem processos de ex-titulares e interinos que buscam reintegração ou efetivação em serventias. A medida pretende dar ciência dessas ações aos candidatos dos concursos extrajudiciais.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/04/cgj-sp-pede-aos-juizes-que-informem-em-10-dias-acoes-de-ex-titulares-e-interinos-que-buscam-reintegracao-ou-efetivacao-em-cartorios-para-ciencia-dos-candidatos-dos-concursos/",
-      "fonte": "Portal do RI"
+      "titulo": "STJ adia para 2027 julgamento sobre locação de curta temporada em condomínios",
+      "descricao": "O Superior Tribunal de Justiça adiou para 2027, sem nova data, o julgamento repetitivo do Tema 1.443 sobre a possibilidade de condomínios residenciais impedirem aluguéis curtos por plataformas digitais sem proibição expressa na convenção. A tese deverá orientar casos semelhantes, que permanecem suspensos enquanto a questão aguarda definição.",
+      "data_publicacao": "2026-12-07T10:30:00-03:00",
+      "url": "https://portas.com.br/noticias/stj-deixa-para-2027-decisao-sobre-aluguel-por-plataformas-em-condominios/",
+      "fonte": "Portas"
     },
     {
-      "titulo": "Projeto propõe elevar limite para transferência de imóvel sem escritura pública",
-      "descricao": "O Projeto de Lei 2.103/2026 propõe aumentar de 30 para 60 salários mínimos o valor até o qual a transferência de imóvel pode ser formalizada por instrumento particular. A proposta altera o artigo 108 do Código Civil e ainda depende de tramitação legislativa.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/04/projeto-de-lei-eleva-de-30-para-60-salarios-minimos-o-limite-para-transferir-imovel-por-instrumento-particular-sem-escritura-publica/",
-      "fonte": "Portal do RI"
+      "titulo": "TJGO mantém suspensão de parcelas por atraso na entrega de lote",
+      "descricao": "O Tribunal de Justiça de Goiás manteve a suspensão de cobranças de um comprador após a incorporadora não concluir as obras de infraestrutura no prazo contratual. A decisão também afastou a negativação e a cobrança de encargos até a transferência da posse, com base no princípio de que uma parte não pode exigir o cumprimento enquanto descumpre a própria obrigação.",
+      "data_publicacao": "2026-12-07T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/atraso-na-entrega-de-lote-leva-tjgo-a-suspender-parcelas",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Registro de nua-propriedade exige anuência ou título judicial em caso analisado",
-      "descricao": "Em decisão da 1ª Vara de Registros Públicos de São Paulo, a sub-rogação de valores doados não foi suficiente para afastar a comunicação da nua-propriedade sem anuência do ex-cônjuge ou título judicial. O termo de audiência sem homologação também não afastou as exigências registrais no caso concreto.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/04/1avrp-sp-exclusao-da-nua-propriedade-da-comunhao-por-sub-rogacao-de-numerario-doado-exige-anuencia-do-ex-conjuge-ou-titulo-judicial-termo-de-audiencia-sem-homologacao-nao-basta-qu/",
-      "fonte": "Portal do RI"
+      "titulo": "Distratos de imóveis novos sobem no terceiro trimestre",
+      "descricao": "Levantamento de 19 incorporadoras apontou que os distratos chegaram a 17,4% das vendas brutas entre junho e setembro, ante 11,8% no trimestre anterior. Contratos do Minha Casa, Minha Vida responderam por parcela relevante do aumento, enquanto juros e condições de crédito também foram citados entre os fatores do movimento.",
+      "data_publicacao": "2026-12-07T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/distratos-relativos-a-vendas-de-imoveis-crescem-no-pais",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Permuta de frações ideais depende da regularização das sucessões anteriores",
-      "descricao": "A 1ª Vara de Registros Públicos de São Paulo entendeu que um acordo de permuta homologado judicialmente não poderia ingressar no registro antes da regularização das sucessões que antecederam a negociação. A decisão aplicou o princípio da continuidade registral à cadeia de titularidade dos imóveis.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/04/1avrp-sp-permuta-de-fracoes-ideais-homologada-judicialmente-nao-ingressa-no-registro-sem-a-previa-regularizacao-das-sucessoes-que-antecederam-o-acordo-continuidade-duvida-proceden/",
-      "fonte": "Portal do RI"
+      "titulo": "Construção civil projeta redução de lançamentos em 2027",
+      "descricao": "Entidades do setor apontam crédito caro, endividamento das famílias, custos de insumos e incertezas tributárias como fatores que devem levar construtoras a rever lançamentos no próximo ano. O portal Registro de Imóveis do Brasil relata que, de janeiro a novembro, os lançamentos voltados à classe média recuaram 36% e a confiança do setor caiu em novembro.",
+      "data_publicacao": "2026-12-08T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/construcao-civil-enxerga-2027-com-cautela",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Carta de arrematação pode ser registrada após coproprietário oferecer o imóvel à penhora",
-      "descricao": "Decisão registral admitiu o ingresso de carta de arrematação decorrente de execução fiscal quando o coproprietário ofereceu o imóvel à penhora e os titulares foram cientificados do leilão. O entendimento considerou a regra do artigo 843 do Código de Processo Civil para a situação analisada.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/04/carta-de-arrematacao-extraida-de-execucao-fiscal-contra-pessoa-juridica-pode-ser-registrada-quando-o-coproprietario-ofereceu-o-imovel-a-penhora-e-os-titulares-foram-cientificados-do-leilao-art-843-do-cpc-duvida-improcedente/",
-      "fonte": "Portal do RI"
+      "titulo": "Regras da reforma tributária detalham operações imobiliárias",
+      "descricao": "A regulamentação recente da reforma tributária acrescentou regras para venda de imóveis na planta, permutas, administração de imóveis e loteamentos com obras em andamento no fim de 2026. O texto também trata do uso de custos estimados por incorporadoras e da opção de fundos imobiliários pelo regime regular.",
+      "data_publicacao": "2026-12-04T12:00:00-03:00",
+      "url": "https://portas.com.br/noticias/reforma-tributaria-mercado-imobiliario-novas-regras/",
+      "fonte": "Portas"
     },
     {
-      "titulo": "Registro imobiliário é apontado como ferramenta para dar segurança a créditos de carbono",
-      "descricao": "Representante brasileira apresentou em congresso internacional uma proposta de uso do Livro 3 e das matrículas imobiliárias para apoiar a segurança jurídica do mercado de créditos de carbono. A apresentação relacionou os instrumentos registrais à identificação e à publicidade de direitos associados a imóveis.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/04/registro-de-imoveis-brasileiro-propoe-em-congresso-internacional-na-africa-do-sul-usar-o-livro-3-e-as-matriculas-para-dar-seguranca-juridica-ao-mercado-de-creditos-de-carbono/",
-      "fonte": "Portal do RI"
+      "titulo": "CBIC projeta crescimento de 1,2% para a construção em 2026",
+      "descricao": "A Câmara Brasileira da Indústria da Construção estima alta de 1,2% no PIB do setor em 2026, após revisões dos dados trimestrais pelo IBGE. O resultado inclui infraestrutura, edifícios, reformas e outras atividades, e ocorre apesar dos juros elevados e da pressão sobre os custos.",
+      "data_publicacao": "2026-12-04T12:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/cbic-projeta-alta-de-12-do-pib-da-construcao-em-2026",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "CNJ regulamenta cessão de créditos de precatórios por resolução",
-      "descricao": "A Resolução CNJ 705/2026 estabelece parâmetros para a cessão de créditos de precatórios e prevê participação notarial no procedimento. O Colégio Notarial do Brasil destacou a escritura pública e mecanismos de registro e comunicação entre os envolvidos.",
-      "data_publicacao": "2026-11-19T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnj-publica-resolucao-no-705-2026-que-regulamenta-a-cessao-de-creditos-de-precatorios/",
-      "fonte": "Colégio Notarial do Brasil"
+      "titulo": "Construção fecha outubro com perda de 15,5 mil empregos formais",
+      "descricao": "Dados do Novo Caged analisados pelo Sinduscon-SP indicaram redução de 15,5 mil postos formais na construção civil em outubro, queda de 0,5% frente ao mês anterior. Apesar do recuo mensal, o setor ainda acumulava saldo positivo de 193,5 mil vagas no ano e de 62,4 mil em 12 meses.",
+      "data_publicacao": "2026-12-03T12:00:00-03:00",
+      "url": "https://imoveis.grupoolx.com.br/datazap/estudos-e-pesquisas/datazap-report-141",
+      "fonte": "DataZAP"
     },
     {
-      "titulo": "CNB lança prêmio para melhorias em plataformas digitais do notariado",
-      "descricao": "O Conselho Federal do Colégio Notarial do Brasil abriu uma iniciativa para receber propostas de inovação de tabeliães, substitutos e escreventes. Ideias elegíveis poderiam ser apresentadas no espaço Notariado Lab do congresso nacional da entidade.",
-      "data_publicacao": "2026-11-16T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
-      "fonte": "Colégio Notarial do Brasil"
+      "titulo": "Valorização dos imóveis desacelera pelo terceiro mês consecutivo",
+      "descricao": "O Índice FipeZAP registrou alta de 0,32% nos preços anunciados de imóveis residenciais em novembro, abaixo dos resultados de setembro e outubro. Em 12 meses, a valorização atingiu 5,17%, com diferenças entre cidades e segmentos, enquanto o crédito mais caro foi apontado como fator de moderação.",
+      "data_publicacao": "2026-12-02T12:00:00-03:00",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/preco-de-imoveis-desacelera-pelo-terceiro-mes-seguido-com-juro-alto-e-credito-restrito.shtml",
+      "fonte": "Folha de S.Paulo"
     },
     {
-      "titulo": "Jornada Notarial orientou população sobre segurança em transações imobiliárias",
-      "descricao": "A edição de novembro da Jornada Notarial levou atendimentos e orientações sobre documentação, escritura pública e regularização imobiliária a diferentes cidades. A mobilização nacional do CNB e das seccionais também apresentou recursos digitais usados em atos notariais.",
-      "data_publicacao": "2026-11-10T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
-      "fonte": "Colégio Notarial do Brasil"
+      "titulo": "Minha Casa, Minha Vida concentra 58,6% dos lançamentos residenciais",
+      "descricao": "O programa respondeu por 58,6% dos lançamentos de imóveis residenciais no terceiro trimestre de 2026, a maior participação da série, segundo levantamento citado pela reportagem. O país também encerrou setembro com estoque recorde de unidades, em um contexto de juros e custos de produção que desafiam a continuidade do crescimento.",
+      "data_publicacao": "2026-11-23T12:00:00-03:00",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/11/minha-casa-minha-vida-bate-recorde-e-concentra-quase-60-dos-imoveis-lancados-no-pais.shtml",
+      "fonte": "Folha de S.Paulo"
     },
     {
-      "titulo": "Artigo analisa contratos built to suit e ação renovatória",
-      "descricao": "Texto publicado na ConJur examina a ação renovatória em contratos built to suit, modalidade que combina locação de imóvel e construção ou adaptação sob medida. A análise aborda as particularidades da relação contratual e sua interação com as regras da Lei do Inquilinato.",
-      "data_publicacao": "2026-12-07T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-07/acao-renovatoria-nos-contratos-built-to-suit/",
-      "fonte": "ConJur"
+      "titulo": "CNJ define prazos escalonados para segurança digital nos cartórios",
+      "descricao": "O Conselho Nacional de Justiça divulgou prazos progressivos para que cartórios implementem padrões mínimos de tecnologia e segurança da informação. As medidas previstas no Provimento 213/2026 buscam proteger dados e documentos e preservar a continuidade dos serviços notariais e registrais.",
+      "data_publicacao": "2026-11-18T12:00:00-03:00",
+      "url": "https://www.cnj.jus.br/cnj-estabelece-prazos-para-cartorios-adotarem-padroes-minimos-de-seguranca-digital/",
+      "fonte": "Conselho Nacional de Justiça"
+    },
+    {
+      "titulo": "Migalhas discute marco de 31 de dezembro para imóveis em holdings",
+      "descricao": "Artigo analisa como o registro de um imóvel em nome de uma holding até 31 de dezembro de 2026 pode influenciar o redutor de ajuste do IBS e da CBS em uma venda futura. O texto ressalta que o tratamento depende do regime tributário e da situação concreta, e que a transferência imobiliária exige registro do título na matrícula.",
+      "data_publicacao": "2026-11-17T12:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/468760/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Projeto propõe elevar limite para dispensar escritura pública",
+      "descricao": "O Projeto de Lei 2.103/2026, em análise na Câmara, propõe elevar de 30 para 60 salários mínimos o valor de imóveis cuja transferência pode ser formalizada por instrumento particular. A proposta ainda aguarda análise na Comissão de Constituição e Justiça e manteria obrigatório o registro no Cartório de Registro de Imóveis para constituir o direito real.",
+      "data_publicacao": "2026-12-02T12:00:00-03:00",
+      "url": "https://www.irib.org.br/pl-altera-codigo-civil-para-permitir-instrumento-particular-na-transmissao-de-imoveis-com-valor-igual-ou-inferior-a-60-salarios-minimos/",
+      "fonte": "IRIB"
     }
   ]
 }
