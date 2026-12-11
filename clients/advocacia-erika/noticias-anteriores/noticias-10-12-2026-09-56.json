@@ -1,0 +1,96 @@
+{
+  "data-busca": "2026-12-10T09:56:38-03:00",
+  "noticias": [
+    {
+      "titulo": "STJ reconhece que milhas aéreas com valor econômico podem ser herdadas",
+      "descricao": "A Terceira Turma do STJ considerou abusivas as regras que cancelam milhas de valor econômico após a morte do titular. O entendimento reconhece esses pontos como parte do patrimônio transmissível, sem incluir benefícios pessoais sem valor patrimonial identificável.",
+      "data_publicacao": "2026-12-09T12:00:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Milhas-aereas-integram-patrimonio-do-titular-e-podem-ser-transmitidas-por-heranca.aspx",
+      "fonte": "STJ"
+    },
+    {
+      "titulo": "Holding ou pessoa física: Migalhas compara a tributação dos aluguéis",
+      "descricao": "Artigo examina como IBS e CBS afetam a escolha entre receber aluguéis como pessoa física ou por uma holding. O texto considera limites de receita e quantidade de imóveis, redutores previstos na lei e custos próprios de cada estrutura.",
+      "data_publicacao": "2026-12-09T12:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469248/aluguel-na-pessoa-fisica-ou-na-holding-o-que-muda-com-ibs-e-cbs",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Locação por temporada entra em discussão na reforma tributária",
+      "descricao": "Artigo analisa o tratamento de imóveis residenciais alugados por períodos curtos no regime de IBS e CBS. Os autores discutem a equiparação legal à hospedagem e os efeitos do critério de duração sobre a tributação.",
+      "data_publicacao": "2026-12-04T12:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469831/locacao-por-temporada-e-reforma-quando-o-aluguel-vira-hotelaria",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Registro do imóvel em 31 de dezembro pode afetar o cálculo de tributos",
+      "descricao": "Artigo explica como a data de titularidade pode influenciar o redutor de ajuste na tributação futura de operações imobiliárias por empresas. O texto ressalta que a regra depende do perfil do contribuinte e que transferir um imóvel para holding não produz vantagem automática.",
+      "data_publicacao": "2026-11-17T12:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/468760/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Herdeiros só respondem por dívida fiscal após a partilha, decide TJ-SP",
+      "descricao": "A 14ª Câmara de Direito Público do TJ-SP afastou a inclusão de herdeiros em execução fiscal antes da partilha. Até essa etapa, a responsabilidade cabe ao espólio, e eventual responsabilidade dos sucessores fica limitada ao quinhão recebido.",
+      "data_publicacao": "2026-11-11T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-11/herdeiro-nao-responde-por-execucao-fiscal-antes-da-partilha-de-bens/",
+      "fonte": "ConJur (texto republicado pelo CNB/SP)"
+    },
+    {
+      "titulo": "Partilha desigual não anula automaticamente testamento, diz TJ-SC",
+      "descricao": "Decisão preservou testamento que distribuiu bens de forma desigual entre filhos e apontou que eventual invasão da legítima deve ser apurada no inventário. Se houver excesso, a consequência indicada é reduzir a disposição ao limite legal, não invalidar todo o documento.",
+      "data_publicacao": "2026-11-22T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-22/divisao-desigual-entre-filhos-nao-anula-testamento-se-nao-afeta-a-legitima/",
+      "fonte": "ConJur (texto republicado pelo CNB/SP)"
+    },
+    {
+      "titulo": "Filho de herdeiro desaparecido não assume sua posição sem decisão judicial",
+      "descricao": "O TJ-SC manteve uma partilha e entendeu que o descendente de herdeiro desaparecido não o substitui diretamente sem declaração judicial de ausência ou morte presumida. O quinhão do ausente foi reservado enquanto a situação sucessória não é definida.",
+      "data_publicacao": "2026-12-02T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-02/descendente-de-herdeiro-nao-pode-assumir-sucessao-sem-declaracao-judicial/",
+      "fonte": "ConJur (texto republicado pelo CNB/SP)"
+    },
+    {
+      "titulo": "CNB/SP orienta lavratura separada de escrituras de autocuratela",
+      "descricao": "A orientação do Colégio Notarial do Brasil – Seção São Paulo trata do sigilo de escrituras com diretivas de autocuratela e de sua comunicação à Central de Atos Notariais Paulista. A entidade recomenda instrumentos autônomos para evitar que informações reservadas sejam incorporadas a atos de outra natureza.",
+      "data_publicacao": "2026-11-10T12:00:00-03:00",
+      "url": "https://cnbsp.org.br/associado/circular-notarial-no-503-2026-cnb-sp-orienta-sobre-lavratura-autonoma-sigilo-e-envio-de-escrituras-de-autocuratela-a-canp/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "Jornada Notarial promoveu orientação gratuita sobre transações imobiliárias",
+      "descricao": "A edição de 2026 reuniu cartórios e seccionais do CNB em ações de orientação sobre compra, venda e regularização de imóveis. A iniciativa também apresentou a Conta Notarial e recursos do e-Notariado como ferramentas ligadas à segurança das operações.",
+      "data_publicacao": "2026-11-11T12:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/11/cnb-cf-jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
+      "fonte": "CNB/CF, via CNB/SP"
+    },
+    {
+      "titulo": "CNB/SP reúne materiais de apoio a crédito imobiliário e atendimento notarial",
+      "descricao": "O Colégio Notarial do Brasil – Seção São Paulo disponibilizou uma central com documentos, manuais e orientações para iniciativas de crédito imobiliário e atendimento humanizado. Entre os recursos estão modelos informativos para apresentar financiamento e crédito com garantia de imóvel.",
+      "data_publicacao": "2026-11-26T12:00:00-03:00",
+      "url": "https://cnbsp.org.br/associado/circular-notarial-no-534-2026-cnb-sp-disponibiliza-central-de-materiais-para-apoio-a-atividade-notarial/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "CNJ define prazos progressivos para padrões mínimos de segurança digital em cartórios",
+      "descricao": "O Conselho Nacional de Justiça estabeleceu etapas para que serventias adotem medidas de segurança da informação conforme sua classificação. A regulamentação decorre do Provimento CN 213/2026, que teve seus prazos ampliados pelo Provimento CN 243.",
+      "data_publicacao": "2026-11-18T12:00:00-03:00",
+      "url": "https://www.cnj.jus.br/cnj-estabelece-prazos-para-cartorios-adotarem-padroes-minimos-de-seguranca-digital/",
+      "fonte": "CNJ"
+    },
+    {
+      "titulo": "Inventário público pode proteger bem cultural sem tombamento formal",
+      "descricao": "A Primeira Turma do STJ entendeu que o reconhecimento de valor histórico-cultural por inventário público pode fundamentar a proteção do bem mesmo sem lei local específica ou tombamento. O tribunal também confirmou a ação civil pública como instrumento para essa tutela.",
+      "data_publicacao": "2026-11-23T12:00:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/23112026-protecao-de-bem-cultural-inventariado-pelo-poder-publico-independe-de-lei-ou-tombamento.aspx",
+      "fonte": "STJ"
+    },
+    {
+      "titulo": "STJ analisa efeitos do regime de bens em união estável de pessoa maior de 70 anos",
+      "descricao": "A Terceira Turma manteve a separação obrigatória em uma união estável encerrada antes da tese do STF sobre a escolha de regime de bens por pessoas maiores de 70 anos. O julgamento também considerou a falta de inventário e partilha de casamento anterior como impedimento relevante no caso.",
+      "data_publicacao": "2026-11-19T12:00:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Terceira-Turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
+      "fonte": "STJ"
+    }
+  ]
+}

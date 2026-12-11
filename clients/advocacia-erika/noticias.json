@@ -1,96 +1,82 @@
 {
-  "data-busca": "2026-12-10T09:56:38-03:00",
+  "data-busca": "2026-12-11T10:05:07-03:00",
   "noticias": [
     {
-      "titulo": "STJ reconhece que milhas aéreas com valor econômico podem ser herdadas",
-      "descricao": "A Terceira Turma do STJ considerou abusivas as regras que cancelam milhas de valor econômico após a morte do titular. O entendimento reconhece esses pontos como parte do patrimônio transmissível, sem incluir benefícios pessoais sem valor patrimonial identificável.",
-      "data_publicacao": "2026-12-09T12:00:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Milhas-aereas-integram-patrimonio-do-titular-e-podem-ser-transmitidas-por-heranca.aspx",
-      "fonte": "STJ"
+      "titulo": "Projeto sobre registro digital de imóveis pode elevar custos, dizem corretores",
+      "descricao": "Representantes do setor imobiliário estimam que o projeto de lei sobre representação digital de direitos ligados a imóveis possa acrescentar custos à compra e venda. A discussão envolve o papel do registro na matrícula e os efeitos jurídicos atribuídos a ativos digitais imobiliários.",
+      "data_publicacao": "2026-12-07T00:00:00-03:00",
+      "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/corretores-dizem-que-projeto-sobre-registro-digital-de-imoveis-encarece-custos-em-05.shtml",
+      "fonte": "Folha de S.Paulo"
     },
     {
-      "titulo": "Holding ou pessoa física: Migalhas compara a tributação dos aluguéis",
-      "descricao": "Artigo examina como IBS e CBS afetam a escolha entre receber aluguéis como pessoa física ou por uma holding. O texto considera limites de receita e quantidade de imóveis, redutores previstos na lei e custos próprios de cada estrutura.",
-      "data_publicacao": "2026-12-09T12:00:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/469248/aluguel-na-pessoa-fisica-ou-na-holding-o-que-muda-com-ibs-e-cbs",
+      "titulo": "Registro orienta regularização de imóveis ocupados por escolas públicas",
+      "descricao": "O Registro de Imóveis do Brasil no Paraná lançou uma cartilha com orientações para regularizar terrenos e edificações usados por escolas estaduais. O material reúne procedimentos registrais e documentos necessários, processo que pode facilitar o acesso a recursos públicos para melhorias nas unidades.",
+      "data_publicacao": "2026-12-09T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/rib-pr-orienta-regularizacao-de-imoveis-ocupados-por-escolas",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Decreto esclarece regras tributárias para operações imobiliárias",
+      "descricao": "O Decreto nº 13.194/2026 atualizou pontos da regulamentação da CBS aplicáveis ao setor imobiliário. Entre os temas abordados estão o tratamento de sinal e caução, a tributação da torna em permutas e critérios para determinadas operações de incorporação e parcelamento do solo.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://abami.org.br/radar-2026-12-04-decreto-13-194-2026-altera-regras-da-cbs-para-incorporacao-sinal-cauca.html",
+      "fonte": "ABAMI"
+    },
+    {
+      "titulo": "Distratos de imóveis novos aumentam no terceiro trimestre",
+      "descricao": "Levantamento sobre 19 incorporadoras apontou distratos equivalentes a 17,4% das vendas brutas no terceiro trimestre de 2026, ante 11,8% no período anterior. O Minha Casa, Minha Vida concentrou a maior taxa, enquanto o setor acompanha discussão no STJ sobre a aplicação da Lei do Distrato.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://abami.org.br/radar-2026-12-03-distratos-de-imoveis-novos-chegam-a-17-4-das-vendas-no-3o-trimestre-pux.html",
+      "fonte": "ABAMI"
+    },
+    {
+      "titulo": "Juros elevados podem limitar o crescimento do mercado imobiliário",
+      "descricao": "Após a manutenção da Selic em 13,75% ao ano, a CBIC apontou efeitos sobre crédito, investimentos e planejamento de projetos imobiliários. A entidade também destacou que o custo de financiamento pode levar consumidores a adiar a compra de imóveis.",
+      "data_publicacao": "2026-12-10T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/manutencao-de-taxa-de-juros-impacta-mercado-imobiliario",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "TJMT nega usucapião de área pública ocupada por décadas",
+      "descricao": "O Tribunal de Justiça de Mato Grosso manteve a negativa de usucapião de uma área pública em Alto Garças e determinou sua reintegração ao patrimônio municipal. O colegiado considerou que a titularidade registrada em nome do município prevalecia, pois a Constituição impede a aquisição de bens públicos por usucapião.",
+      "data_publicacao": "2026-12-10T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/tjmt-descarta-usucapiao-em-favor-de-posseiro-de-area-publica",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "IRIB lança plataforma de inteligência artificial voltada ao registro imobiliário",
+      "descricao": "O IRIB disponibilizou aos associados uma ferramenta de inteligência artificial baseada em seu acervo doutrinário de Direito Registral Imobiliário. A plataforma começou utilizando a base do serviço IRIB Responde e poderá incorporar outras fontes oficiais de legislação e jurisprudência.",
+      "data_publicacao": "2026-12-08T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/irib-poe-no-ar-plataforma-de-inteligencia-artificial",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Construção civil projeta cautela para lançamentos em 2027",
+      "descricao": "Representantes do setor apontam crédito caro, endividamento das famílias e custos de produção como fatores que podem reduzir os lançamentos imobiliários no próximo ano. A reportagem também registra recuo nas expectativas empresariais e dificuldades de contratação na construção civil.",
+      "data_publicacao": "2026-12-08T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/construcao-civil-enxerga-2027-com-cautela",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "TJGO suspende parcelas após atraso na entrega de lote",
+      "descricao": "O Tribunal de Justiça de Goiás manteve a suspensão de parcelas e encargos de um contrato de compra e venda de lote cuja infraestrutura não foi entregue no prazo. A decisão também impediu negativação do comprador até a transferência da posse, aplicando o princípio de que uma parte não pode exigir o cumprimento contratual sem cumprir as próprias obrigações.",
+      "data_publicacao": "2026-12-07T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/atraso-na-entrega-de-lote-leva-tjgo-a-suspender-parcelas",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ adia para 2027 julgamento sobre locações curtas em condomínios",
+      "descricao": "O Superior Tribunal de Justiça adiou para 2027 a análise sobre a possibilidade de condomínios residenciais restringirem locações de curta duração em plataformas digitais. O julgamento do Tema 1.443 deverá orientar processos semelhantes que seguem suspensos no país.",
+      "data_publicacao": "2026-12-07T00:00:00-03:00",
+      "url": "https://portas.com.br/noticias/stj-deixa-para-2027-decisao-sobre-aluguel-por-plataformas-em-condominios/",
+      "fonte": "Portas"
+    },
+    {
+      "titulo": "Titularidade do imóvel em 31 de dezembro pode afetar cálculo tributário",
+      "descricao": "Artigo analisa como a titularidade de imóveis no encerramento de 2026 pode influenciar o redutor de ajuste do IBS e da CBS em vendas futuras por holdings. O texto ressalta que a transferência da propriedade depende do registro do título na matrícula imobiliária.",
+      "data_publicacao": "2026-11-17T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/amp/depeso/468760/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026",
       "fonte": "Migalhas"
-    },
-    {
-      "titulo": "Locação por temporada entra em discussão na reforma tributária",
-      "descricao": "Artigo analisa o tratamento de imóveis residenciais alugados por períodos curtos no regime de IBS e CBS. Os autores discutem a equiparação legal à hospedagem e os efeitos do critério de duração sobre a tributação.",
-      "data_publicacao": "2026-12-04T12:00:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/469831/locacao-por-temporada-e-reforma-quando-o-aluguel-vira-hotelaria",
-      "fonte": "Migalhas"
-    },
-    {
-      "titulo": "Registro do imóvel em 31 de dezembro pode afetar o cálculo de tributos",
-      "descricao": "Artigo explica como a data de titularidade pode influenciar o redutor de ajuste na tributação futura de operações imobiliárias por empresas. O texto ressalta que a regra depende do perfil do contribuinte e que transferir um imóvel para holding não produz vantagem automática.",
-      "data_publicacao": "2026-11-17T12:00:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/468760/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026",
-      "fonte": "Migalhas"
-    },
-    {
-      "titulo": "Herdeiros só respondem por dívida fiscal após a partilha, decide TJ-SP",
-      "descricao": "A 14ª Câmara de Direito Público do TJ-SP afastou a inclusão de herdeiros em execução fiscal antes da partilha. Até essa etapa, a responsabilidade cabe ao espólio, e eventual responsabilidade dos sucessores fica limitada ao quinhão recebido.",
-      "data_publicacao": "2026-11-11T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-11/herdeiro-nao-responde-por-execucao-fiscal-antes-da-partilha-de-bens/",
-      "fonte": "ConJur (texto republicado pelo CNB/SP)"
-    },
-    {
-      "titulo": "Partilha desigual não anula automaticamente testamento, diz TJ-SC",
-      "descricao": "Decisão preservou testamento que distribuiu bens de forma desigual entre filhos e apontou que eventual invasão da legítima deve ser apurada no inventário. Se houver excesso, a consequência indicada é reduzir a disposição ao limite legal, não invalidar todo o documento.",
-      "data_publicacao": "2026-11-22T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-22/divisao-desigual-entre-filhos-nao-anula-testamento-se-nao-afeta-a-legitima/",
-      "fonte": "ConJur (texto republicado pelo CNB/SP)"
-    },
-    {
-      "titulo": "Filho de herdeiro desaparecido não assume sua posição sem decisão judicial",
-      "descricao": "O TJ-SC manteve uma partilha e entendeu que o descendente de herdeiro desaparecido não o substitui diretamente sem declaração judicial de ausência ou morte presumida. O quinhão do ausente foi reservado enquanto a situação sucessória não é definida.",
-      "data_publicacao": "2026-12-02T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-02/descendente-de-herdeiro-nao-pode-assumir-sucessao-sem-declaracao-judicial/",
-      "fonte": "ConJur (texto republicado pelo CNB/SP)"
-    },
-    {
-      "titulo": "CNB/SP orienta lavratura separada de escrituras de autocuratela",
-      "descricao": "A orientação do Colégio Notarial do Brasil – Seção São Paulo trata do sigilo de escrituras com diretivas de autocuratela e de sua comunicação à Central de Atos Notariais Paulista. A entidade recomenda instrumentos autônomos para evitar que informações reservadas sejam incorporadas a atos de outra natureza.",
-      "data_publicacao": "2026-11-10T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/associado/circular-notarial-no-503-2026-cnb-sp-orienta-sobre-lavratura-autonoma-sigilo-e-envio-de-escrituras-de-autocuratela-a-canp/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "Jornada Notarial promoveu orientação gratuita sobre transações imobiliárias",
-      "descricao": "A edição de 2026 reuniu cartórios e seccionais do CNB em ações de orientação sobre compra, venda e regularização de imóveis. A iniciativa também apresentou a Conta Notarial e recursos do e-Notariado como ferramentas ligadas à segurança das operações.",
-      "data_publicacao": "2026-11-11T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/11/11/cnb-cf-jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
-      "fonte": "CNB/CF, via CNB/SP"
-    },
-    {
-      "titulo": "CNB/SP reúne materiais de apoio a crédito imobiliário e atendimento notarial",
-      "descricao": "O Colégio Notarial do Brasil – Seção São Paulo disponibilizou uma central com documentos, manuais e orientações para iniciativas de crédito imobiliário e atendimento humanizado. Entre os recursos estão modelos informativos para apresentar financiamento e crédito com garantia de imóvel.",
-      "data_publicacao": "2026-11-26T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/associado/circular-notarial-no-534-2026-cnb-sp-disponibiliza-central-de-materiais-para-apoio-a-atividade-notarial/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "CNJ define prazos progressivos para padrões mínimos de segurança digital em cartórios",
-      "descricao": "O Conselho Nacional de Justiça estabeleceu etapas para que serventias adotem medidas de segurança da informação conforme sua classificação. A regulamentação decorre do Provimento CN 213/2026, que teve seus prazos ampliados pelo Provimento CN 243.",
-      "data_publicacao": "2026-11-18T12:00:00-03:00",
-      "url": "https://www.cnj.jus.br/cnj-estabelece-prazos-para-cartorios-adotarem-padroes-minimos-de-seguranca-digital/",
-      "fonte": "CNJ"
-    },
-    {
-      "titulo": "Inventário público pode proteger bem cultural sem tombamento formal",
-      "descricao": "A Primeira Turma do STJ entendeu que o reconhecimento de valor histórico-cultural por inventário público pode fundamentar a proteção do bem mesmo sem lei local específica ou tombamento. O tribunal também confirmou a ação civil pública como instrumento para essa tutela.",
-      "data_publicacao": "2026-11-23T12:00:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/23112026-protecao-de-bem-cultural-inventariado-pelo-poder-publico-independe-de-lei-ou-tombamento.aspx",
-      "fonte": "STJ"
-    },
-    {
-      "titulo": "STJ analisa efeitos do regime de bens em união estável de pessoa maior de 70 anos",
-      "descricao": "A Terceira Turma manteve a separação obrigatória em uma união estável encerrada antes da tese do STF sobre a escolha de regime de bens por pessoas maiores de 70 anos. O julgamento também considerou a falta de inventário e partilha de casamento anterior como impedimento relevante no caso.",
-      "data_publicacao": "2026-11-19T12:00:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Terceira-Turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
-      "fonte": "STJ"
     }
   ]
 }
