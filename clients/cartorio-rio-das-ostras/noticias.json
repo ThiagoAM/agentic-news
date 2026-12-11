@@ -1,96 +1,82 @@
 {
-  "data-busca": "2026-12-10T09:56:38-03:00",
+  "data-busca": "2026-12-11T10:05:07-03:00",
   "noticias": [
     {
-      "titulo": "Rio das Ostras Instrumental anuncia shows de Afroribeirinhos e Jamz",
-      "descricao": "A terceira edição da temporada 2026 do Rio das Ostras Instrumental será realizada em 12 de dezembro, na Concha Acústica. A programação prevê abertura às 16h com Afroribeirinhos e apresentação da Banda Jamz às 17h.",
-      "data_publicacao": "2026-12-09T12:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-instrumental-apresenta-shows-das-bandas-afroribeirinhos-e-jamz/",
+      "titulo": "Feira Mica recebe programação de Natal com chegada do Papai Noel",
+      "descricao": "A Feira Mica, no Centro de Rio das Ostras, recebe a chegada do Papai Noel neste sábado, 12 de dezembro, a partir das 19h. A programação gratuita também reúne artesanato e produtos de expositores locais.",
+      "data_publicacao": "2026-12-10T10:58:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/feira-mica-entra-no-clima-de-natal-com-a-chegada-do-papai-noel/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Rio das Ostras divulga 392 vagas no Banco de Empregos",
-      "descricao": "O município anunciou oportunidades em áreas como turismo, qualidade, comércio e serviços, com inscrições gratuitas no Centro de Cidadania. A lista completa de funções e requisitos está disponível no portal da Prefeitura.",
-      "data_publicacao": "2026-12-07T12:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-oferece-392-vagas-de-emprego-nesta-segunda/",
+      "titulo": "Rio das Ostras abre cadastro para novos expositores da Feira Mica",
+      "descricao": "Chamada pública municipal prevê seis espaços para novos comerciantes na Feira Juamir Moreira Jorge, conhecida como Feira Mica. As inscrições presenciais e os critérios de seleção constam do edital publicado no Jornal Oficial do Município.",
+      "data_publicacao": "2026-12-04T11:42:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-abre-cadastro-para-novos-expositores-na-feira-mica/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Município reforça planejamento e monitoramento da atividade turística",
-      "descricao": "Rio das Ostras participou de uma reunião regional sobre estratégias para fortalecer o turismo na Costa do Sol. A notícia destaca a proposta de observatórios como instrumento para organizar informações e apoiar o planejamento municipal.",
-      "data_publicacao": "2026-12-04T12:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-fortalece-planejamento-do-turismo-no-municipio/",
+      "titulo": "Concurso de marchinhas de Rio das Ostras recebe inscrições",
+      "descricao": "O Concurso de Marchinhas de Carnaval 2027 está com inscrições abertas até 31 de dezembro e incentiva composições inéditas sobre Rio das Ostras. A final está prevista para janeiro, na Feira Mica, com premiação para os três primeiros colocados.",
+      "data_publicacao": "2026-12-03T10:40:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/concurso-de-marchinhas-de-carnaval-com-inscricoes-abertas/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "SAAE executa serviços de drenagem e reparos em bairros",
-      "descricao": "Equipes municipais realizaram limpeza de redes de drenagem e poços de visita em Cidade Praiana, além de reparos em calçadas e vias em Nova Cidade e Costazul. Também estão em andamento obras de redes de drenagem em Ouro Verde.",
-      "data_publicacao": "2026-12-04T12:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/saae-realiza-servicos-de-drenagem-em-diversas-localidades/",
-      "fonte": "Prefeitura de Rio das Ostras"
-    },
-    {
-      "titulo": "Festival Circo de Rua leva apresentações e oficinas a Rio das Ostras",
-      "descricao": "A sexta edição do festival ocupa a cidade de 9 a 13 de dezembro, com atividades artísticas e formativas. A programação inclui malabarismo, pernas de pau e apresentações para o público.",
-      "data_publicacao": "2026-12-03T12:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/mais-uma-edicao-do-festival-circo-de-rua-movimenta-rio-das-ostras/",
-      "fonte": "Prefeitura de Rio das Ostras"
-    },
-    {
-      "titulo": "Estado do Rio lança edital cultural com R$ 6 milhões e 600 vagas",
-      "descricao": "A Secretaria de Estado de Cultura e Economia Criativa lançou a centésima chamada pública do programa Cultura Presente, voltada a apresentações artísticas gratuitas em espaços públicos. O edital distribui 600 vagas em duas categorias e recebe inscrições de 9 de dezembro a 29 de janeiro.",
-      "data_publicacao": "2026-12-08T12:00:00-03:00",
-      "url": "https://cultura.rj.gov.br/governo-do-estado-chega-a-marca-de-100-editais-de-cultura-com-novo-investimento-de-r-6-milhoes/",
-      "fonte": "SECEC-RJ"
-    },
-    {
-      "titulo": "MIS Copacabana terá shows, encontros e atividades culturais em dezembro",
-      "descricao": "A programação estadual prevê apresentações musicais, atividades infantis e encontros no Museu da Imagem e do Som de Copacabana ao longo do mês. A agenda inclui shows gratuitos no terraço e sessões abertas de um documentário em meados de dezembro.",
-      "data_publicacao": "2026-12-03T12:00:00-03:00",
+      "titulo": "Estado amplia programação cultural de dezembro no MIS Copacabana",
+      "descricao": "A Secretaria de Estado de Cultura do Rio de Janeiro programou shows gratuitos, atividades infantis e sessões audiovisuais no Museu da Imagem e do Som de Copacabana durante dezembro. A agenda também inclui encontros institucionais e atividades ligadas à memória cultural.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
       "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
       "fonte": "SECEC-RJ"
     },
     {
-      "titulo": "Herdeiros só respondem por dívida fiscal após a partilha, decide TJ-SP",
-      "descricao": "A 14ª Câmara de Direito Público do TJ-SP afastou a inclusão de herdeiros em execução fiscal antes da partilha. Até essa etapa, a responsabilidade cabe ao espólio, e eventual responsabilidade dos sucessores fica limitada ao quinhão recebido.",
+      "titulo": "Hospitais filantrópicos do RJ receberão recursos para assistência obstétrica",
+      "descricao": "O Ministério da Saúde anunciou repasse superior a R$ 4,9 milhões para custear a assistência obstétrica em 24 instituições fluminenses que atendem pelo SUS. Os recursos serão transferidos ainda em 2026 aos fundos de saúde responsáveis pelo repasse local.",
+      "data_publicacao": "2026-11-24T17:34:00-03:00",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/rio-de-janeiro/2026/novembro/ministerio-da-saude-destina-r-4-9-milhoes-para-maternidades-de-hospitais-filantropicos-do-rio-de-janeiro/",
+      "fonte": "Ministério da Saúde"
+    },
+    {
+      "titulo": "Câmaras ambientais do TJ-SP julgaram cerca de três mil casos",
+      "descricao": "Reportagem do Anuário da Justiça aborda a atuação das câmaras ambientais especializadas do Tribunal de Justiça de São Paulo e os temas recorrentes em seus julgamentos. Entre eles estão disputas sobre danos ambientais, licenças, proteção de imóveis e aplicação da legislação ambiental.",
+      "data_publicacao": "2026-11-24T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-24/anuariocamaras-ambientais-do-tj-sp-completam-21-anos-sem-modelo-replicado/",
+      "fonte": "ConJur (republicado pelo CNB/SP)"
+    },
+    {
+      "titulo": "TJ-SP inaugura câmaras especializadas em Família e Sucessões",
+      "descricao": "Quatro câmaras especializadas do Tribunal de Justiça de São Paulo passam a concentrar recursos sobre família e sucessões, incluindo inventários, testamentos, partilhas e heranças. A reorganização busca reunir experiência na matéria e favorecer maior uniformidade nos julgamentos.",
+      "data_publicacao": "2026-11-25T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-25/tj-sp-inaugura-nova-etapa-de-julgamento-na-area-de-familia-e-sucessoes/",
+      "fonte": "ConJur (republicado pelo CNB/SP)"
+    },
+    {
+      "titulo": "Herdeiros não respondem por execução fiscal antes da partilha, decide TJ-SP",
+      "descricao": "A 14ª Câmara de Direito Público do TJ-SP excluiu herdeiros de uma execução fiscal porque os bens ainda não haviam sido partilhados. Até a partilha, a cobrança deve recair sobre o espólio, e a responsabilidade posterior dos sucessores fica limitada ao quinhão recebido.",
       "data_publicacao": "2026-11-11T12:00:00-03:00",
       "url": "https://conjur.com.br/2026-nov-11/herdeiro-nao-responde-por-execucao-fiscal-antes-da-partilha-de-bens/",
-      "fonte": "ConJur (texto republicado pelo CNB/SP)"
+      "fonte": "ConJur (republicado pelo CNB/SP)"
     },
     {
-      "titulo": "Partilha desigual não anula automaticamente testamento, diz TJ-SC",
-      "descricao": "Decisão preservou testamento que distribuiu bens de forma desigual entre filhos e apontou que eventual invasão da legítima deve ser apurada no inventário. Se houver excesso, a consequência indicada é reduzir a disposição ao limite legal, não invalidar todo o documento.",
-      "data_publicacao": "2026-11-22T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-22/divisao-desigual-entre-filhos-nao-anula-testamento-se-nao-afeta-a-legitima/",
-      "fonte": "ConJur (texto republicado pelo CNB/SP)"
-    },
-    {
-      "titulo": "Filho de herdeiro desaparecido não assume sua posição sem decisão judicial",
-      "descricao": "O TJ-SC manteve uma partilha e entendeu que o descendente de herdeiro desaparecido não o substitui diretamente sem declaração judicial de ausência ou morte presumida. O quinhão do ausente foi reservado enquanto a situação sucessória não é definida.",
-      "data_publicacao": "2026-12-02T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-02/descendente-de-herdeiro-nao-pode-assumir-sucessao-sem-declaracao-judicial/",
-      "fonte": "ConJur (texto republicado pelo CNB/SP)"
-    },
-    {
-      "titulo": "Jornada Notarial promoveu orientação gratuita sobre transações imobiliárias",
-      "descricao": "A edição de 2026 reuniu cartórios e seccionais do CNB em ações de orientação sobre compra, venda e regularização de imóveis. A iniciativa também apresentou a Conta Notarial e recursos do e-Notariado como ferramentas ligadas à segurança das operações.",
+      "titulo": "Jornada Notarial levou orientação sobre segurança imobiliária à população",
+      "descricao": "A edição de 2026 da Jornada Notarial promoveu atendimentos e orientação sobre compra e venda de imóveis em diferentes cidades brasileiras. A iniciativa do CNB/CF e das seccionais também apresentou escritura pública, regularização documental e a Conta Notarial.",
       "data_publicacao": "2026-11-11T12:00:00-03:00",
       "url": "https://cnbsp.org.br/2026/11/11/cnb-cf-jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
-      "fonte": "CNB/CF, via CNB/SP"
+      "fonte": "CNB/CF (via CNB/SP)"
     },
     {
-      "titulo": "CNB/SP reúne materiais de apoio a crédito imobiliário e atendimento notarial",
-      "descricao": "O Colégio Notarial do Brasil – Seção São Paulo disponibilizou uma central com documentos, manuais e orientações para iniciativas de crédito imobiliário e atendimento humanizado. Entre os recursos estão modelos informativos para apresentar financiamento e crédito com garantia de imóvel.",
+      "titulo": "CNB/CF lança prêmio para incentivar inovação nos serviços notariais",
+      "descricao": "O Colégio Notarial do Brasil – Conselho Federal lançou um prêmio para reunir propostas de tabeliães, substitutos e escreventes para aprimorar ferramentas e plataformas digitais do notariado. As ideias selecionadas poderiam ser apresentadas no Congresso Notarial Brasileiro, realizado em Recife.",
+      "data_publicacao": "2026-11-17T12:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/11/17/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
+      "fonte": "CNB/CF (via CNB/SP)"
+    },
+    {
+      "titulo": "CNB/CF destaca contribuição do notariado ao acesso à Justiça",
+      "descricao": "O presidente do CNB/CF participou de painel sobre Justiça Multiportas na Conferência Nacional da Advocacia Brasileira e apresentou instrumentos extrajudiciais ligados a inventários, partilhas e usucapião. O debate também abordou como soluções digitais e notariais podem ampliar o acesso à Justiça.",
       "data_publicacao": "2026-11-26T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/associado/circular-notarial-no-534-2026-cnb-sp-disponibiliza-central-de-materiais-para-apoio-a-atividade-notarial/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "CNB/SP orienta sobre sigilo de escrituras de autocuratela",
-      "descricao": "A entidade recomenda que escrituras com diretivas de autocuratela sejam lavradas em instrumentos próprios e autônomos, para evitar exposição de informações reservadas em atos de outra natureza. A orientação também descreve a comunicação necessária à Central de Atos Notariais Paulista.",
-      "data_publicacao": "2026-11-10T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/associado/circular-notarial-no-503-2026-cnb-sp-orienta-sobre-lavratura-autonoma-sigilo-e-envio-de-escrituras-de-autocuratela-a-canp/",
-      "fonte": "CNB/SP"
+      "url": "https://cnbsp.org.br/2026/11/26/cnb-cf-notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/0/",
+      "fonte": "CNB/CF (via CNB/SP)"
     }
   ]
 }
