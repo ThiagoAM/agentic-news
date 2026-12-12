@@ -1,82 +1,96 @@
 {
-  "data-busca": "2026-12-11T10:05:07-03:00",
+  "data-busca": "2026-12-12T10:04:16-03:00",
   "noticias": [
     {
-      "titulo": "Feira Mica recebe programação de Natal com chegada do Papai Noel",
-      "descricao": "A Feira Mica, no Centro de Rio das Ostras, recebe a chegada do Papai Noel neste sábado, 12 de dezembro, a partir das 19h. A programação gratuita também reúne artesanato e produtos de expositores locais.",
-      "data_publicacao": "2026-12-10T10:58:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/feira-mica-entra-no-clima-de-natal-com-a-chegada-do-papai-noel/",
+      "titulo": "Audiência pública sobre revisão do Plano Diretor será realizada em Rio das Ostras",
+      "descricao": "A Prefeitura marcou para 15 de dezembro, na Câmara Municipal, uma audiência para apresentar a revisão do Plano Diretor. O encontro abre espaço para discutir diretrizes de ocupação do território e desenvolvimento urbano da cidade.",
+      "data_publicacao": "2026-12-10T12:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/audiencia-publica-do-plano-diretor-acontece-na-proxima-terca-15/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Rio das Ostras abre cadastro para novos expositores da Feira Mica",
-      "descricao": "Chamada pública municipal prevê seis espaços para novos comerciantes na Feira Juamir Moreira Jorge, conhecida como Feira Mica. As inscrições presenciais e os critérios de seleção constam do edital publicado no Jornal Oficial do Município.",
-      "data_publicacao": "2026-12-04T11:42:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-abre-cadastro-para-novos-expositores-na-feira-mica/",
+      "titulo": "Rio das Ostras e DER iniciam reparos nas rodovias do município",
+      "descricao": "Equipes da Prefeitura e do DER-RJ começaram reparos na RJ-106 e na RJ-162, incluindo recuperação da sinalização, melhorias de iluminação e correção de pontos de erosão. A Guarda Civil Municipal apoia a organização do trânsito durante os trabalhos.",
+      "data_publicacao": "2026-12-11T12:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-e-der-iniciam-reparos-nas-rodovias-do-municipio/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Concurso de marchinhas de Rio das Ostras recebe inscrições",
-      "descricao": "O Concurso de Marchinhas de Carnaval 2027 está com inscrições abertas até 31 de dezembro e incentiva composições inéditas sobre Rio das Ostras. A final está prevista para janeiro, na Feira Mica, com premiação para os três primeiros colocados.",
-      "data_publicacao": "2026-12-03T10:40:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/concurso-de-marchinhas-de-carnaval-com-inscricoes-abertas/",
+      "titulo": "Moradores com mais de 65 anos podem solicitar carteira pelo aplicativo Colab",
+      "descricao": "A Carteira de Identificação +65, que permite o uso gratuito do transporte público municipal, pode ser solicitada pelo Colab ou pelo Portal de Serviços. A plataforma permite consultar os documentos necessários, encaminhar a solicitação e acompanhar a emissão.",
+      "data_publicacao": "2026-12-11T12:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/moradores-podem-pedir-carteira-de-identificacao-65-pelo-aplicativo-colab/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Estado amplia programação cultural de dezembro no MIS Copacabana",
-      "descricao": "A Secretaria de Estado de Cultura do Rio de Janeiro programou shows gratuitos, atividades infantis e sessões audiovisuais no Museu da Imagem e do Som de Copacabana durante dezembro. A agenda também inclui encontros institucionais e atividades ligadas à memória cultural.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
-      "fonte": "SECEC-RJ"
+      "titulo": "SAAE realiza manutenção e amplia rede de drenagem em bairros de Rio das Ostras",
+      "descricao": "Equipes municipais concluíram reparos e limpeza de estruturas de drenagem em localidades como Nova Cidade, Ouro Verde e Jardim Mariléa. As ações incluíram desobstrução, recuperação de trechos danificados e ampliação da rede.",
+      "data_publicacao": "2026-12-11T12:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/servico-autonomo-de-agua-e-esgoto-realiza-acoes-em-rio-das-ostras/",
+      "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Hospitais filantrópicos do RJ receberão recursos para assistência obstétrica",
-      "descricao": "O Ministério da Saúde anunciou repasse superior a R$ 4,9 milhões para custear a assistência obstétrica em 24 instituições fluminenses que atendem pelo SUS. Os recursos serão transferidos ainda em 2026 aos fundos de saúde responsáveis pelo repasse local.",
-      "data_publicacao": "2026-11-24T17:34:00-03:00",
-      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/rio-de-janeiro/2026/novembro/ministerio-da-saude-destina-r-4-9-milhoes-para-maternidades-de-hospitais-filantropicos-do-rio-de-janeiro/",
-      "fonte": "Ministério da Saúde"
+      "titulo": "Centro de Saúde da Extensão do Bosque passa por modernização",
+      "descricao": "A unidade recebe melhorias na recepção, consultórios, climatização, sinalização e acessibilidade, com reorganização dos espaços de atendimento. O horário de funcionamento foi estendido para das 7h às 17h.",
+      "data_publicacao": "2026-12-11T12:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/centro-de-saude-passa-por-ampla-modernizacao-para-melhorar-atendimento/",
+      "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Câmaras ambientais do TJ-SP julgaram cerca de três mil casos",
-      "descricao": "Reportagem do Anuário da Justiça aborda a atuação das câmaras ambientais especializadas do Tribunal de Justiça de São Paulo e os temas recorrentes em seus julgamentos. Entre eles estão disputas sobre danos ambientais, licenças, proteção de imóveis e aplicação da legislação ambiental.",
-      "data_publicacao": "2026-11-24T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-24/anuariocamaras-ambientais-do-tj-sp-completam-21-anos-sem-modelo-replicado/",
-      "fonte": "ConJur (republicado pelo CNB/SP)"
+      "titulo": "Governo do Estado anuncia R$ 25 milhões para recuperar rodovias fluminenses",
+      "descricao": "O Governo do Rio de Janeiro anunciou recursos para recuperação de estradas em municípios afetados pelas chuvas recentes. O plano prevê envio de máquinas, desobstrução de vias e apoio emergencial em 11 municípios do estado.",
+      "data_publicacao": "2026-12-09T12:00:00-03:00",
+      "url": "https://www.der.rj.gov.br/detalhe_noticia.asp?ident=1056",
+      "fonte": "DER-RJ"
     },
     {
-      "titulo": "TJ-SP inaugura câmaras especializadas em Família e Sucessões",
-      "descricao": "Quatro câmaras especializadas do Tribunal de Justiça de São Paulo passam a concentrar recursos sobre família e sucessões, incluindo inventários, testamentos, partilhas e heranças. A reorganização busca reunir experiência na matéria e favorecer maior uniformidade nos julgamentos.",
-      "data_publicacao": "2026-11-25T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-25/tj-sp-inaugura-nova-etapa-de-julgamento-na-area-de-familia-e-sucessoes/",
-      "fonte": "ConJur (republicado pelo CNB/SP)"
+      "titulo": "Alerj prevê repasse de R$ 250 milhões para a saúde dos municípios até 16 de dezembro",
+      "descricao": "A Assembleia Legislativa informou que recursos economizados no orçamento de 2026 serão distribuídos aos 92 municípios fluminenses para investimentos em saúde. Os repasses previstos variam de R$ 1 milhão a R$ 20 milhões, conforme os critérios divulgados.",
+      "data_publicacao": "2026-12-10T12:00:00-03:00",
+      "url": "https://www.alerj.rj.gov.br/Visualizar/Noticia/89431",
+      "fonte": "Agência Alerj"
     },
     {
-      "titulo": "Herdeiros não respondem por execução fiscal antes da partilha, decide TJ-SP",
-      "descricao": "A 14ª Câmara de Direito Público do TJ-SP excluiu herdeiros de uma execução fiscal porque os bens ainda não haviam sido partilhados. Até a partilha, a cobrança deve recair sobre o espólio, e a responsabilidade posterior dos sucessores fica limitada ao quinhão recebido.",
-      "data_publicacao": "2026-11-11T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-11/herdeiro-nao-responde-por-execucao-fiscal-antes-da-partilha-de-bens/",
-      "fonte": "ConJur (republicado pelo CNB/SP)"
+      "titulo": "Adjudicação compulsória extrajudicial não substitui inventário nem a continuidade registral",
+      "descricao": "A 1ª Vara de Registros Públicos de São Paulo recusou adjudicação extrajudicial de uma fração de imóvel contratada por pessoas sem prova de poderes para dispor do bem de titular falecido. A decisão apontou que a sucessão precisa estar regularizada e que o procedimento exige identificar e notificar os herdeiros.",
+      "data_publicacao": "2026-12-10T12:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/10/portal-do-ri-1a-vrp-sp-adjudicacao-compulsoria-extrajudicial-de-fracao-de-imovel-titulada-por-falecido-nao-supre-a-sucessao-nem-a-continuidade-registral-duvida-procedente-ementa-nao-oficial/",
+      "fonte": "CNB/SP (Portal do RI)"
     },
     {
-      "titulo": "Jornada Notarial levou orientação sobre segurança imobiliária à população",
-      "descricao": "A edição de 2026 da Jornada Notarial promoveu atendimentos e orientação sobre compra e venda de imóveis em diferentes cidades brasileiras. A iniciativa do CNB/CF e das seccionais também apresentou escritura pública, regularização documental e a Conta Notarial.",
-      "data_publicacao": "2026-11-11T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/11/11/cnb-cf-jornada-notarial-2026-mobiliza-o-notariado-em-todo-o-brasil-e-aproxima-cartorios-da-populacao/",
-      "fonte": "CNB/CF (via CNB/SP)"
+      "titulo": "Artigo discute cessão de precatórios com escritura pública e novas regras do CNJ",
+      "descricao": "Texto do CNB/SP analisa a Resolução CNJ nº 705/2026, que organizou procedimentos para cessão de precatórios e previu escritura pública, registro eletrônico e comunicação aos envolvidos. A norma busca ampliar a rastreabilidade dos créditos transferidos.",
+      "data_publicacao": "2026-12-10T12:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/10/artigo-estruturacao-da-cessao-de-precatorios-com-fe-publica-e-a-nova-arquitetura-normativa-do-cnj-por-cintia-calais/",
+      "fonte": "CNB/SP"
     },
     {
-      "titulo": "CNB/CF lança prêmio para incentivar inovação nos serviços notariais",
-      "descricao": "O Colégio Notarial do Brasil – Conselho Federal lançou um prêmio para reunir propostas de tabeliães, substitutos e escreventes para aprimorar ferramentas e plataformas digitais do notariado. As ideias selecionadas poderiam ser apresentadas no Congresso Notarial Brasileiro, realizado em Recife.",
-      "data_publicacao": "2026-11-17T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/11/17/cnb-cf-lanca-premio-de-inovacao-notarial-2026-para-incentivar-melhorias-nas-plataformas-digitais-do-notariado/",
-      "fonte": "CNB/CF (via CNB/SP)"
+      "titulo": "Lei altera cálculo do ITR para imóveis rurais afetados por calamidade",
+      "descricao": "A Lei nº 15.574/2026 modificou critérios para o cálculo do ITR de propriedades rurais atingidas por calamidade pública. A notícia do CNB/SP destaca que a medida considera perdas produtivas anteriores ao reconhecimento formal da situação.",
+      "data_publicacao": "2026-12-10T12:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/10/anoreg-sp-nova-lei-altera-calculo-do-itr-de-imoveis-rurais-atingidos-por-calamidade/",
+      "fonte": "CNB/SP (Anoreg/SP)"
     },
     {
-      "titulo": "CNB/CF destaca contribuição do notariado ao acesso à Justiça",
-      "descricao": "O presidente do CNB/CF participou de painel sobre Justiça Multiportas na Conferência Nacional da Advocacia Brasileira e apresentou instrumentos extrajudiciais ligados a inventários, partilhas e usucapião. O debate também abordou como soluções digitais e notariais podem ampliar o acesso à Justiça.",
-      "data_publicacao": "2026-11-26T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/11/26/cnb-cf-notariado-brasileiro-destaca-seu-papel-no-acesso-a-justica-durante-a-25a-conferencia-nacional-da-advocacia-brasileira/0/",
-      "fonte": "CNB/CF (via CNB/SP)"
+      "titulo": "Ata notarial é apontada como alternativa de prova em disputa de IPTU",
+      "descricao": "Artigo do ConJur descreve sentença que aceitou ata notarial para documentar a destinação dos pavimentos de um edifício e rever seu enquadramento no IPTU. O texto observa que a ata pode atender a fatos perceptíveis, enquanto questões técnicas ainda podem exigir perícia.",
+      "data_publicacao": "2026-12-11T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-inovacao-probatoria-no-contencioso-do-iptu/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Artigo analisa limites jurídicos da tokenização imobiliária",
+      "descricao": "Análise publicada no ConJur discute a diferença entre token e direito de propriedade e afirma que a tecnologia não substitui o registro imobiliário. O texto também aborda contratos inteligentes e a proposta legislativa sobre ativos digitais vinculados a imóveis.",
+      "data_publicacao": "2026-11-29T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-nov-29/tokenizacao-imobiliaria-limites-juridicos-da-propriedade-em-blockchain/",
+      "fonte": "ConJur (republicado pelo IRIB)"
+    },
+    {
+      "titulo": "Partilha de imóvel em inventário prossegue apesar de disputa sobre custo da construção",
+      "descricao": "Juiz de Joinville homologou partilha que atribuiu à filha o terreno adquirido pela mãe antes da união e dividiu a casa construída durante a convivência. A divergência sobre quem custeou a obra foi remetida a ação própria por exigir produção de provas mais ampla.",
+      "data_publicacao": "2026-11-29T12:00:00-03:00",
+      "url": "https://www.conjur.com.br/2026-nov-29/disputa-sobre-quem-pagou-por-construcao-de-casa-nao-impede-partilha-de-heranca/",
+      "fonte": "ConJur (republicado pela ABAMI)"
     }
   ]
 }
