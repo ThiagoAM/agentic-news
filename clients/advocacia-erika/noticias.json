@@ -1,96 +1,103 @@
 {
-  "data-busca": "2026-12-12T10:04:16-03:00",
+  "data-busca": "2026-12-13T09:57:15-03:00",
   "noticias": [
     {
-      "titulo": "Adjudicação compulsória extrajudicial não substitui inventário nem a continuidade registral",
-      "descricao": "A 1ª Vara de Registros Públicos de São Paulo recusou adjudicação extrajudicial de uma fração de imóvel contratada por pessoas sem prova de poderes para dispor do bem de titular falecido. A decisão apontou que a sucessão precisa estar regularizada e que o procedimento exige identificar e notificar os herdeiros.",
-      "data_publicacao": "2026-12-10T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/10/portal-do-ri-1a-vrp-sp-adjudicacao-compulsoria-extrajudicial-de-fracao-de-imovel-titulada-por-falecido-nao-supre-a-sucessao-nem-a-continuidade-registral-duvida-procedente-ementa-nao-oficial/",
-      "fonte": "CNB/SP (Portal do RI)"
+      "titulo": "Reforma tributária e venda de imóveis: o marco de 31 de dezembro no planejamento patrimonial",
+      "descricao": "Artigo analisa como a data de 31 de dezembro de 2026 pode influenciar o redutor de ajuste do IBS e da CBS na venda de imóveis por holdings. O texto destaca que a titularidade registral nessa data e os custos de reorganização patrimonial precisam ser avaliados em conjunto.",
+      "data_publicacao": "2026-11-17T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/amp/depeso/468760/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026",
+      "fonte": "Migalhas"
     },
     {
-      "titulo": "Venda de imóvel pode romper locação conforme prazo, cláusula e registro",
-      "descricao": "Artigo publicado pelo CNB/SP analisa como a alienação do imóvel se relaciona com o contrato de locação e a proteção da posse do inquilino. O texto discute as divergências sobre a ciência do comprador e o registro da cláusula de vigência.",
-      "data_publicacao": "2026-12-10T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/10/artigo-a-venda-ainda-rompe-o-contrato-de-locacao-prazo-clausula-de-vigencia-registro-e-a-disputa-pela-posse-por-renan-tadeu-de-souza-soares/",
-      "fonte": "CNB/SP"
+      "titulo": "ITCMD sobre doação de quotas reacende debate sobre critérios de avaliação",
+      "descricao": "Artigo examina decisão do STJ que adotou o valor patrimonial real de participações societárias para calcular ITCMD em doação. A análise discute os limites do arbitramento fiscal, a legislação estadual e a dificuldade de estimar valor de mercado para quotas sem negociação ativa.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470378/itcmd-na-doacao-de-quotas-quanto-vale-uma-quota-que-nao-esta-a-venda",
+      "fonte": "Migalhas"
     },
     {
-      "titulo": "Nova lei altera cálculo do ITR de imóveis rurais atingidos por calamidade",
-      "descricao": "A Lei nº 15.574/2026 modificou critérios de cálculo do ITR para imóveis rurais afetados por calamidade pública. A mudança trata do reconhecimento das áreas efetivamente utilizadas antes do reconhecimento formal da situação de calamidade.",
-      "data_publicacao": "2026-12-10T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/10/anoreg-sp-nova-lei-altera-calculo-do-itr-de-imoveis-rurais-atingidos-por-calamidade/",
-      "fonte": "CNB/SP (Anoreg/SP)"
+      "titulo": "Reforma tributária muda a análise econômica de empreendimentos imobiliários",
+      "descricao": "Artigo discute possíveis efeitos da tributação sobre custos, margens e preços de empreendimentos imobiliários a partir de 2027. Também aponta a importância do regime tributário, da forma de aquisição do terreno e da documentação dos custos na avaliação dos projetos.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario",
+      "fonte": "Migalhas"
     },
     {
-      "titulo": "Registro mais antigo prevalece em disputa sobre imóveis em Vila Rica",
-      "descricao": "O STJ manteve a delimitação territorial definida em 2020 em disputa envolvendo área entre Pará e Mato Grosso. A análise do registro imobiliário não alterou a linha de divisa já estabelecida.",
-      "data_publicacao": "2026-12-11T12:00:00-03:00",
+      "titulo": "STJ mantém em Mato Grosso análise de disputa sobre área rural após mudança de divisa",
+      "descricao": "A Segunda Seção do STJ manteve na Justiça de Vila Rica (MT) o processo sobre uma área rural de 538 hectares cuja localização passou a ser atribuída ao Pará após nova delimitação estadual. A decisão considerou a longa tramitação e a fase de cumprimento provisório, sem alterar a divisa definida pelo STF.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
       "url": "https://www.registrodeimoveis.org.br/analise-sobre-area-disputada-por-para-e-mt-e-mantida-em-vila-rica",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Poupança do crédito imobiliário registra maior retirada líquida de novembro desde 1995",
-      "descricao": "O SBPE registrou retirada líquida de R$ 10,9 bilhões em novembro, a maior para o mês desde o início da série histórica. Apesar da retração nos depósitos, os financiamentos imobiliários do sistema cresceram 27% de janeiro a outubro ante o mesmo intervalo de 2025.",
-      "data_publicacao": "2026-12-11T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/poupanca-imobiliaria-registra-pior-novembro-desde-1995",
-      "fonte": "Registro de Imóveis do Brasil"
-    },
-    {
-      "titulo": "STJ afasta usucapião de área pública ocupada por posseiro",
-      "descricao": "O Tribunal de Justiça de Mato Grosso rejeitou pedido de usucapião de imóvel público, considerando a titularidade registrada em nome da administração municipal. O entendimento reforça que a posse prolongada, por si só, não transforma bem público em propriedade particular.",
-      "data_publicacao": "2026-12-10T12:00:00-03:00",
+      "titulo": "TJMT nega usucapião de área registrada em nome de município",
+      "descricao": "O Tribunal de Justiça de Mato Grosso negou o pedido de usucapião de um terreno público em Alto Garças, ocupado pelo autor havia quase quatro décadas. O colegiado considerou que a vedação constitucional à usucapião de bens públicos prevalece e confirmou a reintegração da área ao município.",
+      "data_publicacao": "2026-12-10T00:00:00-03:00",
       "url": "https://www.registrodeimoveis.org.br/tjmt-descarta-usucapiao-em-favor-de-posseiro-de-area-publica",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Manutenção dos juros influencia perspectivas para o mercado imobiliário",
-      "descricao": "A CBIC relacionou a manutenção da taxa de juros a efeitos sobre crédito, investimentos e planejamento de projetos imobiliários. O custo do financiamento pode influenciar as decisões de compra e o ritmo de lançamentos.",
-      "data_publicacao": "2026-12-10T12:00:00-03:00",
-      "url": "https://www.registrodeimoveis.org.br/manutencao-de-taxa-de-juros-impacta-mercado-imobiliario",
+      "titulo": "STJ afasta prescrição baseada na ocupação de apenas parte de imóvel",
+      "descricao": "A Segunda Turma do STJ entendeu que a ocupação de uma parcela de uma fazenda pelo poder público não define, por si só, o início do prazo para pedir indenização por desapropriação indireta de toda a área. O processo retornará à origem para continuar o exame do caso.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/prazo-prescricional-nao-comeca-com-ocupacao-parcial-de-imovel",
       "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Tokenização imobiliária não substitui o registro para transferir propriedade",
-      "descricao": "Artigo jurídico examina os limites da tokenização de imóveis e distingue propriedade registrada de créditos, participações societárias e outros direitos representados digitalmente. O texto aborda também contratos inteligentes e o Projeto de Lei nº 4.438/2025.",
-      "data_publicacao": "2026-11-29T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-nov-29/tokenizacao-imobiliaria-limites-juridicos-da-propriedade-em-blockchain/",
-      "fonte": "ConJur"
+      "titulo": "Vendas de imóveis de médio e alto padrão desaceleram no terceiro trimestre",
+      "descricao": "Dados apresentados pela CBIC indicaram retração anual de 12,4% nas vendas de imóveis de médio e alto padrão no terceiro trimestre de 2026. O levantamento relaciona o cenário ao crédito mais restrito, aos juros e aos custos de produção, enquanto os lançamentos desses segmentos também recuaram.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/vendas-de-imoveis-para-a-classe-media-desaceleram",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Discussão sobre construção em terreno de falecida não impede partilha no inventário",
-      "descricao": "Juiz de Joinville homologou partilha que atribuiu à filha o terreno adquirido pela mãe antes da união e dividiu a casa construída durante a convivência. A controvérsia sobre quem custeou a obra foi remetida a ação própria por exigir produção de provas mais ampla.",
-      "data_publicacao": "2026-11-29T12:00:00-03:00",
-      "url": "https://www.conjur.com.br/2026-nov-29/disputa-sobre-quem-pagou-por-construcao-de-casa-nao-impede-partilha-de-heranca/",
-      "fonte": "ConJur (republicado pela ABAMI)"
+      "titulo": "Justiça impede bloqueio de pequena propriedade rural usada para sustento familiar",
+      "descricao": "Decisão da Justiça de Goiás afastou a indisponibilidade registral de uma pequena propriedade rural utilizada para o sustento de uma família. O juízo considerou que os meios executivos típicos ainda não haviam se esgotado e que o bloqueio poderia impedir o acesso do produtor a crédito para sua atividade.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/protecao-a-pequena-propriedade-nao-comporta-bloqueio-do-bem",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Ata notarial pode ser usada para provar características de imóvel em disputa de IPTU",
-      "descricao": "Artigo do ConJur analisa sentença que aceitou ata notarial para documentar o uso dos pavimentos de um edifício e rever seu enquadramento no cálculo do IPTU. O texto ressalta que a ata pode bastar para fatos observáveis, mas não substitui perícia quando a controvérsia exige conhecimento técnico.",
-      "data_publicacao": "2026-12-11T12:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-inovacao-probatoria-no-contencioso-do-iptu/",
-      "fonte": "ConJur"
+      "titulo": "STJ define competência para ação sobre imóvel adjudicado e ocupado pelo poder público",
+      "descricao": "A Segunda Turma do STJ decidiu que a Justiça comum estadual pode julgar ação sobre posse ou propriedade de imóvel ocupado pelo poder público, mesmo após transferência do terreno por decisão trabalhista. O entendimento levou em conta que o exame estadual não invalida automaticamente a sentença trabalhista anterior.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/justica-estadual-pode-julgar-impasse-sobre-imovel-adjudicado",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Notariado discute cessão de precatórios e novas regras nacionais",
-      "descricao": "Artigo do CNB/SP aborda a Resolução CNJ nº 705/2026, que estabeleceu regras para a cessão de precatórios e incluiu escritura pública, registro eletrônico e comunicação aos órgãos envolvidos. A norma busca dar rastreabilidade à transferência desses créditos.",
-      "data_publicacao": "2026-12-10T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/10/artigo-estruturacao-da-cessao-de-precatorios-com-fe-publica-e-a-nova-arquitetura-normativa-do-cnj-por-cintia-calais/",
-      "fonte": "CNB/SP"
+      "titulo": "Minha Casa, Minha Vida amplia participação nos lançamentos residenciais",
+      "descricao": "No terceiro trimestre de 2026, imóveis associados ao Minha Casa, Minha Vida responderam por 58,6% dos lançamentos residenciais verticais pesquisados pela CBIC em 221 municípios. O levantamento também apontou aumento anual nas unidades lançadas e vendidas pelo programa, embora os estoques residenciais tenham alcançado nível recorde.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-alavanca-mercado-em-2026",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Valor venal acima de 30 salários mínimos exige escritura pública para transferir fração de imóvel",
-      "descricao": "O Conselho Superior da Magistratura de São Paulo manteve a recusa de registro de instrumento particular que transferia fração ideal de imóvel urbano. O colegiado entendeu que atribuir preço simbólico não afasta a exigência de escritura pública quando o valor venal supera o limite legal.",
-      "data_publicacao": "2026-11-13T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/11/13/csm-sp-valor-venal-superior-a-30-salarios-minimos-exige-escritura-publica-para-transferencia-de-fracao-ideal-de-imovel/",
-      "fonte": "CNB/SP (Portal do RI)"
+      "titulo": "STJ considera pública área permanentemente inundada por reservatório de hidrelétrica",
+      "descricao": "A Terceira Turma do STJ negou pedido de usucapião de uma área inundada permanentemente para a operação de uma usina hidrelétrica. O colegiado entendeu que a vinculação do imóvel à geração de energia elétrica o caracteriza como bem público, sujeito à vedação constitucional de usucapião.",
+      "data_publicacao": "2026-11-25T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/imovel-inundado-por-hidreletrica-nao-pode-ser-usucapido",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Imóvel particular não pode ser incluído na meação em escritura de inventário",
-      "descricao": "O Conselho Superior da Magistratura de São Paulo manteve a recusa de escritura que incluía na partilha bem considerado incomunicável. A decisão afirmou que o encerramento da matrícula anterior não elimina a eficácia dos registros que permitem verificar a origem e a natureza do imóvel.",
-      "data_publicacao": "2026-11-13T12:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/11/13/csm-sp-afasta-possibilidade-de-inclusao-de-bem-particular-na-meacao-em-escritura-de-inventario-ainda-que-a-matricula-esteja-encerrada/",
-      "fonte": "CNB/SP (Portal do RI)"
+      "titulo": "TJSC determina continuidade de ação de usucapião envolvendo doação verbal",
+      "descricao": "A 8ª Câmara de Direito Civil do TJSC determinou o retorno à primeira instância de uma ação de usucapião cuja improcedência havia sido fundamentada na origem da posse por doação verbal. O colegiado entendeu que essa circunstância, por si só, não impedia o ajuizamento da ação, diante das particularidades do caso e da falta de meios para formalizar a transferência.",
+      "data_publicacao": "2026-11-24T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/para-tjsc-doacao-verbal-nao-inviabiliza-acao-de-usucapiao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ afasta contribuição ao salário-educação para titulares pessoas físicas de cartórios",
+      "descricao": "A Primeira Seção do STJ fixou, em julgamento repetitivo, que titulares pessoas físicas de cartórios não devem recolher salário-educação por essa atividade. A tese considera a natureza estatal dos serviços notariais e registrais e orientará os processos suspensos sobre o tema.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/titulares-de-cartorio-nao-precisam-recolher-salario-educacao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Financiamentos imobiliários da Caixa crescem no terceiro trimestre",
+      "descricao": "A Caixa informou que contratou R$ 72,5 bilhões em crédito imobiliário no terceiro trimestre de 2026, alta anual de 7,6%. O saldo de sua carteira habitacional chegou a R$ 1,043 trilhão em setembro, enquanto o banco apontou que juros mais altos podem pressionar as taxas de novos financiamentos.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/financiamentos-imobiliarios-via-caixa-crescem-no-terceiro-tri",
+      "fonte": "Registro de Imóveis do Brasil"
     }
   ]
 }
