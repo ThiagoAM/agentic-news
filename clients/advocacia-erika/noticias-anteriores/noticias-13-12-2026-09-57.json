@@ -1,0 +1,103 @@
+{
+  "data-busca": "2026-12-13T09:57:15-03:00",
+  "noticias": [
+    {
+      "titulo": "Reforma tributária e venda de imóveis: o marco de 31 de dezembro no planejamento patrimonial",
+      "descricao": "Artigo analisa como a data de 31 de dezembro de 2026 pode influenciar o redutor de ajuste do IBS e da CBS na venda de imóveis por holdings. O texto destaca que a titularidade registral nessa data e os custos de reorganização patrimonial precisam ser avaliados em conjunto.",
+      "data_publicacao": "2026-11-17T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/amp/depeso/468760/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "ITCMD sobre doação de quotas reacende debate sobre critérios de avaliação",
+      "descricao": "Artigo examina decisão do STJ que adotou o valor patrimonial real de participações societárias para calcular ITCMD em doação. A análise discute os limites do arbitramento fiscal, a legislação estadual e a dificuldade de estimar valor de mercado para quotas sem negociação ativa.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470378/itcmd-na-doacao-de-quotas-quanto-vale-uma-quota-que-nao-esta-a-venda",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Reforma tributária muda a análise econômica de empreendimentos imobiliários",
+      "descricao": "Artigo discute possíveis efeitos da tributação sobre custos, margens e preços de empreendimentos imobiliários a partir de 2027. Também aponta a importância do regime tributário, da forma de aquisição do terreno e da documentação dos custos na avaliação dos projetos.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "STJ mantém em Mato Grosso análise de disputa sobre área rural após mudança de divisa",
+      "descricao": "A Segunda Seção do STJ manteve na Justiça de Vila Rica (MT) o processo sobre uma área rural de 538 hectares cuja localização passou a ser atribuída ao Pará após nova delimitação estadual. A decisão considerou a longa tramitação e a fase de cumprimento provisório, sem alterar a divisa definida pelo STF.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/analise-sobre-area-disputada-por-para-e-mt-e-mantida-em-vila-rica",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "TJMT nega usucapião de área registrada em nome de município",
+      "descricao": "O Tribunal de Justiça de Mato Grosso negou o pedido de usucapião de um terreno público em Alto Garças, ocupado pelo autor havia quase quatro décadas. O colegiado considerou que a vedação constitucional à usucapião de bens públicos prevalece e confirmou a reintegração da área ao município.",
+      "data_publicacao": "2026-12-10T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/tjmt-descarta-usucapiao-em-favor-de-posseiro-de-area-publica",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ afasta prescrição baseada na ocupação de apenas parte de imóvel",
+      "descricao": "A Segunda Turma do STJ entendeu que a ocupação de uma parcela de uma fazenda pelo poder público não define, por si só, o início do prazo para pedir indenização por desapropriação indireta de toda a área. O processo retornará à origem para continuar o exame do caso.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/prazo-prescricional-nao-comeca-com-ocupacao-parcial-de-imovel",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Vendas de imóveis de médio e alto padrão desaceleram no terceiro trimestre",
+      "descricao": "Dados apresentados pela CBIC indicaram retração anual de 12,4% nas vendas de imóveis de médio e alto padrão no terceiro trimestre de 2026. O levantamento relaciona o cenário ao crédito mais restrito, aos juros e aos custos de produção, enquanto os lançamentos desses segmentos também recuaram.",
+      "data_publicacao": "2026-11-30T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/vendas-de-imoveis-para-a-classe-media-desaceleram",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Justiça impede bloqueio de pequena propriedade rural usada para sustento familiar",
+      "descricao": "Decisão da Justiça de Goiás afastou a indisponibilidade registral de uma pequena propriedade rural utilizada para o sustento de uma família. O juízo considerou que os meios executivos típicos ainda não haviam se esgotado e que o bloqueio poderia impedir o acesso do produtor a crédito para sua atividade.",
+      "data_publicacao": "2026-11-27T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/protecao-a-pequena-propriedade-nao-comporta-bloqueio-do-bem",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ define competência para ação sobre imóvel adjudicado e ocupado pelo poder público",
+      "descricao": "A Segunda Turma do STJ decidiu que a Justiça comum estadual pode julgar ação sobre posse ou propriedade de imóvel ocupado pelo poder público, mesmo após transferência do terreno por decisão trabalhista. O entendimento levou em conta que o exame estadual não invalida automaticamente a sentença trabalhista anterior.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/justica-estadual-pode-julgar-impasse-sobre-imovel-adjudicado",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida amplia participação nos lançamentos residenciais",
+      "descricao": "No terceiro trimestre de 2026, imóveis associados ao Minha Casa, Minha Vida responderam por 58,6% dos lançamentos residenciais verticais pesquisados pela CBIC em 221 municípios. O levantamento também apontou aumento anual nas unidades lançadas e vendidas pelo programa, embora os estoques residenciais tenham alcançado nível recorde.",
+      "data_publicacao": "2026-11-26T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-alavanca-mercado-em-2026",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ considera pública área permanentemente inundada por reservatório de hidrelétrica",
+      "descricao": "A Terceira Turma do STJ negou pedido de usucapião de uma área inundada permanentemente para a operação de uma usina hidrelétrica. O colegiado entendeu que a vinculação do imóvel à geração de energia elétrica o caracteriza como bem público, sujeito à vedação constitucional de usucapião.",
+      "data_publicacao": "2026-11-25T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/imovel-inundado-por-hidreletrica-nao-pode-ser-usucapido",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "TJSC determina continuidade de ação de usucapião envolvendo doação verbal",
+      "descricao": "A 8ª Câmara de Direito Civil do TJSC determinou o retorno à primeira instância de uma ação de usucapião cuja improcedência havia sido fundamentada na origem da posse por doação verbal. O colegiado entendeu que essa circunstância, por si só, não impedia o ajuizamento da ação, diante das particularidades do caso e da falta de meios para formalizar a transferência.",
+      "data_publicacao": "2026-11-24T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/para-tjsc-doacao-verbal-nao-inviabiliza-acao-de-usucapiao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ afasta contribuição ao salário-educação para titulares pessoas físicas de cartórios",
+      "descricao": "A Primeira Seção do STJ fixou, em julgamento repetitivo, que titulares pessoas físicas de cartórios não devem recolher salário-educação por essa atividade. A tese considera a natureza estatal dos serviços notariais e registrais e orientará os processos suspensos sobre o tema.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/titulares-de-cartorio-nao-precisam-recolher-salario-educacao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Financiamentos imobiliários da Caixa crescem no terceiro trimestre",
+      "descricao": "A Caixa informou que contratou R$ 72,5 bilhões em crédito imobiliário no terceiro trimestre de 2026, alta anual de 7,6%. O saldo de sua carteira habitacional chegou a R$ 1,043 trilhão em setembro, enquanto o banco apontou que juros mais altos podem pressionar as taxas de novos financiamentos.",
+      "data_publicacao": "2026-11-19T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/financiamentos-imobiliarios-via-caixa-crescem-no-terceiro-tri",
+      "fonte": "Registro de Imóveis do Brasil"
+    }
+  ]
+}
