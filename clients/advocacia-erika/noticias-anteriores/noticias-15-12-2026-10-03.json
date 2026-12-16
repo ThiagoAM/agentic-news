@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-15T10:03:35-03:00",
+  "noticias": [
+    {
+      "titulo": "STJ adia julgamento sobre locações curtas em condomínios",
+      "descricao": "O STJ adiou para 2027 a análise do Tema 1.443, ainda sem data definida. A discussão envolve os limites das restrições a estadias curtas em convenções de condomínios residenciais.",
+      "data_publicacao": "2026-12-09T16:16:42-03:00",
+      "url": "https://www.migalhas.com.br/quentes/470200/stj-adia-para-2027-julgamento-sobre-airbnb-em-condominios",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Análise discute locação por temporada e convenções",
+      "descricao": "O artigo examina a distinção entre locação por temporada e hospedagem. O autor defende que a destinação residencial, por si só, não impede toda locação intermediada por plataformas, tema em discussão no STJ.",
+      "data_publicacao": "2026-12-09T13:48:12-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469249/a-locacao-por-temporada-a-luz-do-tema-1-443-do-stj",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Tributação de aluguéis depende do perfil do locador",
+      "descricao": "A análise compara a locação de imóveis por pessoa física e por holding diante do IBS e da CBS. O enquadramento depende de critérios de receita e quantidade de imóveis, além dos custos de transferência patrimonial.",
+      "data_publicacao": "2026-12-09T15:30:04-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469248/aluguel-na-pessoa-fisica-ou-na-holding-o-que-muda-com-ibs-e-cbs",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Reforma tributária muda análise de empreendimentos imobiliários",
+      "descricao": "Os autores analisam como a reforma tributária pode afetar a formação de preços e o fluxo de caixa dos empreendimentos. A avaliação considera créditos fiscais, margem e velocidade de vendas.",
+      "data_publicacao": "2026-12-11T17:25:39-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Artigo examina tributação da locação por temporada",
+      "descricao": "O artigo discute a equiparação tributária de determinadas locações curtas à hotelaria. Os autores examinam a diferença entre os regimes e questionam a compatibilidade dessa equiparação com os conceitos jurídicos envolvidos.",
+      "data_publicacao": "2026-12-04T07:40:50-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469831/locacao-por-temporada-e-reforma-quando-o-aluguel-vira-hotelaria",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "STJ ajusta critérios de indenização por desapropriação",
+      "descricao": "A Primeira Seção do STJ ajustou as teses do Tema 1.432 sobre a data de referência da indenização. A demora na primeira perícia atribuída ao poder público pode influenciar o marco de cálculo, mediante decisão fundamentada.",
+      "data_publicacao": "2026-12-04T11:31:00-03:00",
+      "url": "https://www.migalhas.com.br/quentes/469873/stj-ajusta-teses-sobre-indenizacao-por-desapropriacao",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "STJ mantém devolução de imóvel após erro pericial",
+      "descricao": "A Terceira Turma manteve a restituição de uma fazenda cuja localização foi indicada incorretamente em perícia. O colegiado considerou possível a ação rescisória contra decisão interlocutória que contenha matéria de mérito.",
+      "data_publicacao": "2026-12-01T16:27:31-03:00",
+      "url": "https://www.migalhas.com.br/quentes/469627/stj-mantem-devolucao-de-fazenda-tomada-apos-erro-em-pericia-judicial",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Lei altera discussão sobre prescrição disciplinar de notários",
+      "descricao": "A análise aborda a Lei 15.509/2026 e a inclusão de regra de prescrição disciplinar para notários e registradores. O texto examina questões sobre a aplicação temporal da nova disciplina.",
+      "data_publicacao": "2026-12-07T07:00:00-03:00",
+      "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/469864/prescricao-disciplinar-de-notarios-efeitos-da-lei-15-509-26",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Artigo aborda competência territorial no ato notarial eletrônico",
+      "descricao": "O artigo examina os critérios territoriais aplicáveis aos atos notariais eletrônicos. A discussão relaciona a livre escolha do tabelião às regras específicas do Código Nacional de Normas.",
+      "data_publicacao": "2026-12-02T07:30:00-03:00",
+      "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/469583/competencia-territorial-do-tabeliao-no-ato-notarial-eletronico",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Provimento do CNJ amplia debate sobre fiscalização de cartórios",
+      "descricao": "O texto analisa o Provimento CNJ 259/2026 e as atribuições das corregedorias na verificação do Livro Diário Auxiliar. O autor discute os limites entre fiscalização administrativa e tributária.",
+      "data_publicacao": "2026-11-23T07:10:34-03:00",
+      "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/468952/o-livro-diario-auxiliar-sob-lente-fiscal-o-provimento-cnj-259-26",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Contrato rural e penhora registrada são discutidos no STJ",
+      "descricao": "O artigo aborda um recurso sobre contratos de arrendamento posteriores ao registro de penhora. A análise apresenta a controvérsia sobre a eficácia desses contratos perante o adquirente em leilão judicial.",
+      "data_publicacao": "2026-12-01T15:10:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469571/um-contrato-particular-nao-averbado-pode-desfaze",
+      "fonte": "Migalhas"
+    }
+  ]
+}

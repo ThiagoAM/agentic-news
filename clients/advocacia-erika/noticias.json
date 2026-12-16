@@ -1,6 +1,13 @@
 {
-  "data-busca": "2026-12-15T10:03:35-03:00",
+  "data-busca": "2026-12-16T10:01:25-03:00",
   "noticias": [
+    {
+      "titulo": "AELO lança livro sobre a história do desenvolvimento urbano",
+      "descricao": "A obra de Luiz Carlos Ramos reúne marcos da trajetória da AELO e da evolução dos loteamentos no Brasil. O lançamento está previsto para 16 de dezembro, em São Paulo.",
+      "data_publicacao": "2026-12-16T06:34:47-03:00",
+      "url": "https://www.migalhas.com.br/quentes/470604/aelo-lanca-livro-sobre-45-anos-do-desenvolvimento-urbano-no-brasil",
+      "fonte": "Migalhas"
+    },
     {
       "titulo": "STJ adia julgamento sobre locações curtas em condomínios",
       "descricao": "O STJ adiou para 2027 a análise do Tema 1.443, ainda sem data definida. A discussão envolve os limites das restrições a estadias curtas em convenções de condomínios residenciais.",
