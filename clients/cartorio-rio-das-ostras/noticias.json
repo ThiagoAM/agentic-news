@@ -1,6 +1,20 @@
 {
-  "data-busca": "2026-12-12T10:04:16-03:00",
+  "data-busca": "2026-12-17T10:05:00-03:00",
   "noticias": [
+    {
+      "titulo": "Rio das Ostras prevê entrega de 142 títulos de propriedade",
+      "descricao": "A Prefeitura anunciou a entrega de títulos a moradores de Liberdade e Praia Âncora para 16 de dezembro. A iniciativa integra o programa municipal de regularização fundiária.",
+      "data_publicacao": "2026-12-14T10:30:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/prefeitura-entrega-mais-de-140-titulos-de-propriedade-a-moradores-de-liberdade-e-ancora/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Recadastramento do Renda Alternativa segue até 23 de dezembro",
+      "descricao": "Os participantes devem atualizar seus dados na Comfis até 23 de dezembro. A medida regulariza a ocupação dos espaços públicos no primeiro semestre de 2027.",
+      "data_publicacao": "2026-12-15T08:57:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/recadastramento-do-programa-renda-alternativa-continua-ate-23-de-dezembro/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
     {
       "titulo": "Audiência pública sobre revisão do Plano Diretor será realizada em Rio das Ostras",
       "descricao": "A Prefeitura marcou para 15 de dezembro, na Câmara Municipal, uma audiência para apresentar a revisão do Plano Diretor. O encontro abre espaço para discutir diretrizes de ocupação do território e desenvolvimento urbano da cidade.",
