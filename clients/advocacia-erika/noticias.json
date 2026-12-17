@@ -1,6 +1,27 @@
 {
-  "data-busca": "2026-12-16T10:01:25-03:00",
+  "data-busca": "2026-12-17T10:04:00-03:00",
   "noticias": [
+    {
+      "titulo": "STJ preserva arrematação diante de acordo posterior",
+      "descricao": "A Terceira Turma manteve a venda judicial de um imóvel após acordo entre credor e devedor. No caso, o tribunal considerou que a arrematação já estava concluída quando ocorreu a negociação.",
+      "data_publicacao": "2026-12-15T15:13:00-03:00",
+      "url": "https://www.migalhas.com.br/quentes/470614/stj-mantem-arrematacao-apesar-de-acordo-posterior-sobre-divida",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Artigo discute personalidade jurídica dos condomínios",
+      "descricao": "O autor examina a capacidade patrimonial e processual dos condomínios edilícios. O texto propõe uma categoria jurídica especial para tratar sua organização e representação.",
+      "data_publicacao": "2026-12-15T14:37:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469535/a-personalidade-juridica-do-condominio-edilicio",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Análise aborda redutor tributário de imóveis sem registro",
+      "descricao": "O artigo discute a aplicação da regra de transição do IBS e da CBS a imóveis ainda sem registro. Os autores apresentam uma tese de defesa e recomendam cautela no planejamento patrimonial.",
+      "data_publicacao": "2026-12-15T17:55:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470594/dois-pesos-duas-medidas-o-ibs-e-a-cbs-nascem-no-contrato",
+      "fonte": "Migalhas"
+    },
     {
       "titulo": "AELO lança livro sobre a história do desenvolvimento urbano",
       "descricao": "A obra de Luiz Carlos Ramos reúne marcos da trajetória da AELO e da evolução dos loteamentos no Brasil. O lançamento está previsto para 16 de dezembro, em São Paulo.",
