@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-18T10:01:13-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio das Ostras entrega 142 títulos de propriedade",
+      "descricao": "Moradores de Liberdade e Praia Âncora receberam títulos em cerimônia na Prefeitura. O programa municipal ultrapassou 2 mil titulações.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/moradores-de-liberdade-e-praia-ancora-recebem-titulos-de-propriedade/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Consulta aponta roteiros como prioridade para turismo",
+      "descricao": "Uma consulta com 52 profissionais indicou interesse na divulgação de roteiros turísticos em Rio das Ostras. O levantamento também apontou o outono e o inverno como períodos estratégicos.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-aposta-em-novos-roteiros-turisticos-para-movimentar-a-cidade/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Rede municipal divulga calendário escolar de 2027",
+      "descricao": "O calendário estabelece diretrizes para organizar o ano letivo da rede pública. O documento prevê o cumprimento de 200 dias de trabalho escolar.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-divulga-calendario-escolar-2027/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Casarão de Afonso Arinos será restaurado para museu",
+      "descricao": "O imóvel histórico de Botafogo será destinado à preservação de acervos literários. As obras têm início previsto para 2027, segundo a reportagem.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/casarao-de-afonso-arinos-sera-transformado-em-museu-no-rio",
+      "fonte": "Radioagência Nacional"
+    },
+    {
+      "titulo": "Metrô inicia venda de bilhetes especiais para réveillon",
+      "descricao": "O bilhete digital contempla ida e volta na operação especial de Copacabana. A compra pode ser feita pelos canais do MetrôRio ou na estação Carioca.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/metro-inicia-venda-de-passaportes-para-o-reveillon-em-copacabana",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "titulo": "Escritura possível e usucapião extrajudicial são discutidas",
+      "descricao": "O artigo examina decisões sobre pedidos de usucapião quando a posse decorre de negócio com o proprietário. A análise discute a justificativa para recorrer à via extrajudicial se a escritura puder ser lavrada.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Juíza afasta cobrança de ITBI em integralização de capital",
+      "descricao": "A decisão de primeira instância reconheceu a imunidade em operação de integralização de imóveis. A magistrada entendeu que a avaliação municipal isolada não demonstrou excedente tributável.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Ata notarial é examinada como prova em disputa de IPTU",
+      "descricao": "O artigo analisa uma sentença paulista que utilizou ata notarial para verificar características de um edifício. O juízo determinou o reenquadramento do imóvel sem perícia de engenharia.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "CNB disponibiliza central de prevenção de fraudes",
+      "descricao": "A ferramenta do e-Notariado permite consultar comunicações de suspeitas ligadas ao CPF dos participantes de atos. O acesso é destinado a tabeliães e prepostos autorizados.",
+      "data_publicacao": "2026-12-15T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/15/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "CNJ atualiza regras de fiscalização financeira dos cartórios",
+      "descricao": "O Provimento 259/2026 detalha a escrituração de receitas e despesas e a guarda de documentos. A norma também estabelece procedimentos de fiscalização pelas corregedorias.",
+      "data_publicacao": "2026-12-15T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/15/cnj-novas-regras-para-controle-financeiro-e-fiscalizacao-tributaria-dos-cartorios-ja-estao-em-vigor/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "Artigo examina doação com direito de acrescer entre irmãos",
+      "descricao": "Os autores analisam decisão da 1ª Vara de Registros Públicos de São Paulo sobre doação com reserva de usufruto. A cláusula previa acréscimo recíproco entre os filhos.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/16/artigo-doacao-com-direito-de-acrescer-entre-irmaos-o-planejamento-familiar-e-sucessorio-pela-via-notarial-e-o-reconhecimento-da-sua-registrabilidade-pela-1a-vara-de-registros-publicos-de-sao-paulo/",
+      "fonte": "CNB/SP"
+    }
+  ]
+}
