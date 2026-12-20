@@ -1,0 +1,89 @@
+{
+  "data-busca": "2026-12-19T10:00:00-03:00",
+  "noticias": [
+    {
+      "titulo": "IA no registro de imóveis exige limites de atuação",
+      "descricao": "Artigo discute o uso de inteligência artificial na leitura de matrículas e na identificação de inconsistências. Os autores defendem a revisão pelo oficial e a rastreabilidade das fontes.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470863/inteligencia-artificial-no-registro-de-imoveis-quem-impoe-os-limites",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Integralização de imóveis levanta dúvidas sobre redutor",
+      "descricao": "Os autores analisam a hipótese de uma integralização formalizada em 2026 cujo registro imobiliário ocorra em 2027. O texto discute o risco de critérios temporais distintos na aplicação do redutor de ajuste.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470673/integralizacao-de-imoveis-risco-de-vacuo-normativo-no-redutor",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Registro de garantia fiduciária é tema de análise",
+      "descricao": "Artigo examina a importância do registro imobiliário para a execução extrajudicial da garantia. A análise aborda a controvérsia submetida ao Tema 1.420 do STJ.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/470654/registro-imobiliario-e-garantia-fiduciaria-tema-1-420-do-stj",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Artigo discute contrato e redutor de IBS e CBS",
+      "descricao": "Os autores apresentam uma tese sobre a titularidade de imóveis para fins de transição tributária. O texto distingue a tese de defesa da orientação conservadora de concluir o registro.",
+      "data_publicacao": "2026-12-15T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470594/dois-pesos-duas-medidas-o-ibs-e-a-cbs-nascem-no-contrato",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Escritura possível e usucapião extrajudicial são discutidas",
+      "descricao": "O artigo examina decisões sobre pedidos de usucapião quando a posse decorre de negócio com o proprietário. A análise discute a justificativa para recorrer à via extrajudicial se a escritura puder ser lavrada.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Juíza afasta cobrança de ITBI em integralização de capital",
+      "descricao": "A decisão de primeira instância reconheceu a imunidade em operação de integralização de imóveis. A magistrada entendeu que a avaliação municipal isolada não demonstrou excedente tributável.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Análise examina alcance da imunidade de ITBI",
+      "descricao": "O artigo diferencia a imunidade na integralização de capital da discussão sobre valores excedentes. Os autores relacionam os Temas 1.348 e 796 do STF.",
+      "data_publicacao": "2026-12-14T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Artigo explica cobrança de cotas condominiais",
+      "descricao": "O texto aborda a execução de contribuições documentadas previstas na convenção ou aprovadas em assembleia. Também discute a inclusão de parcelas que vencem durante o processo.",
+      "data_publicacao": "2026-12-12T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-12/condominio-nao-precisa-esperar-anos-para-receber-atrasados/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Exclusividade pode assegurar comissão de corretagem",
+      "descricao": "Uma decisão em Joinville reconheceu comissão prevista em contrato de exclusividade. A reportagem explica a ressalva relativa à inércia do corretor.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/exclusividade-garante-comissao-a-corretor-mesmo-sem-intermediar-a-venda/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Ata notarial é examinada como prova em disputa de IPTU",
+      "descricao": "O artigo analisa uma sentença paulista que utilizou ata notarial para verificar características de um edifício. O juízo determinou o reenquadramento do imóvel sem perícia de engenharia.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Análise aborda recebíveis imobiliários na transição tributária",
+      "descricao": "O artigo examina a convivência de tributos antigos e novos em receitas imobiliárias recebidas em 2027. A origem de cada recebível é considerada na análise.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Usucapião entre pais e filhos é discutida no planejamento sucessório",
+      "descricao": "O texto examina os requisitos da posse para reconhecimento de usucapião entre familiares. Também compara a discussão com a transmissão por doação.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/",
+      "fonte": "ConJur"
+    }
+  ]
+}

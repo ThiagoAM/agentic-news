@@ -1,5 +1,5 @@
 {
-  "data-busca": "2026-12-19T10:00:00-03:00",
+  "data-busca": "2026-12-20T10:01:35-03:00",
   "noticias": [
     {
       "titulo": "IA no registro de imóveis exige limites de atuação",
@@ -76,6 +76,13 @@
       "descricao": "O artigo examina a convivência de tributos antigos e novos em receitas imobiliárias recebidas em 2027. A origem de cada recebível é considerada na análise.",
       "data_publicacao": "2026-12-03T00:00:00-03:00",
       "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Sobrepartilha de bem conhecido gera discussão jurídica",
+      "descricao": "Artigo examina a inclusão posterior de bens conhecidos que ficaram fora da partilha. O autor discute divergências jurisprudenciais sobre o uso da sobrepartilha.",
+      "data_publicacao": "2026-12-03T11:26:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
       "fonte": "ConJur"
     },
     {
