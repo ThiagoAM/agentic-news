@@ -1,17 +1,17 @@
 {
-  "data-busca": "2026-12-19T10:00:00-03:00",
+  "data-busca": "2026-12-20T10:01:35-03:00",
   "noticias": [
     {
-      "titulo": "Prefeitura organiza frentes de reparo de vias",
-      "descricao": "Equipes trabalham no asfalto e no nivelamento de ruas em diferentes bairros de Rio das Ostras. A prefeitura também iniciou a ampliação de galerias para melhorar a drenagem no bairro Âncora.",
-      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "titulo": "Prefeitura distribui equipes para reparar vias",
+      "descricao": "Equipes atuam no asfalto e no nivelamento de ruas em vários bairros. A prefeitura informou também o início da ampliação de canais de drenagem.",
+      "data_publicacao": "2026-12-18T15:55:00-03:00",
       "url": "https://www.riodasostras.rj.gov.br/prefeitura-distribui-frentes-de-trabalho-para-reparo-de-vias-e-melhoria-de-drenagem/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Trecho da Rua Inajara terá sentido único",
-      "descricao": "A mudança começa no domingo, 20, em trecho da via no bairro Nova Cidade. A circulação seguirá em direção ao Parque da Cidade, com sinalização e orientação aos motoristas.",
-      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "titulo": "Rua Inajara terá sentido único",
+      "descricao": "A alteração de circulação começa no domingo, 20, em trecho da Rua Inajara. A prefeitura prevê sinalização para orientar os motoristas.",
+      "data_publicacao": "2026-12-18T15:53:00-03:00",
       "url": "https://www.riodasostras.rj.gov.br/rua-inajara-tera-sentido-unico-a-partir-deste-domingo-20/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
@@ -20,6 +20,13 @@
       "descricao": "Alunas da rede municipal apresentaram um protótipo para monitorar o nível da água e emitir alertas. O projeto participou da feira estadual de ciência e tecnologia por meio do programa OSTRALAB.",
       "data_publicacao": "2026-12-18T00:00:00-03:00",
       "url": "https://www.riodasostras.rj.gov.br/estudantes-de-rio-das-ostras-apresentam-projeto-de-tecnologia-na-fecti-2026/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Moradores recebem títulos de propriedade",
+      "descricao": "Moradores do Liberdade e Praia Âncora receberam títulos de propriedade. A iniciativa integra as ações de regularização fundiária do município.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/moradores-de-liberdade-e-praia-ancora-recebem-titulos-de-propriedade/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
@@ -37,6 +44,13 @@
       "fonte": "ConJur"
     },
     {
+      "titulo": "Artigo examina doação com direito de acrescer entre irmãos",
+      "descricao": "Os autores analisam decisão da 1ª Vara de Registros Públicos de São Paulo sobre doação com reserva de usufruto. A cláusula previa acréscimo recíproco entre os filhos.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/16/artigo-doacao-com-direito-de-acrescer-entre-irmaos-o-planejamento-familiar-e-sucessorio-pela-via-notarial-e-o-reconhecimento-da-sua-registrabilidade-pela-1a-vara-de-registros-publicos-de-sao-paulo/",
+      "fonte": "CNB/SP"
+    },
+    {
       "titulo": "CNB disponibiliza central de prevenção de fraudes",
       "descricao": "A ferramenta do e-Notariado permite consultar comunicações de suspeitas ligadas ao CPF dos participantes de atos. O acesso é destinado a tabeliães e prepostos autorizados.",
       "data_publicacao": "2026-12-15T00:00:00-03:00",
@@ -51,13 +65,6 @@
       "fonte": "CNB/SP"
     },
     {
-      "titulo": "Artigo examina doação com direito de acrescer entre irmãos",
-      "descricao": "Os autores analisam decisão da 1ª Vara de Registros Públicos de São Paulo sobre doação com reserva de usufruto. A cláusula previa acréscimo recíproco entre os filhos.",
-      "data_publicacao": "2026-12-16T00:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/16/artigo-doacao-com-direito-de-acrescer-entre-irmaos-o-planejamento-familiar-e-sucessorio-pela-via-notarial-e-o-reconhecimento-da-sua-registrabilidade-pela-1a-vara-de-registros-publicos-de-sao-paulo/",
-      "fonte": "CNB/SP"
-    },
-    {
       "titulo": "Análise examina alcance da imunidade de ITBI",
       "descricao": "O artigo diferencia a imunidade na integralização de capital da discussão sobre valores excedentes. Os autores relacionam os Temas 1.348 e 796 do STF.",
       "data_publicacao": "2026-12-14T00:00:00-03:00",
@@ -65,18 +72,18 @@
       "fonte": "ConJur"
     },
     {
+      "titulo": "Crea fiscaliza montagem do réveillon de Copacabana",
+      "descricao": "A fiscalização acompanha as estruturas e a responsabilidade técnica das empresas envolvidas na montagem. A operação inclui a verificação de instalações de engenharia na orla.",
+      "data_publicacao": "2026-12-18T12:26:00-03:00",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/crea-fiscaliza-operacao-de-montagem-do-reveillon-de-copacabana-no-rio",
+      "fonte": "Radioagência Nacional"
+    },
+    {
       "titulo": "Casa de Afonso Arinos será restaurada no Rio",
       "descricao": "O imóvel em Botafogo deverá receber um museu dedicado à literatura. A previsão é iniciar as obras em 2027, por meio de parceria entre a Fundação Casa de Rui Barbosa e a prefeitura.",
       "data_publicacao": "2026-12-16T00:00:00-03:00",
       "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/casarao-de-afonso-arinos-sera-transformado-em-museu-no-rio",
       "fonte": "Radioagência Nacional"
-    },
-    {
-      "titulo": "Vendas de imóveis crescem no Rio no terceiro trimestre",
-      "descricao": "Levantamento divulgado sobre o mercado carioca aponta alta de 18,9% nas vendas no terceiro trimestre de 2026. A análise aborda o desempenho do setor antes de 2027.",
-      "data_publicacao": "2026-12-07T00:00:00-03:00",
-      "url": "https://jbr.jor.br/mercado-imobiliario-do-rio-tem-alta-de-189-nas-vendas-e-aquece-decisoes-antes-de-2027/",
-      "fonte": "JBR"
     }
   ]
 }
