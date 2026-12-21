@@ -1,89 +1,89 @@
 {
-  "data-busca": "2026-12-20T10:01:35-03:00",
+  "data-busca": "2026-12-21T10:00:18-03:00",
   "noticias": [
     {
-      "titulo": "Prefeitura distribui equipes para reparar vias",
-      "descricao": "Equipes atuam no asfalto e no nivelamento de ruas em vários bairros. A prefeitura informou também o início da ampliação de canais de drenagem.",
-      "data_publicacao": "2026-12-18T15:55:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/prefeitura-distribui-frentes-de-trabalho-para-reparo-de-vias-e-melhoria-de-drenagem/",
+      "titulo": "Rio das Ostras divulga classificação final do processo seletivo para creches",
+      "descricao": "A prefeitura divulgou a classificação final da seleção para creches. Os responsáveis devem comparecer às unidades entre 25 e 29 de janeiro para efetivar a matrícula.",
+      "data_publicacao": "2026-12-21T09:56:35-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-divulga-classificacao-final-do-processo-seletivo-para-creches-em-2027/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Rua Inajara terá sentido único",
-      "descricao": "A alteração de circulação começa no domingo, 20, em trecho da Rua Inajara. A prefeitura prevê sinalização para orientar os motoristas.",
-      "data_publicacao": "2026-12-18T15:53:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rua-inajara-tera-sentido-unico-a-partir-deste-domingo-20/",
+      "titulo": "Rio das Ostras oferece 476 vagas de emprego",
+      "descricao": "O Banco de Empregos anunciou 476 vagas no município. As inscrições são gratuitas e devem ser feitas presencialmente no Centro de Cidadania.",
+      "data_publicacao": "2026-12-21T09:12:40-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-oferece-476-vagas-de-emprego/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Estudantes de Rio das Ostras apresentam projeto na FECTI",
-      "descricao": "Alunas da rede municipal apresentaram um protótipo para monitorar o nível da água e emitir alertas. O projeto participou da feira estadual de ciência e tecnologia por meio do programa OSTRALAB.",
-      "data_publicacao": "2026-12-18T00:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/estudantes-de-rio-das-ostras-apresentam-projeto-de-tecnologia-na-fecti-2026/",
-      "fonte": "Prefeitura de Rio das Ostras"
+      "titulo": "Juiz pode inscrever devedor na CNIB para compelir o pagamento",
+      "descricao": "O texto aborda a utilização da CNIB como medida complementar na execução civil. O julgamento discute condições para a adoção da medida.",
+      "data_publicacao": "2026-12-20T09:50:07-03:00",
+      "url": "https://conjur.com.br/2026-dez-20/juiz-pode-inscrever-devedor-na-cnib-para-compelir-o-pagamento/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Moradores recebem títulos de propriedade",
-      "descricao": "Moradores do Liberdade e Praia Âncora receberam títulos de propriedade. A iniciativa integra as ações de regularização fundiária do município.",
-      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "titulo": "Combate à sonegação na partilha e maior autonomia patrimonial no casamento",
+      "descricao": "O artigo analisa propostas do relatório sobre família e sucessões. A discussão inclui medidas contra a ocultação de patrimônio e a autonomia patrimonial no casamento.",
+      "data_publicacao": "2026-12-20T08:00:52-03:00",
+      "url": "https://conjur.com.br/2026-dez-20/combate-a-sonegacao-na-partilha-e-maior-autonomia-patrimonial-no-casamento/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Portal do RI: ONR: Pedido Entre Cartórios padroniza a troca de solicitações entre Registros de Imóveis de todo o país, com protocolo automático e prazo de resposta",
+      "descricao": "O ONR apresentou um canal eletrônico de solicitações entre registros de imóveis. O sistema gera protocolos e permite acompanhar os pedidos.",
+      "data_publicacao": "2026-12-18T12:58:37-03:00",
+      "url": "https://cnbsp.org.br/2026/12/18/portal-do-ri-onr-pedido-entre-cartorios-padroniza-a-troca-de-solicitacoes-entre-registros-de-imoveis-de-todo-o-pais-com-protocolo-automatico-e-prazo-de-resposta/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "Anoreg/SP: Reforma tributária: CNR orienta sobre o novo CNPJ dos cartórios e a emissão de certificados digitais",
+      "descricao": "A CNR orientou as serventias sobre o novo CNPJ e a emissão de certificados digitais. As medidas integram a adaptação às obrigações tributárias.",
+      "data_publicacao": "2026-12-18T12:13:36-03:00",
+      "url": "https://cnbsp.org.br/2026/12/18/anoreg-sp-reforma-tributaria-cnr-orienta-sobre-o-novo-cnpj-dos-cartorios-e-a-emissao-de-certificados-digitais/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "São Gonçalo entrega chaves de 520 apartamentos",
+      "descricao": "A prefeitura entregou chaves dos residenciais Cidade Verde I e IV a contemplados do Minha Casa Minha Vida. A cerimônia ocorreu em 18 de dezembro, no Clube Mauá.",
+      "data_publicacao": "2026-12-18T09:00:00-03:00",
+      "url": "https://www.pmsg.rj.gov.br/sao-goncalo-entrega-chaves-de-520-apartamentos-aos-contemplados-do-minha-casa-minha-vida/",
+      "fonte": "Prefeitura de São Gonçalo"
+    },
+    {
+      "titulo": "CNJ: Novas regras para controle financeiro e fiscalização tributária dos cartórios já estão em vigor",
+      "descricao": "O Provimento 259/2026 disciplina a escrituração financeira das serventias. A norma também detalha procedimentos de fiscalização tributária.",
+      "data_publicacao": "2026-12-17T12:38:39-03:00",
+      "url": "https://cnbsp.org.br/2026/12/17/cnj-novas-regras-para-controle-financeiro-e-fiscalizacao-tributaria-dos-cartorios-ja-estao-em-vigor-2/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "Moradores do Liberdade e Praia Âncora recebem títulos de propriedade",
+      "descricao": "A prefeitura entregou 142 títulos de propriedade a moradores do Liberdade e Praia Âncora. Com a entrega, o programa municipal ultrapassou 2 mil titulações.",
+      "data_publicacao": "2026-12-17T11:22:01-03:00",
       "url": "https://www.riodasostras.rj.gov.br/moradores-de-liberdade-e-praia-ancora-recebem-titulos-de-propriedade/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Escritura possível e usucapião extrajudicial são discutidas",
-      "descricao": "O artigo examina decisões sobre pedidos de usucapião quando a posse decorre de negócio com o proprietário. A análise discute a justificativa para recorrer à via extrajudicial se a escritura puder ser lavrada.",
-      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "titulo": "Possibilidade de lavrar escritura impede usucapião extrajudicial?",
+      "descricao": "O artigo compara hipóteses de usucapião extrajudicial em que seria possível obter escritura. A análise discute a justificativa para escolher essa via.",
+      "data_publicacao": "2026-12-16T18:23:21-03:00",
       "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Juíza afasta cobrança de ITBI em integralização de capital",
-      "descricao": "A decisão de primeira instância reconheceu a imunidade em operação de integralização de imóveis. A magistrada entendeu que a avaliação municipal isolada não demonstrou excedente tributável.",
-      "data_publicacao": "2026-12-16T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/",
-      "fonte": "ConJur"
+      "titulo": "Primeira audiência pública debate revisão do Plano Diretor",
+      "descricao": "A primeira audiência pública apresentou o andamento da revisão do Plano Diretor de Rio das Ostras. O encontro discutiu os principais temas da proposta.",
+      "data_publicacao": "2026-12-16T14:23:15-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/primeira-audiencia-publica-debate-revisao-do-plano-diretor-de-rio-das-ostras/",
+      "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Artigo examina doação com direito de acrescer entre irmãos",
-      "descricao": "Os autores analisam decisão da 1ª Vara de Registros Públicos de São Paulo sobre doação com reserva de usufruto. A cláusula previa acréscimo recíproco entre os filhos.",
-      "data_publicacao": "2026-12-16T00:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/16/artigo-doacao-com-direito-de-acrescer-entre-irmaos-o-planejamento-familiar-e-sucessorio-pela-via-notarial-e-o-reconhecimento-da-sua-registrabilidade-pela-1a-vara-de-registros-publicos-de-sao-paulo/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "CNB disponibiliza central de prevenção de fraudes",
-      "descricao": "A ferramenta do e-Notariado permite consultar comunicações de suspeitas ligadas ao CPF dos participantes de atos. O acesso é destinado a tabeliães e prepostos autorizados.",
-      "data_publicacao": "2026-12-15T00:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/15/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "CNJ atualiza regras de fiscalização financeira dos cartórios",
-      "descricao": "O Provimento 259/2026 detalha a escrituração de receitas e despesas e a guarda de documentos. A norma também estabelece procedimentos de fiscalização pelas corregedorias.",
-      "data_publicacao": "2026-12-15T00:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/15/cnj-novas-regras-para-controle-financeiro-e-fiscalizacao-tributaria-dos-cartorios-ja-estao-em-vigor/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "Análise examina alcance da imunidade de ITBI",
-      "descricao": "O artigo diferencia a imunidade na integralização de capital da discussão sobre valores excedentes. Os autores relacionam os Temas 1.348 e 796 do STF.",
-      "data_publicacao": "2026-12-14T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Crea fiscaliza montagem do réveillon de Copacabana",
-      "descricao": "A fiscalização acompanha as estruturas e a responsabilidade técnica das empresas envolvidas na montagem. A operação inclui a verificação de instalações de engenharia na orla.",
-      "data_publicacao": "2026-12-18T12:26:00-03:00",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/crea-fiscaliza-operacao-de-montagem-do-reveillon-de-copacabana-no-rio",
-      "fonte": "Radioagência Nacional"
-    },
-    {
-      "titulo": "Casa de Afonso Arinos será restaurada no Rio",
-      "descricao": "O imóvel em Botafogo deverá receber um museu dedicado à literatura. A previsão é iniciar as obras em 2027, por meio de parceria entre a Fundação Casa de Rui Barbosa e a prefeitura.",
-      "data_publicacao": "2026-12-16T00:00:00-03:00",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/casarao-de-afonso-arinos-sera-transformado-em-museu-no-rio",
-      "fonte": "Radioagência Nacional"
+      "titulo": "Miguel Pereira entrega 195 unidades habitacionais",
+      "descricao": "O empreendimento recebeu investimento de R$ 38,8 milhões do governo estadual. O programa prevê acompanhamento social das famílias por cerca de 18 meses.",
+      "data_publicacao": "2026-12-16T12:00:00-03:00",
+      "url": "https://miguelpereira.rj.gov.br/noticia/geral/2026/12/miguel-pereira-entrega-195-unidades-habitacionais-com-investimento-de-r-38-8-milhoes",
+      "fonte": "Prefeitura de Miguel Pereira"
     }
   ]
 }
