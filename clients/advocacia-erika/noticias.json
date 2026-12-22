@@ -1,89 +1,82 @@
 {
-  "data-busca": "2026-12-21T09:59:32-03:00",
+  "data-busca": "2026-12-22T10:01:51-03:00",
   "noticias": [
     {
-      "titulo": "Juiz pode inscrever devedor na CNIB para compelir o pagamento",
-      "descricao": "A reportagem aborda a possibilidade de uso da CNIB como medida complementar na execução civil. O julgamento discute limites para a adoção dessa providência.",
-      "data_publicacao": "2026-12-20T09:50:07-03:00",
-      "url": "https://conjur.com.br/2026-dez-20/juiz-pode-inscrever-devedor-na-cnib-para-compelir-o-pagamento/",
+      "titulo": "Tema 1.348 discute alcance da imunidade de ITBI",
+      "descricao": "Artigo analisa a decisão do STF sobre imunidade na integralização de capital social. O texto destaca a discussão sobre o valor alcançado pela imunidade.",
+      "data_publicacao": "2026-12-14T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Combate à sonegação na partilha e maior autonomia patrimonial no casamento",
-      "descricao": "O artigo examina propostas do relatório parcial sobre direito de família e sucessões. A análise aborda medidas contra a ocultação de bens e a autonomia patrimonial no casamento.",
-      "data_publicacao": "2026-12-20T08:00:52-03:00",
-      "url": "https://conjur.com.br/2026-dez-20/combate-a-sonegacao-na-partilha-e-maior-autonomia-patrimonial-no-casamento/",
+      "titulo": "Usucapião entre pais e filhos no planejamento sucessório",
+      "descricao": "Artigo examina julgamento do STJ sobre usucapião de imóvel de pais por descendente. A análise aborda efeitos sucessórios e tributários da operação.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Chuva não é omissão: responsabilidade do condomínio pelas infiltrações",
-      "descricao": "O artigo examina a responsabilidade condominial por infiltrações. A análise considera a relação entre manutenção e danos causados pela chuva.",
-      "data_publicacao": "2026-12-18T18:23:08-03:00",
-      "url": "https://conjur.com.br/2026-dez-18/chuva-nao-e-omissao-responsabilidade-do-condominio-pelas-infiltracoes/",
+      "titulo": "Sobrepartilha de bem conhecido na reforma do Código Civil",
+      "descricao": "Artigo aborda a controvérsia sobre bens conhecidos que ficaram fora da partilha. O autor discute a jurisprudência e os limites da proposta de reforma.",
+      "data_publicacao": "2026-12-03T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Portal do RI: ONR: Pedido Entre Cartórios padroniza a troca de solicitações entre Registros de Imóveis de todo o país, com protocolo automático e prazo de resposta",
-      "descricao": "O ONR apresentou um canal eletrônico para solicitações entre registros de imóveis. A ferramenta gera protocolos e permite acompanhar o andamento dos pedidos.",
-      "data_publicacao": "2026-12-18T12:58:37-03:00",
-      "url": "https://cnbsp.org.br/2026/12/18/portal-do-ri-onr-pedido-entre-cartorios-padroniza-a-troca-de-solicitacoes-entre-registros-de-imoveis-de-todo-o-pais-com-protocolo-automatico-e-prazo-de-resposta/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "Anoreg/SP: Reforma tributária: CNR orienta sobre o novo CNPJ dos cartórios e a emissão de certificados digitais",
-      "descricao": "A confederação orienta serventias sobre a inscrição no novo CNPJ e a emissão de certificados digitais. O texto relaciona os procedimentos à adaptação às obrigações tributárias.",
-      "data_publicacao": "2026-12-18T12:13:36-03:00",
-      "url": "https://cnbsp.org.br/2026/12/18/anoreg-sp-reforma-tributaria-cnr-orienta-sobre-o-novo-cnpj-dos-cartorios-e-a-emissao-de-certificados-digitais/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "Anoreg/BR orienta notários e registradores sobre a aplicação do IBS e da CBS a partir de 2027",
-      "descricao": "A recomendação aborda a aplicação do IBS e da CBS aos serviços notariais e registrais. O documento também trata de base de cálculo e ressarcimento de atos gratuitos.",
-      "data_publicacao": "2026-12-17T13:31:38-03:00",
-      "url": "https://cnbsp.org.br/2026/12/17/anoreg-br-orienta-notarios-e-registradores-sobre-a-aplicacao-do-ibs-e-da-cbs-a-partir-de-2027/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "CNJ: Novas regras para controle financeiro e fiscalização tributária dos cartórios já estão em vigor",
-      "descricao": "O Provimento 259/2026 estabelece regras para a escrituração financeira das serventias. A norma também detalha procedimentos de fiscalização das obrigações tributárias.",
-      "data_publicacao": "2026-12-17T12:38:39-03:00",
-      "url": "https://cnbsp.org.br/2026/12/17/cnj-novas-regras-para-controle-financeiro-e-fiscalizacao-tributaria-dos-cartorios-ja-estao-em-vigor-2/",
-      "fonte": "CNB/SP"
-    },
-    {
-      "titulo": "Possibilidade de lavrar escritura impede usucapião extrajudicial?",
-      "descricao": "O artigo compara situações em que o requerente de usucapião poderia obter escritura do proprietário. A análise discute como justificar o uso da via extrajudicial.",
-      "data_publicacao": "2026-12-16T18:23:21-03:00",
-      "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Falta de registro em cartório não suspende obrigações de alienação fiduciária",
-      "descricao": "O texto relata decisão do Tribunal de Justiça de Goiás sobre a eficácia contratual da alienação fiduciária entre as partes. O colegiado manteve a negativa de rescisão no caso examinado.",
-      "data_publicacao": "2026-12-13T10:30:28-03:00",
-      "url": "https://conjur.com.br/2026-dez-13/falta-de-registro-em-cartorio-nao-suspende-obrigacoes-de-contrato-de-alienacao-fiduciaria/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Juíza garante comissão a imobiliária em venda feita por outra corretora",
-      "descricao": "Uma decisão reconheceu comissão de corretagem prevista em contrato de exclusividade. O texto destaca a possibilidade de afastar a cobrança quando comprovada a inércia do corretor.",
-      "data_publicacao": "2026-12-11T20:40:13-03:00",
-      "url": "https://conjur.com.br/2026-dez-11/exclusividade-garante-comissao-a-corretor-mesmo-sem-intermediar-a-venda/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Ata notarial no lugar da perícia: inovação probatória no contencioso do IPTU",
-      "descricao": "O artigo analisa o uso de ata notarial para comprovar características de um imóvel em disputa de IPTU. A sentença examinada discute a necessidade de perícia de engenharia.",
-      "data_publicacao": "2026-12-11T20:23:11-03:00",
+      "titulo": "Ata notarial como prova em discussão sobre IPTU",
+      "descricao": "O texto examina um caso em que a ata notarial foi considerada na discussão sobre características de imóvel. A análise aborda seu valor probatório no contencioso tributário.",
+      "data_publicacao": "2026-12-11T12:00:00-03:00",
       "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Direito Imobiliário em 2026: segurança jurídica, conflitos contratuais e desafios para 2027",
-      "descricao": "Os autores revisitam controvérsias imobiliárias do ano, incluindo reajustes e prazos de incorporação. O texto também aborda responsabilidade pela rescisão de contratos.",
-      "data_publicacao": "2026-12-11T14:19:14-03:00",
-      "url": "https://conjur.com.br/2026-dez-11/direito-imobiliario-em-2026-seguranca-juridica-conflitos-contratuais-e-os-desafios-para-2027/",
+      "titulo": "Redutor de ajuste e holdings imobiliárias",
+      "descricao": "Artigo discute os efeitos da reforma tributária sobre o redutor de ajuste de imóveis. O texto examina limites da avaliação e da integralização patrimonial.",
+      "data_publicacao": "2026-12-01T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
       "fonte": "ConJur"
+    },
+    {
+      "titulo": "Contrato imobiliário e redutor de ajuste de IBS e CBS",
+      "descricao": "Autores discutem o momento de aquisição de imóveis para fins do redutor de ajuste. O artigo distingue a tese de defesa das cautelas no planejamento.",
+      "data_publicacao": "2026-12-15T12:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470594/dois-pesos-duas-medidas-o-ibs-e-a-cbs-nascem-no-contrato",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Integralização de imóveis e regras do redutor",
+      "descricao": "Artigo analisa possível lacuna normativa na integralização de imóveis ao capital social. Os autores discutem a diferença entre arquivamento societário e registro imobiliário.",
+      "data_publicacao": "2026-12-18T12:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470673/integralizacao-de-imoveis-risco-de-vacuo-normativo-no-redutor",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Cuidados jurídicos na compra e venda de imóveis",
+      "descricao": "Artigo aborda a verificação da matrícula, dos poderes do vendedor e das condições de pagamento. Também examina riscos em negócios envolvendo herdeiros.",
+      "data_publicacao": "2026-12-10T12:00:00-03:00",
+      "url": "https://www.migalhas.com.br/amp/depeso/469431/compra-e-venda-de-imoveis-os-riscos-que-o-preco-nao-revela",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Notariado disponibiliza central de prevenção de fraudes",
+      "descricao": "O CNB/CF anunciou uma central nacional para consulta de suspeitas de fraude vinculadas a pessoas. A ferramenta integra o ambiente do e-Notariado.",
+      "data_publicacao": "2026-12-14T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Congresso Notarial debate novas atribuições e inovação digital",
+      "descricao": "O congresso realizado em Recife reuniu discussões sobre precatórios, proteção de dados e serviços notariais. A programação incluiu debates sobre a atuação dos tabeliães.",
+      "data_publicacao": "2026-12-04T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Congresso Notarial reúne profissionais em Recife",
+      "descricao": "A abertura do XXVII Congresso Notarial Brasileiro ocorreu em 3 de dezembro. A programação incluiu oficinas de capacitação e debates sobre segurança jurídica.",
+      "data_publicacao": "2026-12-03T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-reune-notarios-em-recife-e-destaca-novas-atribuicoes-e-seguranca-juridica/",
+      "fonte": "Colégio Notarial do Brasil"
     }
   ]
 }
