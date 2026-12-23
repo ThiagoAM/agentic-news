@@ -1,0 +1,89 @@
+{
+  "data-busca": "2026-12-22T10:01:51-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio das Ostras divulga resultado final da seleção para creches",
+      "descricao": "A Prefeitura publicou a classificação final após análise dos recursos. Os responsáveis devem efetivar a matrícula na unidade indicada entre 25 e 29 de janeiro de 2027.",
+      "data_publicacao": "2026-12-21T12:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-divulga-classificacao-final-do-processo-seletivo-para-creches-em-2027/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Município divulga calendário escolar de 2027",
+      "descricao": "A resolução estabelece diretrizes para a organização do ano letivo da rede municipal. O documento também trata do recesso e da reposição de aulas.",
+      "data_publicacao": "2026-12-16T12:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-divulga-calendario-escolar-2027/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Estudo analisa perfil do turismo em Rio das Ostras",
+      "descricao": "Relatório municipal compara dados de ocupação hoteleira e excursões entre 2023 e 2026. O levantamento identifica mudanças na permanência dos visitantes.",
+      "data_publicacao": "2026-12-21T12:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-avanca-na-qualificacao-do-fluxo-turistico/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "IPEM-RJ informa expediente de fim de ano",
+      "descricao": "O instituto estadual informou que a sede não terá expediente nos dias 24 e 31 de dezembro. A medida segue o decreto estadual de ponto facultativo.",
+      "data_publicacao": "2026-12-18T12:00:00-03:00",
+      "url": "https://www.ipem.rj.gov.br/noticias/Visualizar.aspx?ID=914",
+      "fonte": "IPEM-RJ"
+    },
+    {
+      "titulo": "Museu da Imagem e do Som lança livro sobre sua trajetória",
+      "descricao": "A Fundação MIS apresentou uma publicação sobre a origem e a consolidação da instituição. A obra aborda sua atuação na cultura e na preservação da memória audiovisual.",
+      "data_publicacao": "2026-12-11T12:00:00-03:00",
+      "url": "https://cultura.rj.gov.br/fundacao-mis-realiza-lancamento-do-livro-mis-origem-caminho-e-consolidacao/",
+      "fonte": "Secretaria de Cultura e Economia Criativa do RJ"
+    },
+    {
+      "titulo": "Livros abordam patrimônio cultural fluminense",
+      "descricao": "Dois livros lançados no Sesc Copacabana tratam da cultura e do patrimônio do estado. As obras abordam práticas culturais e a memória dos territórios fluminenses.",
+      "data_publicacao": "2026-12-14T12:00:00-03:00",
+      "url": "https://cultura.rj.gov.br/cultura-e-patrimonio-fluminense-sao-celebrados-em-lancamento-de-dois-livros-no-sesc-copacabana/",
+      "fonte": "Secretaria de Cultura e Economia Criativa do RJ"
+    },
+    {
+      "titulo": "Tema 1.348 discute alcance da imunidade de ITBI",
+      "descricao": "Artigo analisa a decisão do STF sobre imunidade na integralização de capital social. O texto destaca a discussão sobre o valor alcançado pela imunidade.",
+      "data_publicacao": "2026-12-14T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Ata notarial como prova em discussão sobre IPTU",
+      "descricao": "O texto examina um caso em que a ata notarial foi considerada na discussão sobre características de imóvel. A análise aborda seu valor probatório no contencioso tributário.",
+      "data_publicacao": "2026-12-11T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Sobrepartilha de bem conhecido na reforma do Código Civil",
+      "descricao": "Artigo aborda a controvérsia sobre bens conhecidos que ficaram fora da partilha. O autor discute a jurisprudência e os limites da proposta de reforma.",
+      "data_publicacao": "2026-12-03T12:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Notariado disponibiliza central de prevenção de fraudes",
+      "descricao": "O CNB/CF anunciou uma central nacional para consulta de suspeitas de fraude vinculadas a pessoas. A ferramenta integra o ambiente do e-Notariado.",
+      "data_publicacao": "2026-12-14T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Congresso Notarial debate novas atribuições e inovação digital",
+      "descricao": "O congresso realizado em Recife reuniu discussões sobre precatórios, proteção de dados e serviços notariais. A programação incluiu debates sobre a atuação dos tabeliães.",
+      "data_publicacao": "2026-12-04T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Congresso Notarial reúne profissionais em Recife",
+      "descricao": "A abertura do XXVII Congresso Notarial Brasileiro ocorreu em 3 de dezembro. A programação incluiu oficinas de capacitação e debates sobre segurança jurídica.",
+      "data_publicacao": "2026-12-03T12:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-reune-notarios-em-recife-e-destaca-novas-atribuicoes-e-seguranca-juridica/",
+      "fonte": "Colégio Notarial do Brasil"
+    }
+  ]
+}
