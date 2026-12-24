@@ -1,0 +1,96 @@
+{
+  "data-busca": "2026-12-23T10:02:18-03:00",
+  "noticias": [
+    {
+      "titulo": "Reforma tributária exige revisão de contratos de locação",
+      "descricao": "Artigo analisa os efeitos do IBS e da CBS na gestão das locações. A análise destaca a necessidade de avaliar o enquadramento do locador e a distribuição contratual dos encargos.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Acordos de divórcio e autonomia dos negócios jurídicos",
+      "descricao": "Artigo discute a qualificação dos negócios patrimoniais incluídos em acordos de divórcio. O texto examina os efeitos dessa distinção sobre doações e obrigações alimentares.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-22/transacao-no-acordo-de-divorcio-e-a-autonomia-dos-negocios-juridicos-que-o-integram/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Integralização de imóveis e redutor de ajuste",
+      "descricao": "Artigo examina dúvidas sobre o redutor de ajuste na integralização de imóveis. O autor discute os critérios de titularidade na transição para o IBS e a CBS.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470673/integralizacao-de-imoveis-risco-de-vacuo-normativo-no-redutor",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Titularidade contratual e redutor do IBS e da CBS",
+      "descricao": "Os autores discutem como contratos e registros influenciam a identificação do estoque imobiliário em dezembro de 2026. A tese apresentada é destinada à defesa em eventual discussão tributária.",
+      "data_publicacao": "2026-12-15T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470594/dois-pesos-duas-medidas-o-ibs-e-a-cbs-nascem-no-contrato",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Tema 1.348 e imunidade do ITBI",
+      "descricao": "Artigo analisa o alcance do julgamento sobre a imunidade do ITBI na integralização de capital. O texto aponta questões relacionadas à base de cálculo que exigem atenção.",
+      "data_publicacao": "2026-12-14T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Ata notarial em discussões sobre IPTU",
+      "descricao": "Artigo examina a utilização de ata notarial como elemento de prova em controvérsias sobre IPTU. A análise considera o papel da documentação das características do imóvel.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Contratos imobiliários e desafios para 2027",
+      "descricao": "Artigo aborda conflitos contratuais no mercado imobiliário e a aplicação de reajustes. O texto examina a relevância dos prazos e da função econômica das parcelas.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/direito-imobiliario-em-2026-seguranca-juridica-conflitos-contratuais-e-os-desafios-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Exclusividade em contrato de corretagem imobiliária",
+      "descricao": "ConJur relata decisão sobre comissão de corretagem em venda realizada por outra intermediadora. A análise judicial considerou o contrato de exclusividade e as atividades comprovadas pelo corretor.",
+      "data_publicacao": "2026-12-11T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/exclusividade-garante-comissao-a-corretor-mesmo-sem-intermediar-a-venda/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Venda de imóveis e planejamento de holdings",
+      "descricao": "Artigo examina a formação do redutor de ajuste para imóveis de holdings. O texto destaca a importância da documentação patrimonial durante a transição tributária.",
+      "data_publicacao": "2026-12-10T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470275/ibs-e-cbs-na-venda-de-imoveis-e-planejamento-das-holdings-em-2026",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Compra e venda de imóveis e análise documental",
+      "descricao": "Artigo aborda riscos jurídicos que podem acompanhar uma compra imobiliária. A análise destaca a verificação de documentos, obrigações e condições do negócio.",
+      "data_publicacao": "2026-12-10T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/amp/depeso/469431/compra-e-venda-de-imoveis-os-riscos-que-o-preco-nao-revela",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Sobrepartilha de bens conhecidos no inventário",
+      "descricao": "Artigo discute divergências sobre a sobrepartilha de bens conhecidos e não incluídos na divisão inicial. O texto examina alternativas processuais e limites da discussão sobre titularidade.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Usucapião entre familiares e planejamento sucessório",
+      "descricao": "Artigo analisa decisão do STJ sobre a posse de imóvel de pais por descendentes. O texto discute os efeitos da tolerância familiar e os riscos para o planejamento sucessório.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Redutor de ajuste nas holdings imobiliárias",
+      "descricao": "Artigo apresenta questões sobre o valor de referência dos imóveis na reforma tributária. A análise ressalta que a integralização por si só não garante determinado valor para o redutor.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
+      "fonte": "ConJur"
+    }
+  ]
+}

@@ -1,96 +1,89 @@
 {
-  "data-busca": "2026-12-23T10:02:18-03:00",
+  "data-busca": "2026-12-24T15:22:38-03:00",
   "noticias": [
     {
-      "titulo": "Reforma tributária exige revisão de contratos de locação",
-      "descricao": "Artigo analisa os efeitos do IBS e da CBS na gestão das locações. A análise destaca a necessidade de avaliar o enquadramento do locador e a distribuição contratual dos encargos.",
+      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
+      "descricao": "Artigo examina decisão do CNJ que manteve a exigência de sentença transitada em julgado para inventário extrajudicial quando o testamento foi revogado ou caducou. O texto também descreve os documentos discutidos no procedimento e ressalvas para situações em que há fatos controvertidos.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Uberaba conclui cadastro nacional com 241.701 inscrições imobiliárias urbanas",
+      "descricao": "Uberaba informou que concluiu a integração de 241.701 inscrições imobiliárias urbanas ao Cadastro Imobiliário Brasileiro antes do prazo de 31 de dezembro. A reportagem distingue a adesão ao Sinter dos cadastros ativos e relaciona a integração à gestão municipal de IPTU e ITBI.",
+      "data_publicacao": "2026-12-24T00:00:00-03:00",
+      "url": "https://news.imobiturbo.com.br/posts/uberaba-241-mil-inscricoes-imobiliarias-cadastro-nacional/",
+      "fonte": "Imobiturbo News"
+    },
+    {
+      "titulo": "Justiça proíbe vendas em oito empreendimentos de Porto Belo e Bombinhas",
+      "descricao": "Reportagem informa que decisões em ações civis públicas suspenderam a oferta e a intermediação de unidades em oito empreendimentos até que as empresas responsáveis regularizem a situação. O comunicado citado não identifica os projetos nem detalha as irregularidades, e orienta a conferência do registro de incorporação.",
       "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
-      "fonte": "ConJur"
+      "url": "https://news.imobiturbo.com.br/posts/justica-proibe-vendas-oito-empreendimentos-porto-belo-bombinhas/",
+      "fonte": "Imobiturbo News"
     },
     {
-      "titulo": "Acordos de divórcio e autonomia dos negócios jurídicos",
-      "descricao": "Artigo discute a qualificação dos negócios patrimoniais incluídos em acordos de divórcio. O texto examina os efeitos dessa distinção sobre doações e obrigações alimentares.",
+      "titulo": "Distratos disparam, vendas caem e mercado imobiliário acende alerta para 2027",
+      "descricao": "Reportagem reúne indicadores da Abrainc/Fipe e da CBIC que apontam queda nas vendas e lançamentos de imóveis de médio e alto padrão, além de estoque residencial em nível recorde. Os distratos subiram 45% entre agosto e outubro na comparação anual.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://jmonline.com.br/geral/distratos-disparam-vendas-caem-e-mercado-imobiliario-acende-alerta-para-2027-1.696283",
+      "fonte": "Jornal da Manhã"
+    },
+    {
+      "titulo": "IGMI-R de novembro de 2026",
+      "descricao": "O índice da FGV IBRE e da ABECIP apontou alta mensal de 1,03% nos preços residenciais e valorização acumulada de 11,12% em 12 meses. O ritmo anual de alta desacelerou pelo oitavo mês consecutivo, com diferenças entre as capitais pesquisadas.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://abecip.org.br/p/igmi-r-de-novembro-de-2026",
+      "fonte": "ABECIP"
+    },
+    {
+      "titulo": "Intenção de alugar imóvel cai de 26% para 16%, e compra não absorve a demanda",
+      "descricao": "Pesquisa da Brain citada pela reportagem mostra que a intenção de alugar caiu de 26% para 16% entre setembro e dezembro, enquanto a intenção de compra oscilou dentro da margem de erro. O levantamento associa o recuo na locação à alta dos preços e ao adiamento da mudança por parte das famílias.",
       "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-22/transacao-no-acordo-de-divorcio-e-a-autonomia-dos-negocios-juridicos-que-o-integram/",
+      "url": "https://exame.com/mercado-imobiliario/intencao-de-alugar-imovel-cai-de-26-para-16-e-compra-nao-absorve-a-demanda//",
+      "fonte": "Exame"
+    },
+    {
+      "titulo": "Reforma tributária adiada para março: o que muda para o mercado imobiliário?",
+      "descricao": "Reportagem explica os efeitos sobre compra, venda e locação do adiamento provisório da cobrança de IBS e CBS para março de 2027, homologado em acordo no STF. A análise registra que o julgamento ainda será examinado pelo plenário e que algumas obrigações seguem calendário próprio.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://portas.com.br/noticias/reforma-tributaria-adiamento-mercado-imobiliario/",
+      "fonte": "Portas"
+    },
+    {
+      "titulo": "Conselho Curador do FGTS aprova redução de juros e ampliação dos limites de financiamento do Minha Casa, Minha Vida",
+      "descricao": "O Conselho Curador do FGTS aprovou reajuste médio de 7% nos limites de financiamento imobiliário das Faixas 1 e 2 do Minha Casa, Minha Vida, com teto de até R$ 290 mil conforme a classificação do município. A decisão também reduziu juros para famílias da Faixa 3 e da modalidade Classe Média.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida",
+      "fonte": "Ministério do Trabalho e Emprego"
+    },
+    {
+      "titulo": "Imunidade de ITBI alcança todo o capital integralizado, afirma juíza",
+      "descricao": "Juíza de Porto Alegre anulou cobranças de ITBI relacionadas à integralização de sete imóveis no capital de uma administradora. A decisão entendeu que a avaliação municipal unilateral não comprovou excedente tributável e aplicou entendimentos do STF e do STJ ao caso.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Integralização de imóveis e redutor de ajuste",
-      "descricao": "Artigo examina dúvidas sobre o redutor de ajuste na integralização de imóveis. O autor discute os critérios de titularidade na transição para o IBS e a CBS.",
-      "data_publicacao": "2026-12-18T00:00:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/470673/integralizacao-de-imoveis-risco-de-vacuo-normativo-no-redutor",
-      "fonte": "Migalhas"
-    },
-    {
-      "titulo": "Titularidade contratual e redutor do IBS e da CBS",
-      "descricao": "Os autores discutem como contratos e registros influenciam a identificação do estoque imobiliário em dezembro de 2026. A tese apresentada é destinada à defesa em eventual discussão tributária.",
-      "data_publicacao": "2026-12-15T00:00:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/470594/dois-pesos-duas-medidas-o-ibs-e-a-cbs-nascem-no-contrato",
-      "fonte": "Migalhas"
-    },
-    {
-      "titulo": "Tema 1.348 e imunidade do ITBI",
-      "descricao": "Artigo analisa o alcance do julgamento sobre a imunidade do ITBI na integralização de capital. O texto aponta questões relacionadas à base de cálculo que exigem atenção.",
-      "data_publicacao": "2026-12-14T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
+      "titulo": "A possibilidade de lavrar a escritura impede a usucapião extrajudicial?",
+      "descricao": "Artigo discute a orientação do Conselho Superior da Magistratura de São Paulo sobre pedidos de usucapião extrajudicial ligados a uma relação contratual com o titular do registro. Analisa quando a possibilidade de formalizar a escritura pode exigir justificativa para o obstáculo à transmissão do imóvel.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Ata notarial em discussões sobre IPTU",
-      "descricao": "Artigo examina a utilização de ata notarial como elemento de prova em controvérsias sobre IPTU. A análise considera o papel da documentação das características do imóvel.",
-      "data_publicacao": "2026-12-11T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
-      "fonte": "ConJur"
+      "titulo": "Reforma tributária: Ato Conjunto nº 13 disciplina o uso do IPCA na correção de valores de imóveis",
+      "descricao": "A Receita Federal e o CGIBS definiram regras de atualização pelo IPCA para valores previstos nos regulamentos de IBS e CBS, incluindo referências cadastrais e redutores ligados a imóveis. O ato descreve correções mensais ou anuais e o ajuste quando o índice oficial é divulgado após o prazo.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/16/reforma-tributaria-ato-conjunto-no-13-disciplina-o-uso-do-ipca-na-correcao-de-valor-de-referencia-redutor-de-ajuste-e-redutor-social-dos-imoveis-no-ibs-e-na-cbs/",
+      "fonte": "Portal do RI"
     },
     {
-      "titulo": "Contratos imobiliários e desafios para 2027",
-      "descricao": "Artigo aborda conflitos contratuais no mercado imobiliário e a aplicação de reajustes. O texto examina a relevância dos prazos e da função econômica das parcelas.",
-      "data_publicacao": "2026-12-11T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-11/direito-imobiliario-em-2026-seguranca-juridica-conflitos-contratuais-e-os-desafios-para-2027/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Exclusividade em contrato de corretagem imobiliária",
-      "descricao": "ConJur relata decisão sobre comissão de corretagem em venda realizada por outra intermediadora. A análise judicial considerou o contrato de exclusividade e as atividades comprovadas pelo corretor.",
-      "data_publicacao": "2026-12-11T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-11/exclusividade-garante-comissao-a-corretor-mesmo-sem-intermediar-a-venda/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Venda de imóveis e planejamento de holdings",
-      "descricao": "Artigo examina a formação do redutor de ajuste para imóveis de holdings. O texto destaca a importância da documentação patrimonial durante a transição tributária.",
-      "data_publicacao": "2026-12-10T00:00:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/470275/ibs-e-cbs-na-venda-de-imoveis-e-planejamento-das-holdings-em-2026",
-      "fonte": "Migalhas"
-    },
-    {
-      "titulo": "Compra e venda de imóveis e análise documental",
-      "descricao": "Artigo aborda riscos jurídicos que podem acompanhar uma compra imobiliária. A análise destaca a verificação de documentos, obrigações e condições do negócio.",
-      "data_publicacao": "2026-12-10T00:00:00-03:00",
-      "url": "https://www.migalhas.com.br/amp/depeso/469431/compra-e-venda-de-imoveis-os-riscos-que-o-preco-nao-revela",
-      "fonte": "Migalhas"
-    },
-    {
-      "titulo": "Sobrepartilha de bens conhecidos no inventário",
-      "descricao": "Artigo discute divergências sobre a sobrepartilha de bens conhecidos e não incluídos na divisão inicial. O texto examina alternativas processuais e limites da discussão sobre titularidade.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Usucapião entre familiares e planejamento sucessório",
-      "descricao": "Artigo analisa decisão do STJ sobre a posse de imóvel de pais por descendentes. O texto discute os efeitos da tolerância familiar e os riscos para o planejamento sucessório.",
-      "data_publicacao": "2026-12-01T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Redutor de ajuste nas holdings imobiliárias",
-      "descricao": "Artigo apresenta questões sobre o valor de referência dos imóveis na reforma tributária. A análise ressalta que a integralização por si só não garante determinado valor para o redutor.",
-      "data_publicacao": "2026-12-01T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
-      "fonte": "ConJur"
+      "titulo": "Imóvel submerso em reservatório não pode ser objeto de usucapião pela concessionária de energia elétrica",
+      "descricao": "A Terceira Turma do STJ negou recurso de concessionária que buscava usucapir uma área permanentemente alagada por reservatório de usina hidrelétrica. O tribunal considerou que a destinação pública da área impede a aquisição por usucapião, mesmo que o registro ainda indique um particular.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Imovel-submerso-em-reservatorio-nao-pode-ser-objeto-de-usucapiao-pela-concessionaria-de-energia-eletrica.aspx",
+      "fonte": "Superior Tribunal de Justiça"
     }
   ]
 }
