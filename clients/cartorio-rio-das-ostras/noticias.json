@@ -1,89 +1,82 @@
 {
-  "data-busca": "2026-12-23T10:03:08-03:00",
+  "data-busca": "2026-12-24T15:22:38-03:00",
   "noticias": [
     {
-      "titulo": "Orla da Boca da Barra recebe reparos emergenciais",
-      "descricao": "Equipes municipais finalizam a recomposição do calçadão e a contenção na orla. A prefeitura informa que continuará monitorando a área até uma intervenção mais ampla.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/prefeitura-conclui-obra-emergencial-na-orla-da-boca-da-barra/",
+      "titulo": "Rio das Ostras terá ponto facultativo em 24 e 31 de dezembro; serviços essenciais seguem",
+      "descricao": "Decreto municipal prevê ponto facultativo nas repartições de Rio das Ostras em 24 e 31 de dezembro, mantendo os serviços essenciais em funcionamento. A reportagem ressalva que o calendário não detalha a coleta nem os horários de cada unidade, e orienta confirmar o atendimento antes do deslocamento.",
+      "data_publicacao": "2026-12-24T00:00:00-03:00",
+      "url": "https://noticiarj.com/rj/regiao-dos-lagos/noticia/2026/12/24/rio-das-ostras-tera-ponto-facultativo-em-24-e-31-de-dezembro-servicos-essenciais-seguem-e915ef",
+      "fonte": "Notícias RJ"
+    },
+    {
+      "titulo": "Rio das Ostras divulga classificação final do processo seletivo para creches",
+      "descricao": "A Prefeitura publicou a classificação final para ingresso nas creches municipais em 2027, após analisar os recursos apresentados. Os responsáveis pelas crianças contempladas devem consultar a unidade indicada e comparecer para efetivar a matrícula entre 25 e 29 de janeiro.",
+      "data_publicacao": "2026-12-21T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-divulga-classificacao-final-do-processo-seletivo-para-creches-em-2027/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Conselho do Fundeb inicia mandato em Rio das Ostras",
-      "descricao": "Os novos integrantes do conselho municipal do Fundeb tomaram posse para o mandato de 2027 a 2030. O colegiado acompanha a aplicação dos recursos destinados à educação básica.",
+      "titulo": "Idosos entregam cartões de Natal a motoristas de vans",
+      "descricao": "Cerca de 30 idosos de Rio das Ostras entregaram cartões de Natal a motoristas de vans em uma ação do Conselho Municipal dos Direitos da Pessoa Idosa. A atividade encerrou uma campanha de integração comunitária realizada com apoio de secretarias municipais.",
       "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/conselho-do-fundeb-inicia-novo-mandato-em-rio-das-ostras/",
+      "url": "https://www.riodasostras.rj.gov.br/idosos-entregam-cartoes-de-natal-a-motoristas-de-vans-em-rio-das-ostras/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Município divulga calendário de coleta de materiais",
-      "descricao": "A prefeitura orienta os moradores a consultar os dias de recolhimento de materiais inservíveis por localidade. O calendário está disponível no portal municipal.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/municipio-orienta-sobre-os-dias-corretos-para-descarte-de-entulho/",
+      "titulo": "Assistência Social promove festas de Natal",
+      "descricao": "A Rede Municipal de Assistência Social realizou confraternizações de Natal para crianças, idosos e famílias atendidas nos Centros Integrados de Convivência e nos CRAS. A programação incluiu festas infantis e encontros para o público idoso em diferentes localidades do município.",
+      "data_publicacao": "2026-12-21T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/equipamentos-da-assistencia-social-promovem-festas-de-natal/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Rio das Ostras Instrumental encerra temporada no sábado",
-      "descricao": "A última edição da temporada está prevista para 26 de dezembro na Praça São Pedro. A programação inclui Diogo Spadaro e Freetação, além de uma apresentação de Mark Lambert.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-instrumental-encerra-temporada-2026-com-tributo-a-beatles-e-sting/",
-      "fonte": "Prefeitura de Rio das Ostras"
+      "titulo": "Prefeitura de Volta Redonda leva asfalto a mais de 60 vias de 17 bairros em 2026",
+      "descricao": "Balanço da Secretaria Municipal de Obras aponta pavimentação, recapeamento e recuperação de acessos em mais de 60 vias de 17 bairros de Volta Redonda. As intervenções foram distribuídas por diferentes regiões do município ao longo do ano.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://www.voltaredonda.rj.gov.br/comunicacao/noticias/25-secom/13179-prefeitura-de-volta-redonda-leva-asfalto-a-mais-de-60-vias-de-17-bairros-em-2026/",
+      "fonte": "Prefeitura de Volta Redonda"
     },
     {
-      "titulo": "Exposição sobre Picasso chega ao Rio de Janeiro",
-      "descricao": "A Galeria Vão, no centro da capital fluminense, recebe a exposição sobre a trajetória de Pablo Picasso. A visitação é gratuita mediante retirada de ingressos pela internet até 14 de fevereiro.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-      "fonte": "Agência Brasil"
+      "titulo": "Ecopontos de São Gonçalo somam cerca de 790 toneladas recicladas desde 2023",
+      "descricao": "Quatro ecopontos de São Gonçalo reuniram cerca de 790 toneladas de materiais reciclados desde 2023, segundo balanço divulgado pelo município. Os resíduos aceitos incluem plásticos, papel, vidro, metais, eletroeletrônicos e óleo de cozinha usado.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://noticiarj.com/rj/sao-goncalo/noticia/2026/12/23/ecopontos-de-sao-goncalo-somam-cerca-de-790-toneladas-recicladas-desde-2023-e96372",
+      "fonte": "Notícias RJ"
     },
     {
-      "titulo": "Capital fluminense estima receber 1,1 milhão de turistas",
-      "descricao": "A prefeitura do Rio de Janeiro estima receber 1,1 milhão de visitantes entre 23 de dezembro e 3 de janeiro. A programação de fim de ano prevê palcos em diferentes pontos da cidade.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "titulo": "Reforma tributária repercute na gestão das locações",
-      "descricao": "Artigo examina a documentação e a distribuição de encargos em contratos de locação diante do IBS e da CBS. A análise destaca a necessidade de avaliar o regime aplicável a cada operação.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
+      "descricao": "Artigo examina decisão do CNJ que manteve a exigência de sentença transitada em julgado para inventário extrajudicial quando o testamento foi revogado ou caducou. O texto registra que o pedido do CNB/CF para comprovar essas situações apenas por documentos não foi acolhido.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Tema 1.348 debate alcance da imunidade do ITBI",
-      "descricao": "Artigo analisa o julgamento sobre a imunidade do ITBI na integralização de capital. O texto discute questões que permanecem relevantes para a definição da base de cálculo.",
-      "data_publicacao": "2026-12-14T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
+      "titulo": "Juiz pode inscrever devedor na CNIB para compelir o pagamento",
+      "descricao": "A Segunda Seção do STJ reafirmou que a inclusão na Central Nacional de Indisponibilidade de Bens pode ser medida executiva atípica em cobranças cíveis. A tese exige aplicação subsidiária, depois do esgotamento dos meios executivos típicos.",
+      "data_publicacao": "2026-12-20T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-20/juiz-pode-inscrever-devedor-na-cnib-para-compelir-o-pagamento/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Ata notarial é analisada como prova em controvérsias de IPTU",
-      "descricao": "Artigo aborda o uso da ata notarial na documentação de características de imóveis. A análise considera sua utilidade probatória em discussões sobre o imposto municipal.",
-      "data_publicacao": "2026-12-11T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
+      "titulo": "Sobrepartilha de bem conhecido: o que a lei não diz e a reforma não resolve",
+      "descricao": "Artigo analisa a controvérsia sobre incluir na sobrepartilha um bem que era conhecido, mas não constou da escritura de inventário. O autor aponta divergências jurisprudenciais e questiona se o simples conhecimento do bem deve impedir a complementação da partilha.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Notariado disponibiliza central de prevenção de fraudes",
-      "descricao": "O CNB/CF apresentou uma central voltada à prevenção de fraudes nos atos notariais. A iniciativa busca apoiar a verificação de informações pelos tabelionatos.",
+      "titulo": "CNB/CF disponibiliza Central Nacional de Prevenção de Fraudes para reforçar segurança dos atos notariais",
+      "descricao": "O CNB/CF disponibilizou no e-Notariado uma central para que tabelionatos consultem comunicações de suspeita de fraude vinculadas ao CPF de participantes de atos. A entidade esclarece que os alertas apoiam a análise do tabelião e não comprovam fraude nem impedem automaticamente a prática do ato.",
       "data_publicacao": "2026-12-14T00:00:00-03:00",
       "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
       "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Congresso Notarial encerra debates sobre inovação digital",
-      "descricao": "O encontro em Recife reuniu profissionais para discutir novas atribuições dos tabelionatos. A programação também tratou de ferramentas digitais e segurança dos atos.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
-      "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "Congresso Notarial reúne profissionais em Recife",
-      "descricao": "O primeiro dia do congresso contou com oficinas sobre usucapião, adjudicação e outros atos. A programação apresentou ainda ferramentas de atendimento e inovação do notariado.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-reune-notarios-em-recife-e-destaca-novas-atribuicoes-e-seguranca-juridica/",
-      "fonte": "Colégio Notarial do Brasil"
+      "titulo": "Cartilha digital orienta tabeliães sobre escritura pública de cessão de crédito de precatório",
+      "descricao": "O CNB/CF publicou cartilha digital atualizada conforme a Resolução CNJ nº 705/2026, em vigor desde 18 de dezembro, sobre escrituras de cessão de crédito de precatório. O material reúne orientações sobre cessões antigas, garantias e prevenção à lavagem de dinheiro.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/23/cartilha-digital-orienta-tabeliaes-sobre-escritura-publica-de-cessao-de-credito-de-precatorio/",
+      "fonte": "CNB/SP"
     }
   ]
 }
