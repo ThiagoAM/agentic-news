@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-24T15:22:38-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio das Ostras terá ponto facultativo em 24 e 31 de dezembro; serviços essenciais seguem",
+      "descricao": "Decreto municipal prevê ponto facultativo nas repartições de Rio das Ostras em 24 e 31 de dezembro, mantendo os serviços essenciais em funcionamento. A reportagem ressalva que o calendário não detalha a coleta nem os horários de cada unidade, e orienta confirmar o atendimento antes do deslocamento.",
+      "data_publicacao": "2026-12-24T00:00:00-03:00",
+      "url": "https://noticiarj.com/rj/regiao-dos-lagos/noticia/2026/12/24/rio-das-ostras-tera-ponto-facultativo-em-24-e-31-de-dezembro-servicos-essenciais-seguem-e915ef",
+      "fonte": "Notícias RJ"
+    },
+    {
+      "titulo": "Rio das Ostras divulga classificação final do processo seletivo para creches",
+      "descricao": "A Prefeitura publicou a classificação final para ingresso nas creches municipais em 2027, após analisar os recursos apresentados. Os responsáveis pelas crianças contempladas devem consultar a unidade indicada e comparecer para efetivar a matrícula entre 25 e 29 de janeiro.",
+      "data_publicacao": "2026-12-21T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-divulga-classificacao-final-do-processo-seletivo-para-creches-em-2027/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Idosos entregam cartões de Natal a motoristas de vans",
+      "descricao": "Cerca de 30 idosos de Rio das Ostras entregaram cartões de Natal a motoristas de vans em uma ação do Conselho Municipal dos Direitos da Pessoa Idosa. A atividade encerrou uma campanha de integração comunitária realizada com apoio de secretarias municipais.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/idosos-entregam-cartoes-de-natal-a-motoristas-de-vans-em-rio-das-ostras/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Assistência Social promove festas de Natal",
+      "descricao": "A Rede Municipal de Assistência Social realizou confraternizações de Natal para crianças, idosos e famílias atendidas nos Centros Integrados de Convivência e nos CRAS. A programação incluiu festas infantis e encontros para o público idoso em diferentes localidades do município.",
+      "data_publicacao": "2026-12-21T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/equipamentos-da-assistencia-social-promovem-festas-de-natal/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Prefeitura de Volta Redonda leva asfalto a mais de 60 vias de 17 bairros em 2026",
+      "descricao": "Balanço da Secretaria Municipal de Obras aponta pavimentação, recapeamento e recuperação de acessos em mais de 60 vias de 17 bairros de Volta Redonda. As intervenções foram distribuídas por diferentes regiões do município ao longo do ano.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://www.voltaredonda.rj.gov.br/comunicacao/noticias/25-secom/13179-prefeitura-de-volta-redonda-leva-asfalto-a-mais-de-60-vias-de-17-bairros-em-2026/",
+      "fonte": "Prefeitura de Volta Redonda"
+    },
+    {
+      "titulo": "Ecopontos de São Gonçalo somam cerca de 790 toneladas recicladas desde 2023",
+      "descricao": "Quatro ecopontos de São Gonçalo reuniram cerca de 790 toneladas de materiais reciclados desde 2023, segundo balanço divulgado pelo município. Os resíduos aceitos incluem plásticos, papel, vidro, metais, eletroeletrônicos e óleo de cozinha usado.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://noticiarj.com/rj/sao-goncalo/noticia/2026/12/23/ecopontos-de-sao-goncalo-somam-cerca-de-790-toneladas-recicladas-desde-2023-e96372",
+      "fonte": "Notícias RJ"
+    },
+    {
+      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
+      "descricao": "Artigo examina decisão do CNJ que manteve a exigência de sentença transitada em julgado para inventário extrajudicial quando o testamento foi revogado ou caducou. O texto registra que o pedido do CNB/CF para comprovar essas situações apenas por documentos não foi acolhido.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Juiz pode inscrever devedor na CNIB para compelir o pagamento",
+      "descricao": "A Segunda Seção do STJ reafirmou que a inclusão na Central Nacional de Indisponibilidade de Bens pode ser medida executiva atípica em cobranças cíveis. A tese exige aplicação subsidiária, depois do esgotamento dos meios executivos típicos.",
+      "data_publicacao": "2026-12-20T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-20/juiz-pode-inscrever-devedor-na-cnib-para-compelir-o-pagamento/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Sobrepartilha de bem conhecido: o que a lei não diz e a reforma não resolve",
+      "descricao": "Artigo analisa a controvérsia sobre incluir na sobrepartilha um bem que era conhecido, mas não constou da escritura de inventário. O autor aponta divergências jurisprudenciais e questiona se o simples conhecimento do bem deve impedir a complementação da partilha.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "CNB/CF disponibiliza Central Nacional de Prevenção de Fraudes para reforçar segurança dos atos notariais",
+      "descricao": "O CNB/CF disponibilizou no e-Notariado uma central para que tabelionatos consultem comunicações de suspeita de fraude vinculadas ao CPF de participantes de atos. A entidade esclarece que os alertas apoiam a análise do tabelião e não comprovam fraude nem impedem automaticamente a prática do ato.",
+      "data_publicacao": "2026-12-14T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Cartilha digital orienta tabeliães sobre escritura pública de cessão de crédito de precatório",
+      "descricao": "O CNB/CF publicou cartilha digital atualizada conforme a Resolução CNJ nº 705/2026, em vigor desde 18 de dezembro, sobre escrituras de cessão de crédito de precatório. O material reúne orientações sobre cessões antigas, garantias e prevenção à lavagem de dinheiro.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/23/cartilha-digital-orienta-tabeliaes-sobre-escritura-publica-de-cessao-de-credito-de-precatorio/",
+      "fonte": "CNB/SP"
+    }
+  ]
+}
