@@ -1,89 +1,82 @@
 {
-  "data-busca": "2026-12-24T15:22:38-03:00",
+  "data-busca": "2026-12-25T09:59:25-03:00",
   "noticias": [
     {
-      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
-      "descricao": "Artigo examina decisão do CNJ que manteve a exigência de sentença transitada em julgado para inventário extrajudicial quando o testamento foi revogado ou caducou. O texto também descreve os documentos discutidos no procedimento e ressalvas para situações em que há fatos controvertidos.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Uberaba conclui cadastro nacional com 241.701 inscrições imobiliárias urbanas",
-      "descricao": "Uberaba informou que concluiu a integração de 241.701 inscrições imobiliárias urbanas ao Cadastro Imobiliário Brasileiro antes do prazo de 31 de dezembro. A reportagem distingue a adesão ao Sinter dos cadastros ativos e relaciona a integração à gestão municipal de IPTU e ITBI.",
+      "titulo": "Decisões validam Tabela Price em contratos firmados em Goiás",
+      "descricao": "Duas decisões em Goiás consideraram lícito o uso da Tabela Price em financiamentos imobiliários contratados diretamente com incorporadoras quando o método foi livremente pactuado. Em um dos casos, a Justiça também reconheceu cláusulas de alienação fiduciária apesar da ausência de registro na matrícula.",
       "data_publicacao": "2026-12-24T00:00:00-03:00",
-      "url": "https://news.imobiturbo.com.br/posts/uberaba-241-mil-inscricoes-imobiliarias-cadastro-nacional/",
-      "fonte": "Imobiturbo News"
+      "url": "https://www.registrodeimoveis.org.br/decisoes-validam-tabela-price-em-contratos-firmados-em-goias",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Justiça proíbe vendas em oito empreendimentos de Porto Belo e Bombinhas",
-      "descricao": "Reportagem informa que decisões em ações civis públicas suspenderam a oferta e a intermediação de unidades em oito empreendimentos até que as empresas responsáveis regularizem a situação. O comunicado citado não identifica os projetos nem detalha as irregularidades, e orienta a conferência do registro de incorporação.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://news.imobiturbo.com.br/posts/justica-proibe-vendas-oito-empreendimentos-porto-belo-bombinhas/",
-      "fonte": "Imobiturbo News"
+      "titulo": "Crédito deverá ficar mais raro em 2027",
+      "descricao": "O Banco Central projeta expansão menor do crédito em 2027, em cenário de juros elevados, endividamento e inadimplência. A reportagem aponta que a maior cautela das instituições pode alcançar o financiamento imobiliário e elevar custos após mudanças nas letras de crédito imobiliário.",
+      "data_publicacao": "2026-12-24T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/credito-devera-ficar-mais-raro-em-2027",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Distratos disparam, vendas caem e mercado imobiliário acende alerta para 2027",
-      "descricao": "Reportagem reúne indicadores da Abrainc/Fipe e da CBIC que apontam queda nas vendas e lançamentos de imóveis de médio e alto padrão, além de estoque residencial em nível recorde. Os distratos subiram 45% entre agosto e outubro na comparação anual.",
+      "titulo": "Minha Casa, Minha Vida terá mais de dez mil novas moradias",
+      "descricao": "O Ministério das Cidades anunciou que 9.499 moradias urbanas estão aptas para contratação pelo programa, além de 762 unidades da modalidade rural. A iniciativa abrange 18 estados; a Caixa analisa e operacionaliza as propostas rurais.",
       "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://jmonline.com.br/geral/distratos-disparam-vendas-caem-e-mercado-imobiliario-acende-alerta-para-2027-1.696283",
-      "fonte": "Jornal da Manhã"
+      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-tera-mais-de-dez-mil-novas-moradias",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "IGMI-R de novembro de 2026",
-      "descricao": "O índice da FGV IBRE e da ABECIP apontou alta mensal de 1,03% nos preços residenciais e valorização acumulada de 11,12% em 12 meses. O ritmo anual de alta desacelerou pelo oitavo mês consecutivo, com diferenças entre as capitais pesquisadas.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://abecip.org.br/p/igmi-r-de-novembro-de-2026",
-      "fonte": "ABECIP"
-    },
-    {
-      "titulo": "Intenção de alugar imóvel cai de 26% para 16%, e compra não absorve a demanda",
-      "descricao": "Pesquisa da Brain citada pela reportagem mostra que a intenção de alugar caiu de 26% para 16% entre setembro e dezembro, enquanto a intenção de compra oscilou dentro da margem de erro. O levantamento associa o recuo na locação à alta dos preços e ao adiamento da mudança por parte das famílias.",
+      "titulo": "STJ vê fraude à execução em transferência de imóvel para descendente",
+      "descricao": "O STJ entendeu que a transferência de imóvel a uma filha menor, seguida da insolvência do devedor, pode configurar fraude à execução mesmo sem penhora registrada na matrícula. No caso, a decisão destacou a intenção do devedor de retirar patrimônio do alcance do credor.",
       "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://exame.com/mercado-imobiliario/intencao-de-alugar-imovel-cai-de-26-para-16-e-compra-nao-absorve-a-demanda//",
-      "fonte": "Exame"
+      "url": "https://www.registrodeimoveis.org.br/stj-ve-fraude-a-execucao-em-transferencia-para-descendente",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Reforma tributária adiada para março: o que muda para o mercado imobiliário?",
-      "descricao": "Reportagem explica os efeitos sobre compra, venda e locação do adiamento provisório da cobrança de IBS e CBS para março de 2027, homologado em acordo no STF. A análise registra que o julgamento ainda será examinado pelo plenário e que algumas obrigações seguem calendário próprio.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://portas.com.br/noticias/reforma-tributaria-adiamento-mercado-imobiliario/",
-      "fonte": "Portas"
+      "titulo": "Números mostram a atuação extrajudicial em conflitos consensuais",
+      "descricao": "Dados da Anoreg-BR apontam que cartórios conduziram milhões de inventários, divórcios e outros procedimentos extrajudiciais desde 2007. A reportagem compara estimativas de prazo e custo de soluções consensuais em cartório com processos judiciais.",
+      "data_publicacao": "2026-12-21T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/numeros-comprovam-eficacia-da-via-extrajudicial",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Conselho Curador do FGTS aprova redução de juros e ampliação dos limites de financiamento do Minha Casa, Minha Vida",
-      "descricao": "O Conselho Curador do FGTS aprovou reajuste médio de 7% nos limites de financiamento imobiliário das Faixas 1 e 2 do Minha Casa, Minha Vida, com teto de até R$ 290 mil conforme a classificação do município. A decisão também reduziu juros para famílias da Faixa 3 e da modalidade Classe Média.",
+      "titulo": "PGR aponta excesso normativo no Provimento CNJ nº 227",
+      "descricao": "Em manifestação na ADI proposta pela Anoreg-BR, a Procuradoria-Geral da República sustentou que o Provimento CNJ nº 227/2026 extrapolou o poder normativo do Conselho ao criar obrigações patrimoniais para delegatários. A controvérsia trata de solvência trabalhista e medidas preventivas; o parecer também registra a defesa da competência regulatória pelo corregedor nacional.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/para-a-pgr-provimento-cnj-n-227-feriu-constituicao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "ONR padroniza troca de informações e documentos entre cartórios",
+      "descricao": "O Pedido Entre Cartórios passou a permitir a troca rastreável de documentos e informações oficiais entre registros imobiliários pela plataforma Ofício Eletrônico. O sistema gera protocolo e prevê prazos de resposta; solicitações de abertura de matrícula, por exemplo, devem ser atendidas em até duas horas.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/onr-padroniza-troca-de-informacoes-e-documentos-entre-cartorios",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ exige prova de dano para indenização por desapropriação",
+      "descricao": "O ministro Afrânio Vilela, do STJ, considerou que a possível desvalorização da área remanescente após desapropriação parcial não integra a indenização sem prova concreta. Eventuais danos atribuídos à obra pública podem ser discutidos em ação própria, conforme o caso.",
       "data_publicacao": "2026-12-17T00:00:00-03:00",
-      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida",
-      "fonte": "Ministério do Trabalho e Emprego"
+      "url": "https://www.registrodeimoveis.org.br/suposto-prejuizo-veda-direito-a-indenizacao-por-desapropriacao",
+      "fonte": "Registro de Imóveis do Brasil"
     },
     {
-      "titulo": "Imunidade de ITBI alcança todo o capital integralizado, afirma juíza",
-      "descricao": "Juíza de Porto Alegre anulou cobranças de ITBI relacionadas à integralização de sete imóveis no capital de uma administradora. A decisão entendeu que a avaliação municipal unilateral não comprovou excedente tributável e aplicou entendimentos do STF e do STJ ao caso.",
+      "titulo": "Justiça de SP nega usucapião por insuficiência de provas",
+      "descricao": "A 2ª Vara de Registros Públicos de São Paulo julgou improcedente um pedido de usucapião por falta de comprovação da posse com ânimo de dono durante o prazo legal. O termo de adesão a uma associação, sem contratos, recibos ou outros comprovantes de exercício da posse, foi considerado insuficiente.",
       "data_publicacao": "2026-12-16T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/",
+      "url": "https://www.registrodeimoveis.org.br/justica-de-sp-nega-usucapiao-por-insuficiencia-de-provas",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Congresso Notarial debate novas atribuições e inovação digital",
+      "descricao": "O XXVII Congresso Notarial Brasileiro reuniu debates sobre precatórios, proteção patrimonial, mercado imobiliário e documentação de provas digitais por ata notarial. A programação também apresentou novidades em desenvolvimento no e-Notariado, incluindo um novo aplicativo e ajustes nos fluxos digitais dos tabelionatos.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "STJ analisa usucapião entre pais e filhos no planejamento sucessório",
+      "descricao": "A 4ª Turma do STJ manteve a negativa de usucapião de imóvel ocupado por descendente ao entender que, em regra, a posse familiar decorre de tolerância e não demonstra ânimo de dono. O artigo examina os reflexos sucessórios e ressalta que a decisão foi proferida em caso específico, sem efeito vinculante.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/",
       "fonte": "ConJur"
-    },
-    {
-      "titulo": "A possibilidade de lavrar a escritura impede a usucapião extrajudicial?",
-      "descricao": "Artigo discute a orientação do Conselho Superior da Magistratura de São Paulo sobre pedidos de usucapião extrajudicial ligados a uma relação contratual com o titular do registro. Analisa quando a possibilidade de formalizar a escritura pode exigir justificativa para o obstáculo à transmissão do imóvel.",
-      "data_publicacao": "2026-12-16T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Reforma tributária: Ato Conjunto nº 13 disciplina o uso do IPCA na correção de valores de imóveis",
-      "descricao": "A Receita Federal e o CGIBS definiram regras de atualização pelo IPCA para valores previstos nos regulamentos de IBS e CBS, incluindo referências cadastrais e redutores ligados a imóveis. O ato descreve correções mensais ou anuais e o ajuste quando o índice oficial é divulgado após o prazo.",
-      "data_publicacao": "2026-12-16T00:00:00-03:00",
-      "url": "https://portaldori.com.br/2026/12/16/reforma-tributaria-ato-conjunto-no-13-disciplina-o-uso-do-ipca-na-correcao-de-valor-de-referencia-redutor-de-ajuste-e-redutor-social-dos-imoveis-no-ibs-e-na-cbs/",
-      "fonte": "Portal do RI"
-    },
-    {
-      "titulo": "Imóvel submerso em reservatório não pode ser objeto de usucapião pela concessionária de energia elétrica",
-      "descricao": "A Terceira Turma do STJ negou recurso de concessionária que buscava usucapir uma área permanentemente alagada por reservatório de usina hidrelétrica. O tribunal considerou que a destinação pública da área impede a aquisição por usucapião, mesmo que o registro ainda indique um particular.",
-      "data_publicacao": "2026-12-02T00:00:00-03:00",
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Imovel-submerso-em-reservatorio-nao-pode-ser-objeto-de-usucapiao-pela-concessionaria-de-energia-eletrica.aspx",
-      "fonte": "Superior Tribunal de Justiça"
     }
   ]
 }

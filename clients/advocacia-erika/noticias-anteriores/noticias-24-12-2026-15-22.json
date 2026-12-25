@@ -1,0 +1,89 @@
+{
+  "data-busca": "2026-12-24T15:22:38-03:00",
+  "noticias": [
+    {
+      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
+      "descricao": "Artigo examina decisão do CNJ que manteve a exigência de sentença transitada em julgado para inventário extrajudicial quando o testamento foi revogado ou caducou. O texto também descreve os documentos discutidos no procedimento e ressalvas para situações em que há fatos controvertidos.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Uberaba conclui cadastro nacional com 241.701 inscrições imobiliárias urbanas",
+      "descricao": "Uberaba informou que concluiu a integração de 241.701 inscrições imobiliárias urbanas ao Cadastro Imobiliário Brasileiro antes do prazo de 31 de dezembro. A reportagem distingue a adesão ao Sinter dos cadastros ativos e relaciona a integração à gestão municipal de IPTU e ITBI.",
+      "data_publicacao": "2026-12-24T00:00:00-03:00",
+      "url": "https://news.imobiturbo.com.br/posts/uberaba-241-mil-inscricoes-imobiliarias-cadastro-nacional/",
+      "fonte": "Imobiturbo News"
+    },
+    {
+      "titulo": "Justiça proíbe vendas em oito empreendimentos de Porto Belo e Bombinhas",
+      "descricao": "Reportagem informa que decisões em ações civis públicas suspenderam a oferta e a intermediação de unidades em oito empreendimentos até que as empresas responsáveis regularizem a situação. O comunicado citado não identifica os projetos nem detalha as irregularidades, e orienta a conferência do registro de incorporação.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://news.imobiturbo.com.br/posts/justica-proibe-vendas-oito-empreendimentos-porto-belo-bombinhas/",
+      "fonte": "Imobiturbo News"
+    },
+    {
+      "titulo": "Distratos disparam, vendas caem e mercado imobiliário acende alerta para 2027",
+      "descricao": "Reportagem reúne indicadores da Abrainc/Fipe e da CBIC que apontam queda nas vendas e lançamentos de imóveis de médio e alto padrão, além de estoque residencial em nível recorde. Os distratos subiram 45% entre agosto e outubro na comparação anual.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://jmonline.com.br/geral/distratos-disparam-vendas-caem-e-mercado-imobiliario-acende-alerta-para-2027-1.696283",
+      "fonte": "Jornal da Manhã"
+    },
+    {
+      "titulo": "IGMI-R de novembro de 2026",
+      "descricao": "O índice da FGV IBRE e da ABECIP apontou alta mensal de 1,03% nos preços residenciais e valorização acumulada de 11,12% em 12 meses. O ritmo anual de alta desacelerou pelo oitavo mês consecutivo, com diferenças entre as capitais pesquisadas.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://abecip.org.br/p/igmi-r-de-novembro-de-2026",
+      "fonte": "ABECIP"
+    },
+    {
+      "titulo": "Intenção de alugar imóvel cai de 26% para 16%, e compra não absorve a demanda",
+      "descricao": "Pesquisa da Brain citada pela reportagem mostra que a intenção de alugar caiu de 26% para 16% entre setembro e dezembro, enquanto a intenção de compra oscilou dentro da margem de erro. O levantamento associa o recuo na locação à alta dos preços e ao adiamento da mudança por parte das famílias.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://exame.com/mercado-imobiliario/intencao-de-alugar-imovel-cai-de-26-para-16-e-compra-nao-absorve-a-demanda//",
+      "fonte": "Exame"
+    },
+    {
+      "titulo": "Reforma tributária adiada para março: o que muda para o mercado imobiliário?",
+      "descricao": "Reportagem explica os efeitos sobre compra, venda e locação do adiamento provisório da cobrança de IBS e CBS para março de 2027, homologado em acordo no STF. A análise registra que o julgamento ainda será examinado pelo plenário e que algumas obrigações seguem calendário próprio.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://portas.com.br/noticias/reforma-tributaria-adiamento-mercado-imobiliario/",
+      "fonte": "Portas"
+    },
+    {
+      "titulo": "Conselho Curador do FGTS aprova redução de juros e ampliação dos limites de financiamento do Minha Casa, Minha Vida",
+      "descricao": "O Conselho Curador do FGTS aprovou reajuste médio de 7% nos limites de financiamento imobiliário das Faixas 1 e 2 do Minha Casa, Minha Vida, com teto de até R$ 290 mil conforme a classificação do município. A decisão também reduziu juros para famílias da Faixa 3 e da modalidade Classe Média.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida",
+      "fonte": "Ministério do Trabalho e Emprego"
+    },
+    {
+      "titulo": "Imunidade de ITBI alcança todo o capital integralizado, afirma juíza",
+      "descricao": "Juíza de Porto Alegre anulou cobranças de ITBI relacionadas à integralização de sete imóveis no capital de uma administradora. A decisão entendeu que a avaliação municipal unilateral não comprovou excedente tributável e aplicou entendimentos do STF e do STJ ao caso.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "A possibilidade de lavrar a escritura impede a usucapião extrajudicial?",
+      "descricao": "Artigo discute a orientação do Conselho Superior da Magistratura de São Paulo sobre pedidos de usucapião extrajudicial ligados a uma relação contratual com o titular do registro. Analisa quando a possibilidade de formalizar a escritura pode exigir justificativa para o obstáculo à transmissão do imóvel.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Reforma tributária: Ato Conjunto nº 13 disciplina o uso do IPCA na correção de valores de imóveis",
+      "descricao": "A Receita Federal e o CGIBS definiram regras de atualização pelo IPCA para valores previstos nos regulamentos de IBS e CBS, incluindo referências cadastrais e redutores ligados a imóveis. O ato descreve correções mensais ou anuais e o ajuste quando o índice oficial é divulgado após o prazo.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://portaldori.com.br/2026/12/16/reforma-tributaria-ato-conjunto-no-13-disciplina-o-uso-do-ipca-na-correcao-de-valor-de-referencia-redutor-de-ajuste-e-redutor-social-dos-imoveis-no-ibs-e-na-cbs/",
+      "fonte": "Portal do RI"
+    },
+    {
+      "titulo": "Imóvel submerso em reservatório não pode ser objeto de usucapião pela concessionária de energia elétrica",
+      "descricao": "A Terceira Turma do STJ negou recurso de concessionária que buscava usucapir uma área permanentemente alagada por reservatório de usina hidrelétrica. O tribunal considerou que a destinação pública da área impede a aquisição por usucapião, mesmo que o registro ainda indique um particular.",
+      "data_publicacao": "2026-12-02T00:00:00-03:00",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Imovel-submerso-em-reservatorio-nao-pode-ser-objeto-de-usucapiao-pela-concessionaria-de-energia-eletrica.aspx",
+      "fonte": "Superior Tribunal de Justiça"
+    }
+  ]
+}
