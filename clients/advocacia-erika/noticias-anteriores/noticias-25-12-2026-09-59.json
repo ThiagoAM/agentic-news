@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-25T09:59:25-03:00",
+  "noticias": [
+    {
+      "titulo": "Decisões validam Tabela Price em contratos firmados em Goiás",
+      "descricao": "Duas decisões em Goiás consideraram lícito o uso da Tabela Price em financiamentos imobiliários contratados diretamente com incorporadoras quando o método foi livremente pactuado. Em um dos casos, a Justiça também reconheceu cláusulas de alienação fiduciária apesar da ausência de registro na matrícula.",
+      "data_publicacao": "2026-12-24T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/decisoes-validam-tabela-price-em-contratos-firmados-em-goias",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Crédito deverá ficar mais raro em 2027",
+      "descricao": "O Banco Central projeta expansão menor do crédito em 2027, em cenário de juros elevados, endividamento e inadimplência. A reportagem aponta que a maior cautela das instituições pode alcançar o financiamento imobiliário e elevar custos após mudanças nas letras de crédito imobiliário.",
+      "data_publicacao": "2026-12-24T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/credito-devera-ficar-mais-raro-em-2027",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida terá mais de dez mil novas moradias",
+      "descricao": "O Ministério das Cidades anunciou que 9.499 moradias urbanas estão aptas para contratação pelo programa, além de 762 unidades da modalidade rural. A iniciativa abrange 18 estados; a Caixa analisa e operacionaliza as propostas rurais.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/minha-casa-minha-vida-tera-mais-de-dez-mil-novas-moradias",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ vê fraude à execução em transferência de imóvel para descendente",
+      "descricao": "O STJ entendeu que a transferência de imóvel a uma filha menor, seguida da insolvência do devedor, pode configurar fraude à execução mesmo sem penhora registrada na matrícula. No caso, a decisão destacou a intenção do devedor de retirar patrimônio do alcance do credor.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/stj-ve-fraude-a-execucao-em-transferencia-para-descendente",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Números mostram a atuação extrajudicial em conflitos consensuais",
+      "descricao": "Dados da Anoreg-BR apontam que cartórios conduziram milhões de inventários, divórcios e outros procedimentos extrajudiciais desde 2007. A reportagem compara estimativas de prazo e custo de soluções consensuais em cartório com processos judiciais.",
+      "data_publicacao": "2026-12-21T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/numeros-comprovam-eficacia-da-via-extrajudicial",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "PGR aponta excesso normativo no Provimento CNJ nº 227",
+      "descricao": "Em manifestação na ADI proposta pela Anoreg-BR, a Procuradoria-Geral da República sustentou que o Provimento CNJ nº 227/2026 extrapolou o poder normativo do Conselho ao criar obrigações patrimoniais para delegatários. A controvérsia trata de solvência trabalhista e medidas preventivas; o parecer também registra a defesa da competência regulatória pelo corregedor nacional.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/para-a-pgr-provimento-cnj-n-227-feriu-constituicao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "ONR padroniza troca de informações e documentos entre cartórios",
+      "descricao": "O Pedido Entre Cartórios passou a permitir a troca rastreável de documentos e informações oficiais entre registros imobiliários pela plataforma Ofício Eletrônico. O sistema gera protocolo e prevê prazos de resposta; solicitações de abertura de matrícula, por exemplo, devem ser atendidas em até duas horas.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/onr-padroniza-troca-de-informacoes-e-documentos-entre-cartorios",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "STJ exige prova de dano para indenização por desapropriação",
+      "descricao": "O ministro Afrânio Vilela, do STJ, considerou que a possível desvalorização da área remanescente após desapropriação parcial não integra a indenização sem prova concreta. Eventuais danos atribuídos à obra pública podem ser discutidos em ação própria, conforme o caso.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/suposto-prejuizo-veda-direito-a-indenizacao-por-desapropriacao",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Justiça de SP nega usucapião por insuficiência de provas",
+      "descricao": "A 2ª Vara de Registros Públicos de São Paulo julgou improcedente um pedido de usucapião por falta de comprovação da posse com ânimo de dono durante o prazo legal. O termo de adesão a uma associação, sem contratos, recibos ou outros comprovantes de exercício da posse, foi considerado insuficiente.",
+      "data_publicacao": "2026-12-16T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/justica-de-sp-nega-usucapiao-por-insuficiencia-de-provas",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Congresso Notarial debate novas atribuições e inovação digital",
+      "descricao": "O XXVII Congresso Notarial Brasileiro reuniu debates sobre precatórios, proteção patrimonial, mercado imobiliário e documentação de provas digitais por ata notarial. A programação também apresentou novidades em desenvolvimento no e-Notariado, incluindo um novo aplicativo e ajustes nos fluxos digitais dos tabelionatos.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "STJ analisa usucapião entre pais e filhos no planejamento sucessório",
+      "descricao": "A 4ª Turma do STJ manteve a negativa de usucapião de imóvel ocupado por descendente ao entender que, em regra, a posse familiar decorre de tolerância e não demonstra ânimo de dono. O artigo examina os reflexos sucessórios e ressalta que a decisão foi proferida em caso específico, sem efeito vinculante.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/",
+      "fonte": "ConJur"
+    }
+  ]
+}
