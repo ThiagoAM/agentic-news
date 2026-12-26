@@ -1,81 +1,81 @@
 {
-  "data-busca": "2026-12-25T10:08:10-03:00",
+  "data-busca": "2026-12-26T10:23:10-03:00",
   "noticias": [
     {
-      "titulo": "Rio das Ostras terá ponto facultativo em 24 e 31 de dezembro",
-      "descricao": "Decreto municipal estabeleceu ponto facultativo nas repartições em 24 e 31 de dezembro, mantendo os serviços essenciais em funcionamento. A reportagem informa que o calendário não detalha a coleta nem o horário de cada unidade, por isso recomenda confirmar os serviços antes do deslocamento.",
-      "data_publicacao": "2026-12-24T00:00:00-03:00",
-      "url": "https://noticiarj.com/rj/regiao-dos-lagos/noticia/2026/12/24/rio-das-ostras-tera-ponto-facultativo-em-24-e-31-de-dezembro-servicos-essenciais-seguem-e915ef",
-      "fonte": "Notícias RJ"
-    },
-    {
-      "titulo": "Volta Redonda leva asfalto a mais de 60 vias de 17 bairros em 2026",
-      "descricao": "A Prefeitura de Volta Redonda informou que obras de pavimentação, recapeamento e recuperação de acessos alcançaram mais de 60 vias em 17 bairros ao longo do ano. O balanço municipal lista intervenções em diferentes regiões da cidade.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://www.voltaredonda.rj.gov.br/comunicacao/noticias/25-secom/13179-prefeitura-de-volta-redonda-leva-asfalto-a-mais-de-60-vias-de-17-bairros-em-2026/",
-      "fonte": "Prefeitura de Volta Redonda"
-    },
-    {
-      "titulo": "Ecopontos de São Gonçalo somam cerca de 790 toneladas recicladas",
-      "descricao": "Quatro ecopontos de São Gonçalo acumularam cerca de 790 toneladas de materiais reciclados desde a abertura da primeira unidade, em 2023. O serviço recebe diferentes recicláveis e converte os itens entregues em crédito digital utilizável no comércio local.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://noticiarj.com/rj/sao-goncalo/noticia/2026/12/23/ecopontos-de-sao-goncalo-somam-cerca-de-790-toneladas-recicladas-desde-2023-e96372",
-      "fonte": "Notícias RJ"
-    },
-    {
-      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ manteve",
-      "descricao": "O CNJ manteve a exigência de decisão judicial transitada em julgado para inventário extrajudicial quando o testamento foi revogado ou caducou. O artigo relata que o pedido do Colégio Notarial do Brasil para permitir comprovação documental dessas situações não foi acolhido.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "titulo": "Devedor perde bem dado como garantia durante blindagem na RJ",
+      "descricao": "A 4ª Turma do STJ permitiu que um credor fiduciário consolide a propriedade de um bem dado em garantia durante o período de recuperação judicial, sem autorizar a retomada da posse direta enquanto durar a blindagem. O caso envolvia o imóvel onde funcionava um posto e expôs divergência entre os ministros sobre a aplicação da regra.",
+      "data_publicacao": "2026-12-23T13:47:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/devedor-pode-perder-bem-dado-como-garantia-no-periodo-de-blindagem-da-rj/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Cartilha orienta escritura de cessão de crédito de precatório",
-      "descricao": "O CNB/CF publicou cartilha digital atualizada à Resolução CNJ nº 705/2026, em vigor desde 18 de dezembro, para orientar tabeliães sobre escrituras de cessão de créditos de precatórios. O material trata de cessões antigas, garantias e outros atos relacionados.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/23/cartilha-digital-orienta-tabeliaes-sobre-escritura-publica-de-cessao-de-credito-de-precatorio/",
+      "titulo": "Réveillon com casa cheia: hotéis de Macaé chegam a 100% de ocupação",
+      "descricao": "Segundo a Prefeitura de Macaé, os hotéis da cidade estão com todos os quartos reservados para o período de 30 de dezembro a 2 de janeiro; a rede municipal conta com 14 mil leitos. A Secretaria de Turismo informou ocupação aproximada de 50% na semana do Natal, e a Associação Comercial estima alta de 5% nas vendas de fim de ano.",
+      "data_publicacao": "2026-12-23T06:57:00-03:00",
+      "url": "https://www.macae.rj.gov.br/noticias/leitura/noticia/reveillon-com-casa-cheia-hoteis-de-macae-chegam-a-100-de-ocupacao",
+      "fonte": "Prefeitura Municipal de Macaé"
+    },
+    {
+      "titulo": "Cidade terá operação especial de trânsito para Encontro de Natal e Rio Réveillon 2027",
+      "descricao": "A CET-Rio anunciou bloqueios e mudanças de circulação para o Encontro de Natal, em 26 de dezembro, e para o Réveillon 2027. A Avenida Atlântica ficou interditada a partir da meia-noite de 25 para 26 de dezembro, com restrições de acesso e sinalização de rotas alternativas.",
+      "data_publicacao": "2026-12-22T15:30:00-03:00",
+      "url": "https://prefeitura.rio/cet-rio/rio-reveillon-2027-conheca-a-operacao-especial-de-transito/",
+      "fonte": "Prefeitura do Rio"
+    },
+    {
+      "titulo": "CNB/SP informa sobre a prorrogação do início da cobrança do IBS e da CBS para 1º de março de 2027",
+      "descricao": "O CNB/SP informou que o STF homologou acordo que adiou para 1º de março de 2027 o início da cobrança da CBS e das novas alíquotas do IBS e do Imposto Seletivo. Entre janeiro e fevereiro, permanece assegurada a continuidade do regime tributário vigente em 31 de dezembro de 2026.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/associado/circular-notarial-no-564-2026-cnb-sp-informa-sobre-a-prorrogacao-do-inicio-da-cobranca-do-ibs-e-da-cbs-para-1o-de-marco-de-2027/",
       "fonte": "CNB/SP"
     },
     {
-      "titulo": "Idosos entregam cartões de Natal a motoristas de vans em Rio das Ostras",
-      "descricao": "Cerca de 30 idosos participaram de uma ação de Natal e entregaram cartões aos motoristas do transporte público municipal. A atividade encerrou uma campanha do conselho municipal da pessoa idosa e promoveu integração comunitária.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/idosos-entregam-cartoes-de-natal-a-motoristas-de-vans-em-rio-das-ostras/",
-      "fonte": "Prefeitura de Rio das Ostras"
-    },
-    {
-      "titulo": "Rio das Ostras divulga classificação final para vagas em creches",
-      "descricao": "A Prefeitura publicou a classificação final do processo seletivo para ingresso em creches municipais em 2027, após analisar os recursos apresentados. As famílias contempladas devem consultar a unidade indicada e comparecer para efetivar a matrícula entre 25 e 29 de janeiro.",
+      "titulo": "Estudantes de Rio das Ostras apresentam projeto de tecnologia na FECTI 2026",
+      "descricao": "Alunas da Escola Municipal Senhorinha de Oliveira Gomes, participantes do programa OSTRALAB, apresentaram na FECTI 2026 um projeto de sensor de nível de água com alarme para alagamentos. A proposta usa Arduino e sensores para monitorar o nível da água e emitir alertas.",
       "data_publicacao": "2026-12-21T00:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-divulga-classificacao-final-do-processo-seletivo-para-creches-em-2027/",
-      "fonte": "Prefeitura de Rio das Ostras"
+      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15124",
+      "fonte": "Portal Rio das Ostras"
     },
     {
-      "titulo": "Juiz pode inscrever devedor na CNIB para compelir pagamento",
-      "descricao": "A Segunda Seção do STJ fixou tese que admite a inclusão de devedor na Central Nacional de Indisponibilidade de Bens como medida executiva atípica em cobranças civis. A providência deve ser subsidiária e proporcional, depois do esgotamento dos meios executivos usuais.",
-      "data_publicacao": "2026-12-20T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-20/juiz-pode-inscrever-devedor-na-cnib-para-compelir-o-pagamento/",
+      "titulo": "SAAE realiza intervenções em Rio das Ostras",
+      "descricao": "O SAAE informou a realização de serviços em vários bairros de Rio das Ostras, incluindo limpeza e desobstrução de redes de drenagem, reparos em vias e construção de nova rede na Travessa Inajara. As equipes também atuaram nos canais do Serramar e do Mar do Norte.",
+      "data_publicacao": "2026-12-19T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15122",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "Procon apresenta ampliação das ações de atendimento e fiscalização em 2026",
+      "descricao": "O Procon de Rio das Ostras informou 10.252 atendimentos, 1.825 audiências e 124 fiscalizações ao longo de 2026, além de 206 multas administrativas que somaram mais de R$ 12 milhões. As reclamações envolvendo abastecimento de água e energia elétrica concentraram as maiores parcelas do registro municipal.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15118",
+      "fonte": "Portal Rio das Ostras"
+    },
+    {
+      "titulo": "STJ avalia se aviso de 'não procurado' já notifica o devedor",
+      "descricao": "A 2ª Seção do STJ vai decidir se a devolução de uma notificação com a anotação “não procurado” comprova a mora em contratos com alienação fiduciária. A questão foi afetada para definição de tese vinculante, e foram suspensos apenas os recursos sobre esse tema que tramitam no STJ ou em segunda instância.",
+      "data_publicacao": "2026-12-18T17:55:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-18/stj-avalia-se-aviso-de-nao-procurado-basta-para-notificar-devedor/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Moradores de Liberdade e Praia Âncora recebem títulos de propriedade",
-      "descricao": "Rio das Ostras entregou 142 títulos de propriedade a moradores de Liberdade e Praia Âncora por meio do programa de regularização fundiária de interesse social. Com a nova etapa, o município ultrapassou 2 mil titulações, realizadas em parceria com o Cartório do 2º Ofício de Justiça.",
-      "data_publicacao": "2026-12-17T00:00:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/moradores-de-liberdade-e-praia-ancora-recebem-titulos-de-propriedade/",
-      "fonte": "Prefeitura de Rio das Ostras"
+      "titulo": "Provimento 259/2026 entra em vigor e muda as regras do Livro Diário Auxiliar e da fiscalização tributária dos cartórios",
+      "descricao": "O CNB/SP informou que o Provimento CN-CNJ nº 259/2026 atualizou as regras de escrituração financeira e fiscalização tributária das serventias extrajudiciais. As despesas precisam ser lançadas até o fim do mês, os comprovantes devem ser guardados por pelo menos cinco anos e as Corregedorias têm 90 dias para adequar procedimentos locais.",
+      "data_publicacao": "2026-12-15T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/15/portal-do-ri-cnj-provimento-259-2026-entra-em-vigor-e-muda-as-regras-do-livro-diario-auxiliar-e-da-fiscalizacao-tributaria-dos-cartorios/",
+      "fonte": "CNB/SP"
     },
     {
-      "titulo": "Congresso Notarial debate precatórios, mercado imobiliário e inovação digital",
-      "descricao": "O XXVII Congresso Notarial Brasileiro reuniu discussões sobre a atuação dos tabeliães em precatórios, segurança de provas digitais e impactos econômicos no mercado imobiliário. A programação também apresentou novidades em desenvolvimento para a plataforma e o aplicativo e-Notariado.",
-      "data_publicacao": "2026-12-04T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "titulo": "CNB/CF disponibiliza Central Nacional de Prevenção de Fraudes para reforçar segurança dos atos notariais",
+      "descricao": "O CNB/CF disponibilizou no e-Notariado uma central que permite aos tabelionatos consultar alertas de suspeitas de fraude vinculados ao CPF de participantes de atos notariais e registrar novas ocorrências. Um alerta serve como elemento de análise pelo tabelião, mas não constitui prova de fraude nem impede automaticamente a prática do ato.",
+      "data_publicacao": "2026-12-14T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
       "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Sobrepartilha de bem conhecido: controvérsia após o inventário",
-      "descricao": "Artigo discute a inclusão em sobrepartilha de um bem conhecido que não constou da escritura de inventário e aponta divergências na interpretação da legislação. O autor analisa como a discussão afeta a complementação da partilha e a situação do bem perante os herdeiros.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "titulo": "Tese da habilitação de herdeiros gera questionamentos sobre isonomia",
+      "descricao": "A Corte Especial do STJ iniciou o julgamento do Tema 1.254, que discute o prazo prescricional para habilitação de herdeiros quando uma parte morre durante o processo. O julgamento foi interrompido por pedido de vista após o voto do relator, e o debate envolve o marco inicial do prazo e a isonomia entre partes e sucessores.",
+      "data_publicacao": "2026-12-03T14:13:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/tese-da-habilitacao-de-herdeiros-gera-embate-sobre-isonomia-de-tratamento/",
       "fonte": "ConJur"
     }
   ]

@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-25T10:08:10-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio das Ostras terá ponto facultativo em 24 e 31 de dezembro",
+      "descricao": "Decreto municipal estabeleceu ponto facultativo nas repartições em 24 e 31 de dezembro, mantendo os serviços essenciais em funcionamento. A reportagem informa que o calendário não detalha a coleta nem o horário de cada unidade, por isso recomenda confirmar os serviços antes do deslocamento.",
+      "data_publicacao": "2026-12-24T00:00:00-03:00",
+      "url": "https://noticiarj.com/rj/regiao-dos-lagos/noticia/2026/12/24/rio-das-ostras-tera-ponto-facultativo-em-24-e-31-de-dezembro-servicos-essenciais-seguem-e915ef",
+      "fonte": "Notícias RJ"
+    },
+    {
+      "titulo": "Volta Redonda leva asfalto a mais de 60 vias de 17 bairros em 2026",
+      "descricao": "A Prefeitura de Volta Redonda informou que obras de pavimentação, recapeamento e recuperação de acessos alcançaram mais de 60 vias em 17 bairros ao longo do ano. O balanço municipal lista intervenções em diferentes regiões da cidade.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://www.voltaredonda.rj.gov.br/comunicacao/noticias/25-secom/13179-prefeitura-de-volta-redonda-leva-asfalto-a-mais-de-60-vias-de-17-bairros-em-2026/",
+      "fonte": "Prefeitura de Volta Redonda"
+    },
+    {
+      "titulo": "Ecopontos de São Gonçalo somam cerca de 790 toneladas recicladas",
+      "descricao": "Quatro ecopontos de São Gonçalo acumularam cerca de 790 toneladas de materiais reciclados desde a abertura da primeira unidade, em 2023. O serviço recebe diferentes recicláveis e converte os itens entregues em crédito digital utilizável no comércio local.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://noticiarj.com/rj/sao-goncalo/noticia/2026/12/23/ecopontos-de-sao-goncalo-somam-cerca-de-790-toneladas-recicladas-desde-2023-e96372",
+      "fonte": "Notícias RJ"
+    },
+    {
+      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ manteve",
+      "descricao": "O CNJ manteve a exigência de decisão judicial transitada em julgado para inventário extrajudicial quando o testamento foi revogado ou caducou. O artigo relata que o pedido do Colégio Notarial do Brasil para permitir comprovação documental dessas situações não foi acolhido.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Cartilha orienta escritura de cessão de crédito de precatório",
+      "descricao": "O CNB/CF publicou cartilha digital atualizada à Resolução CNJ nº 705/2026, em vigor desde 18 de dezembro, para orientar tabeliães sobre escrituras de cessão de créditos de precatórios. O material trata de cessões antigas, garantias e outros atos relacionados.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://cnbsp.org.br/2026/12/23/cartilha-digital-orienta-tabeliaes-sobre-escritura-publica-de-cessao-de-credito-de-precatorio/",
+      "fonte": "CNB/SP"
+    },
+    {
+      "titulo": "Idosos entregam cartões de Natal a motoristas de vans em Rio das Ostras",
+      "descricao": "Cerca de 30 idosos participaram de uma ação de Natal e entregaram cartões aos motoristas do transporte público municipal. A atividade encerrou uma campanha do conselho municipal da pessoa idosa e promoveu integração comunitária.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/idosos-entregam-cartoes-de-natal-a-motoristas-de-vans-em-rio-das-ostras/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Rio das Ostras divulga classificação final para vagas em creches",
+      "descricao": "A Prefeitura publicou a classificação final do processo seletivo para ingresso em creches municipais em 2027, após analisar os recursos apresentados. As famílias contempladas devem consultar a unidade indicada e comparecer para efetivar a matrícula entre 25 e 29 de janeiro.",
+      "data_publicacao": "2026-12-21T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-divulga-classificacao-final-do-processo-seletivo-para-creches-em-2027/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Juiz pode inscrever devedor na CNIB para compelir pagamento",
+      "descricao": "A Segunda Seção do STJ fixou tese que admite a inclusão de devedor na Central Nacional de Indisponibilidade de Bens como medida executiva atípica em cobranças civis. A providência deve ser subsidiária e proporcional, depois do esgotamento dos meios executivos usuais.",
+      "data_publicacao": "2026-12-20T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-20/juiz-pode-inscrever-devedor-na-cnib-para-compelir-o-pagamento/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Moradores de Liberdade e Praia Âncora recebem títulos de propriedade",
+      "descricao": "Rio das Ostras entregou 142 títulos de propriedade a moradores de Liberdade e Praia Âncora por meio do programa de regularização fundiária de interesse social. Com a nova etapa, o município ultrapassou 2 mil titulações, realizadas em parceria com o Cartório do 2º Ofício de Justiça.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/moradores-de-liberdade-e-praia-ancora-recebem-titulos-de-propriedade/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Congresso Notarial debate precatórios, mercado imobiliário e inovação digital",
+      "descricao": "O XXVII Congresso Notarial Brasileiro reuniu discussões sobre a atuação dos tabeliães em precatórios, segurança de provas digitais e impactos econômicos no mercado imobiliário. A programação também apresentou novidades em desenvolvimento para a plataforma e o aplicativo e-Notariado.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Sobrepartilha de bem conhecido: controvérsia após o inventário",
+      "descricao": "Artigo discute a inclusão em sobrepartilha de um bem conhecido que não constou da escritura de inventário e aponta divergências na interpretação da legislação. O autor analisa como a discussão afeta a complementação da partilha e a situação do bem perante os herdeiros.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "ConJur"
+    }
+  ]
+}
