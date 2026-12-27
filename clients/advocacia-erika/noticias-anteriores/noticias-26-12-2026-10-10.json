@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-26T10:10:58-03:00",
+  "noticias": [
+    {
+      "titulo": "Locação por curta temporada em condomínio residencial: precedente da 2ª Seção e o Tema 1.443 do STJ",
+      "descricao": "Artigo retoma precedente da 2ª Seção do STJ segundo o qual a locação por curta temporada em condomínio exclusivamente residencial depende de autorização expressa da convenção, aprovada por dois terços dos condôminos. O Tema 1.443, que discute a questão em repetitivo, ainda aguarda julgamento de mérito.",
+      "data_publicacao": "2026-12-25T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
+      "descricao": "Artigo examina decisão do CNJ que manteve a exigência de autorização judicial para inventário extrajudicial quando o testamento foi revogado ou caducou. O autor discute situações em que documentos públicos poderiam comprovar a ineficácia, mas a sentença continua exigida enquanto a regra vigente não for alterada.",
+      "data_publicacao": "2026-12-23T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Até onde vai a adjudicação compulsória quando o imóvel ainda não está individualizado?",
+      "descricao": "Artigo analisa a adjudicação compulsória quando o imóvel não tem matrícula individualizada e distingue a determinação do objeto contratual da especialização necessária ao registro. A análise sustenta que a falta de matrícula, por si só, não deveria afastar a tutela, sem dispensar a avaliação dos requisitos de cada caso.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470901/ate-onde-vai-a-adjudicacao-quando-o-imovel-nao-esta-individualizado",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Comissão aprova proposta que amplia prazo para regularização de núcleos urbanos informais",
+      "descricao": "A CCJ da Câmara aprovou proposta que permite regularizar núcleos urbanos informais comprovadamente existentes até 31 de dezembro de 2024, além de conjuntos habitacionais e condomínios de interesse social implantados até essa data. Sem recurso para votação no Plenário, o texto seguirá para análise do Senado e prevê cinco anos para iniciar o processo de regularização.",
+      "data_publicacao": "2026-12-21T10:53:00-03:00",
+      "url": "https://www.camara.leg.br/noticias/1331640-comissao-aprova-proposta-que-amplia-prazo-para-regularizacao-de-nucleos-urbanos-informais",
+      "fonte": "Agência Câmara"
+    },
+    {
+      "titulo": "Governo planeja destinar R$ 195 bilhões para o MCMV em 2027",
+      "descricao": "O Governo Federal projeta destinar cerca de R$ 195 bilhões ao Minha Casa, Minha Vida em 2027, somando recursos do FGTS, do Fundo Social e do orçamento público. Se confirmado, o volume ficará próximo dos R$ 200 bilhões aplicados em 2026, apontados como recorde do programa.",
+      "data_publicacao": "2026-12-21T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/governo-planeja-destinar-r-195-bilhoes-para-o-mcmv-em-2027",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Faixas 1 e 2 do MCMV têm limites estendidos",
+      "descricao": "O Conselho Curador do FGTS aprovou aumento médio de 7% nos limites de financiamento imobiliário das faixas 1 e 2 do Minha Casa, Minha Vida, com teto que chega a R$ 290 mil conforme a classificação do município. A decisão também reduziu os juros da faixa 3 e da modalidade Classe Média.",
+      "data_publicacao": "2026-12-18T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/faixas-1-e-2-do-mcmv-tem-limites-estendidos",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "FGV projeta desaceleração da construção civil em 2027",
+      "descricao": "FGV Ibre e Sinduscon-SP projetam crescimento de 1,2% no PIB da construção em 2027, abaixo dos 1,4% previstos para 2026, mas acima da expansão de 0,5% registrada em 2025. A reportagem aponta diferenças entre os segmentos e destaca o desempenho do Minha Casa, Minha Vida nos resultados de lançamentos e vendas.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/fgv-projeta-desaceleracao-da-construcao-civil-em-2027",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Vedação ao retrocesso e a imprescindibilidade do registro imobiliário para a constituição e a execução extrajudicial da garantia fiduciária: vésperas do Tema repetitivo 1.420 do STJ",
+      "descricao": "Coluna discute o Tema 1.420 do STJ, que definirá se contratos de compra e venda com alienação fiduciária não registrados seguem a Lei 9.514/1997 ou o Código de Defesa do Consumidor em caso de rescisão. O autor sustenta que a propriedade fiduciária depende do registro e analisa os efeitos de equiparar contratos registrados e não registrados.",
+      "data_publicacao": "2026-12-17T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/470654/registro-imobiliario-e-garantia-fiduciaria-tema-1-420-do-stj",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Provimento CNJ n.º 259 já está em vigor",
+      "descricao": "O Provimento CNJ n.º 259/2026 substituiu o Provimento n.º 45/2015 e estabeleceu regras para a escrituração financeira e a fiscalização tributária de serventias extrajudiciais. A norma prevê lançamentos mensais de despesas no Livro Diário Auxiliar e a guarda dos comprovantes por pelo menos cinco anos.",
+      "data_publicacao": "2026-12-15T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/provimento-cnj-n-259-ja-esta-em-vigor",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Recomendação orienta titulares e interinos de cartórios",
+      "descricao": "Recomendação da Anoreg/BR orienta titulares e interinos a obterem inscrição no CNPJ de natureza 413-8 para fins de IBS e CBS, com obrigatoriedade a partir de janeiro de 2027. O CNPJ atual da serventia, de natureza 303-4, continua necessário e tem finalidade distinta.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.registrodeimoveis.org.br/recomendacao-orienta-titulares-e-interinos-de-cartorios",
+      "fonte": "Registro de Imóveis do Brasil"
+    },
+    {
+      "titulo": "Um contrato particular, não averbado, pode desfazer um leilão judicial?",
+      "descricao": "Artigo examina recurso no STJ sobre contratos particulares de arrendamento rural não averbados que poderiam prevalecer contra quem adquiriu o imóvel em leilão judicial. O julgamento está suspenso após pedido de vista, em meio à discussão sobre os efeitos da penhora registrada e dos contratos firmados posteriormente.",
+      "data_publicacao": "2026-12-01T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469571/um-contrato-particular-nao-averbado-pode-desfaze",
+      "fonte": "Migalhas"
+    }
+  ]
+}
