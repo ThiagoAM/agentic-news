@@ -1,82 +1,82 @@
 {
-  "data-busca": "2026-12-27T09:58:43-03:00",
+  "data-busca": "2026-12-28T10:08:31-03:00",
   "noticias": [
     {
-      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
-      "descricao": "Artigo analisa decisão do CNJ que manteve a exigência de sentença transitada em julgado para inventário extrajudicial com testamento revogado ou caduco. O texto registra que o Colégio Notarial do Brasil havia pedido mudança na regra e aponta os documentos que podem instruir o requerimento judicial.",
+      "titulo": "Moradores do Liberdade e Praia Âncora recebem 142 títulos de propriedade",
+      "descricao": "A Prefeitura de Rio das Ostras entregou 142 títulos de propriedade, sendo 66 para moradores do Liberdade e 76 para famílias da Praia Âncora. Segundo o Município, a nova etapa eleva a mais de 2 mil o total de titulações pelo programa de regularização fundiária e formaliza o registro dos imóveis.",
+      "data_publicacao": "2026-12-17T11:22:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/moradores-de-liberdade-e-praia-ancora-recebem-titulos-de-propriedade/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Primeira audiência pública debate revisão do Plano Diretor de Rio das Ostras",
+      "descricao": "A primeira audiência pública da revisão do Plano Diretor reuniu representantes do Município, da comissão técnica, da sociedade civil e moradores. O debate abordou macrozoneamento, mobilidade, habitação, saneamento e infraestrutura, com conclusão do processo prevista para fevereiro de 2027.",
+      "data_publicacao": "2026-12-16T14:23:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/primeira-audiencia-publica-debate-revisao-do-plano-diretor-de-rio-das-ostras/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Prefeitura amplia vazão de canais para prevenir alagamentos",
+      "descricao": "Em Âncora, a Prefeitura iniciou a instalação de novas galerias para dobrar a capacidade de escoamento do Canal da Rua 94 em direção ao rio Jundiá. O Município informou que a etapa seguinte prevê intervenção no Canal de Medeiros para facilitar a drenagem da região.",
+      "data_publicacao": "2026-12-16T09:47:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/prefeitura-amplia-vazao-de-canais-para-prevenir-alagamentos/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Rio das Ostras e DER-RJ iniciam reparos nas rodovias do Município",
+      "descricao": "A Prefeitura e o Governo do Estado, por meio do DER-RJ, começaram intervenções na RJ-106, com previsão de serviços também na RJ-162. O trabalho inclui manutenção da sinalização, melhorias na iluminação e reparos em pontos de erosão.",
+      "data_publicacao": "2026-12-11T12:01:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-e-der-iniciam-reparos-nas-rodovias-do-municipio/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "IVAR sobe 0,57% em novembro; aluguéis do Rio avançam 0,63%",
+      "descricao": "O Índice de Variação de Aluguéis Residenciais da FGV IBRE subiu 0,57% em novembro de 2026, levando a alta acumulada em 12 meses a 4,68%. Na cidade do Rio de Janeiro, os aluguéis aumentaram 0,63% no mês e acumularam 4,94% em 12 meses.",
+      "data_publicacao": "2026-12-07T00:00:00-03:00",
+      "url": "https://portalibre.fgv.br/ultima-divulgacao/230",
+      "fonte": "FGV IBRE"
+    },
+    {
+      "titulo": "STJ levará ao rito repetitivo regra sobre locação de curta temporada em condomínios",
+      "descricao": "O Tema 1.443 do STJ vai definir se a destinação residencial prevista na convenção de condomínio basta para impedir locações de curta temporada intermediadas por plataformas digitais. Enquanto o recurso repetitivo não for julgado, os processos sobre a matéria permanecem suspensos em todo o país.",
+      "data_publicacao": "2026-12-25T15:33:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
+      "fonte": "Consultor Jurídico"
+    },
+    {
+      "titulo": "CNJ mantém exigência judicial para inventário com testamento revogado ou caduco",
+      "descricao": "Ao examinar pedido do Colégio Notarial do Brasil, o CNJ manteve a exigência de decisão judicial transitada em julgado antes do inventário extrajudicial quando o testamento foi revogado ou caducou. O artigo também diferencia essa regra da dispensa de recolhimento prévio do ITCMD para lavrar a escritura.",
       "data_publicacao": "2026-12-23T06:31:00-03:00",
       "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
-      "fonte": "ConJur"
+      "fonte": "Consultor Jurídico"
     },
     {
-      "titulo": "Strada de Terra retorna à Concha Acústica em apresentação especial neste domingo",
-      "descricao": "A banda Strada de Terra se apresenta neste domingo, 27 de dezembro, na Concha Acústica da Praça São Pedro, como parte do evento O Verão é Nosso. A programação gratuita inclui também o show de Maré 22, que abre a tarde de apresentações.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15146",
-      "fonte": "Portal Rio das Ostras"
+      "titulo": "Sobrepartilha de bem conhecido segue em debate jurídico",
+      "descricao": "Artigo analisa entendimentos divergentes sobre a possibilidade de sobrepartilhar um bem conhecido que não entrou na escritura de inventário. O texto distingue a omissão patrimonial da intenção de sonegar e discute o que a proposta de reforma do Código Civil deixa em aberto.",
+      "data_publicacao": "2026-12-03T11:26:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "Consultor Jurídico"
     },
     {
-      "titulo": "Prefeitura conclui obra emergencial na Orla da Boca da Barra",
-      "descricao": "Rio das Ostras concluiu reparos na Orla da Boca da Barra, incluindo nova estrutura de proteção costeira e recomposição do calçadão. A prefeitura informa que já tem um projeto mais amplo de reurbanização, com previsão de início no segundo semestre de 2027.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15144",
-      "fonte": "Portal Rio das Ostras"
-    },
-    {
-      "titulo": "Conselho do FUNDEB inicia novo mandato em Rio das Ostras",
-      "descricao": "O conselho municipal de acompanhamento e controle social do FUNDEB empossou integrantes para o mandato 2027–2030. O colegiado acompanha a distribuição, a transferência e a aplicação dos recursos do fundo destinados à educação básica municipal.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.riodasostras.com.br/noticias/index.php?noticia=15139",
-      "fonte": "Portal Rio das Ostras"
-    },
-    {
-      "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
-      "descricao": "A prefeitura do Rio estima que a cidade receba 1,1 milhão de visitantes entre 23 de dezembro e 3 de janeiro, com impacto econômico projetado em R$ 4 bilhões. A programação de fim de ano inclui atrações musicais distribuídas por 13 palcos em diferentes pontos da cidade.",
-      "data_publicacao": "2026-12-22T18:47:00-03:00",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
-      "fonte": "Agência Brasil"
-    },
-    {
-      "titulo": "Escritura pública de cessão de crédito de precatório",
-      "descricao": "Cartilha técnica do CNB/CF apresenta premissas, requisitos e etapas para lavrar escritura pública de cessão de crédito de precatório conforme a Resolução CNJ nº 705/2026. A versão preliminar, datada de 22 de dezembro, inclui checklist e minuta-modelo para o procedimento notarial.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/wp-content/uploads/2026/11/Versao-digital-CNBCF-%E2%80%94-Cartilha-Cessao-de-Credito-de-Precatorio-versao-2-ajusta.pdf",
+      "titulo": "CNB/CF disponibiliza central nacional para consulta de suspeitas de fraude",
+      "descricao": "O Colégio Notarial do Brasil disponibilizou no e-Notariado uma central para que tabelionatos consultem comunicações de suspeitas de fraude ligadas ao CPF de participantes de atos. A entidade esclarece que um alerta serve como elemento de análise e não comprova fraude nem impede automaticamente a prática do ato.",
+      "data_publicacao": "2026-12-14T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
       "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Provas digitais seguem lógicas distintas nos âmbitos cível e penal",
-      "descricao": "Artigo compara os critérios de confiabilidade para provas digitais em processos cíveis e criminais. No campo cível, aponta que capturas de mensagens podem ser admitidas sem ata notarial, embora sua integridade possa ser questionada e verificada por diferentes meios.",
-      "data_publicacao": "2026-12-16T17:22:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-16/provas-digitais-seguem-logicas-distintas-nos-ambitos-civel-e-penal/",
-      "fonte": "ConJur"
+      "titulo": "Congresso Notarial Brasileiro reúne setor para debater inovação e segurança jurídica",
+      "descricao": "O primeiro dia do XXVII Congresso Notarial Brasileiro reuniu tabeliães e representantes de instituições para discutir atribuições, fé pública e modernização dos serviços. As atividades incluíram oficinas sobre usucapião, adjudicação, precatórios e alienação fiduciária, além de demonstrações de ferramentas digitais do notariado.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-reune-notarios-em-recife-e-destaca-novas-atribuicoes-e-seguranca-juridica/",
+      "fonte": "Colégio Notarial do Brasil"
     },
     {
-      "titulo": "Tema 1.348 definiu quem é imune ao ITBI, mas não quanto",
-      "descricao": "A análise discute o alcance da imunidade do ITBI após o julgamento do Tema 1.348 do STF, envolvendo imóveis integralizados ao capital social. O texto aponta que permanece controvertida a tributação de valores que excedam o capital efetivamente integralizado.",
-      "data_publicacao": "2026-12-14T19:23:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "XXVII Congresso Notarial Brasileiro encerra edição em Recife com debates sobre novas atribuições e inovação digital",
-      "descricao": "O balanço do congresso do CNB/CF reúne debates sobre a participação notarial na cessão de precatórios, regulação, mercado imobiliário e evolução do e-Notariado. Os painéis também abordaram a documentação das operações e a preservação de evidências digitais.",
+      "titulo": "Congresso Notarial Brasileiro discute precatórios, mercado imobiliário e e-Notariado",
+      "descricao": "No segundo dia do congresso, painéis trataram da atuação notarial em precatórios, da regulação dos serviços e de temas do mercado imobiliário. A programação também apresentou novidades digitais do e-Notariado e anunciou o projeto vencedor do Prêmio de Inovação Notarial 2026.",
       "data_publicacao": "2026-12-04T00:00:00-03:00",
       "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
       "fonte": "Colégio Notarial do Brasil"
-    },
-    {
-      "titulo": "Governo do Estado promove mês de shows, programação especial e outras atividades culturais no MIS Copacabana",
-      "descricao": "A Secretaria de Estado de Cultura do Rio de Janeiro divulgou a programação de dezembro do MIS Copacabana, com música, atividades para crianças, palestras e exibições audiovisuais. A agenda também previu apresentações gratuitas ao público em diferentes datas do mês.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
-      "fonte": "SECEC-RJ"
-    },
-    {
-      "titulo": "Recebíveis imobiliários na transição tributária para 2027",
-      "descricao": "Artigo explica como contratos de locação e pagamentos de venda de imóveis podem atravessar a transição de PIS/Cofins para IBS e CBS. A análise diferencia o período de origem da receita, o momento do pagamento e as obrigações fiscais associadas.",
-      "data_publicacao": "2026-12-03T19:17:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
-      "fonte": "ConJur"
     }
   ]
 }
