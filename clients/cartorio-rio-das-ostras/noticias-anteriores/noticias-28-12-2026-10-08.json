@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-28T10:08:31-03:00",
+  "noticias": [
+    {
+      "titulo": "Moradores do Liberdade e Praia Âncora recebem 142 títulos de propriedade",
+      "descricao": "A Prefeitura de Rio das Ostras entregou 142 títulos de propriedade, sendo 66 para moradores do Liberdade e 76 para famílias da Praia Âncora. Segundo o Município, a nova etapa eleva a mais de 2 mil o total de titulações pelo programa de regularização fundiária e formaliza o registro dos imóveis.",
+      "data_publicacao": "2026-12-17T11:22:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/moradores-de-liberdade-e-praia-ancora-recebem-titulos-de-propriedade/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Primeira audiência pública debate revisão do Plano Diretor de Rio das Ostras",
+      "descricao": "A primeira audiência pública da revisão do Plano Diretor reuniu representantes do Município, da comissão técnica, da sociedade civil e moradores. O debate abordou macrozoneamento, mobilidade, habitação, saneamento e infraestrutura, com conclusão do processo prevista para fevereiro de 2027.",
+      "data_publicacao": "2026-12-16T14:23:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/primeira-audiencia-publica-debate-revisao-do-plano-diretor-de-rio-das-ostras/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Prefeitura amplia vazão de canais para prevenir alagamentos",
+      "descricao": "Em Âncora, a Prefeitura iniciou a instalação de novas galerias para dobrar a capacidade de escoamento do Canal da Rua 94 em direção ao rio Jundiá. O Município informou que a etapa seguinte prevê intervenção no Canal de Medeiros para facilitar a drenagem da região.",
+      "data_publicacao": "2026-12-16T09:47:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/prefeitura-amplia-vazao-de-canais-para-prevenir-alagamentos/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Rio das Ostras e DER-RJ iniciam reparos nas rodovias do Município",
+      "descricao": "A Prefeitura e o Governo do Estado, por meio do DER-RJ, começaram intervenções na RJ-106, com previsão de serviços também na RJ-162. O trabalho inclui manutenção da sinalização, melhorias na iluminação e reparos em pontos de erosão.",
+      "data_publicacao": "2026-12-11T12:01:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-e-der-iniciam-reparos-nas-rodovias-do-municipio/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "IVAR sobe 0,57% em novembro; aluguéis do Rio avançam 0,63%",
+      "descricao": "O Índice de Variação de Aluguéis Residenciais da FGV IBRE subiu 0,57% em novembro de 2026, levando a alta acumulada em 12 meses a 4,68%. Na cidade do Rio de Janeiro, os aluguéis aumentaram 0,63% no mês e acumularam 4,94% em 12 meses.",
+      "data_publicacao": "2026-12-07T00:00:00-03:00",
+      "url": "https://portalibre.fgv.br/ultima-divulgacao/230",
+      "fonte": "FGV IBRE"
+    },
+    {
+      "titulo": "STJ levará ao rito repetitivo regra sobre locação de curta temporada em condomínios",
+      "descricao": "O Tema 1.443 do STJ vai definir se a destinação residencial prevista na convenção de condomínio basta para impedir locações de curta temporada intermediadas por plataformas digitais. Enquanto o recurso repetitivo não for julgado, os processos sobre a matéria permanecem suspensos em todo o país.",
+      "data_publicacao": "2026-12-25T15:33:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
+      "fonte": "Consultor Jurídico"
+    },
+    {
+      "titulo": "CNJ mantém exigência judicial para inventário com testamento revogado ou caduco",
+      "descricao": "Ao examinar pedido do Colégio Notarial do Brasil, o CNJ manteve a exigência de decisão judicial transitada em julgado antes do inventário extrajudicial quando o testamento foi revogado ou caducou. O artigo também diferencia essa regra da dispensa de recolhimento prévio do ITCMD para lavrar a escritura.",
+      "data_publicacao": "2026-12-23T06:31:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "fonte": "Consultor Jurídico"
+    },
+    {
+      "titulo": "Sobrepartilha de bem conhecido segue em debate jurídico",
+      "descricao": "Artigo analisa entendimentos divergentes sobre a possibilidade de sobrepartilhar um bem conhecido que não entrou na escritura de inventário. O texto distingue a omissão patrimonial da intenção de sonegar e discute o que a proposta de reforma do Código Civil deixa em aberto.",
+      "data_publicacao": "2026-12-03T11:26:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
+      "fonte": "Consultor Jurídico"
+    },
+    {
+      "titulo": "CNB/CF disponibiliza central nacional para consulta de suspeitas de fraude",
+      "descricao": "O Colégio Notarial do Brasil disponibilizou no e-Notariado uma central para que tabelionatos consultem comunicações de suspeitas de fraude ligadas ao CPF de participantes de atos. A entidade esclarece que um alerta serve como elemento de análise e não comprova fraude nem impede automaticamente a prática do ato.",
+      "data_publicacao": "2026-12-14T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Congresso Notarial Brasileiro reúne setor para debater inovação e segurança jurídica",
+      "descricao": "O primeiro dia do XXVII Congresso Notarial Brasileiro reuniu tabeliães e representantes de instituições para discutir atribuições, fé pública e modernização dos serviços. As atividades incluíram oficinas sobre usucapião, adjudicação, precatórios e alienação fiduciária, além de demonstrações de ferramentas digitais do notariado.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-reune-notarios-em-recife-e-destaca-novas-atribuicoes-e-seguranca-juridica/",
+      "fonte": "Colégio Notarial do Brasil"
+    },
+    {
+      "titulo": "Congresso Notarial Brasileiro discute precatórios, mercado imobiliário e e-Notariado",
+      "descricao": "No segundo dia do congresso, painéis trataram da atuação notarial em precatórios, da regulação dos serviços e de temas do mercado imobiliário. A programação também apresentou novidades digitais do e-Notariado e anunciou o projeto vencedor do Prêmio de Inovação Notarial 2026.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "fonte": "Colégio Notarial do Brasil"
+    }
+  ]
+}
