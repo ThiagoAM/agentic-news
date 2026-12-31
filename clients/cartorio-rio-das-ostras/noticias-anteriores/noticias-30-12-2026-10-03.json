@@ -1,0 +1,82 @@
+{
+  "data-busca": "2026-12-30T10:03:42-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio das Ostras se prepara para a virada e planeja calendário turístico de 2027",
+      "descricao": "A Prefeitura reuniu representantes do setor turístico para discutir a operação de Réveillon e o calendário de eventos de 2027. O planejamento busca movimentar a economia local também fora dos meses de alta temporada.",
+      "data_publicacao": "2026-12-28T16:44:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-se-prepara-para-a-virada-e-planeja-calendario-turistico-de-2027/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Réveillon tem serviços de capina e limpeza reforçados",
+      "descricao": "Equipes municipais programaram roçada, raspagem, capina e conservação de vias e espaços públicos em diferentes bairros. A agenda da semana inclui áreas do Centro, Costazul, Mariléa, Jardim Atlântico e Rocha Leão.",
+      "data_publicacao": "2026-12-29T13:45:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/reveillon-tem-servicos-de-rocada-capina-e-limpeza-reforcados/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Cidade tem planejamento de Saúde para fim do ano",
+      "descricao": "A Secretaria de Saúde informou que reorganizou equipes e reforçou o atendimento para o período de maior demanda no fim do ano. O plano prevê cinco bases de ambulâncias em pontos diferentes do município e mantém serviços de pronto atendimento.",
+      "data_publicacao": "2026-12-29T12:08:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/cidade-tem-planejamento-de-saude-para-fim-do-ano/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "No Rio de Janeiro, Reforma Casa Brasil chega a 8,3 mil contratos e R$ 237,6 milhões em financiamentos",
+      "descricao": "O estado do Rio registrou 8.379 contratos do programa Reforma Casa Brasil, somando R$ 237,6 milhões em crédito para melhorias habitacionais. O balanço nacional divulgado pelo governo contabilizou 191.022 contratos após um ano de funcionamento.",
+      "data_publicacao": "2026-12-03T15:09:00-03:00",
+      "url": "https://www.gov.br/secom/pt-br/assuntos/noticias-regionalizadas/reforma-casa-brasil/no-rio-de-janeiro-reforma-casa-brasil-chega-a-8-3-mil-contratos-e-r-237-6-milhoes-em-financiamentos",
+      "fonte": "Secretaria de Comunicação Social da Presidência da República"
+    },
+    {
+      "titulo": "Rio de Janeiro acumula saldo de mais de 85 mil novos postos formais de trabalho entre janeiro e outubro de 2026",
+      "descricao": "Dados do Novo Caged mostram saldo de 85.074 empregos formais no estado do Rio entre janeiro e outubro, com destaque para o setor de serviços. O balanço também aponta saldo negativo de 794 vagas em outubro, apesar do resultado acumulado positivo.",
+      "data_publicacao": "2026-12-01T13:01:00-03:00",
+      "url": "https://www.gov.br/secom/pt-br/assuntos/noticias-regionalizadas/numeros-do-novo-caged-em-2026/10/rio-de-janeiro-acumula-saldo-de-mais-de-85-mil-novos-postos-formais-de-trabalho-entre-janeiro-e-outubro-de-2026",
+      "fonte": "Secretaria de Comunicação Social da Presidência da República"
+    },
+    {
+      "titulo": "A escalada dos distratos e os limites da segurança contratual",
+      "descricao": "Artigo analisa o aumento dos distratos imobiliários e a divergência no STJ sobre limites de retenção em contratos desfeitos. Também diferencia situações atribuídas ao comprador de casos em que atraso ou irregularidades são imputados à incorporadora.",
+      "data_publicacao": "2026-12-29T07:13:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-29/a-escalada-dos-distratos-e-os-limites-da-seguranca-contratual/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Locação por curta temporada em condomínio residencial: precedente da 2ª Seção e o Tema 1.443 do STJ",
+      "descricao": "O artigo revisita o precedente do STJ sobre locações de curta temporada em condomínios residenciais e a afetação da controvérsia ao Tema 1.443. Registra que a tese repetitiva ainda aguarda julgamento e que processos sobre o tema permanecem suspensos.",
+      "data_publicacao": "2026-12-25T15:33:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Direito Imobiliário em 2026: segurança jurídica, conflitos contratuais e desafios para 2027",
+      "descricao": "Retrospectiva reúne temas contratuais e regulatórios que marcaram o mercado imobiliário em 2026, como reajustes, atrasos de obra e proteção de adquirentes. Os autores destacam a importância da transparência e da boa-fé na estruturação dos negócios.",
+      "data_publicacao": "2026-12-11T14:19:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-11/direito-imobiliario-em-2026-seguranca-juridica-conflitos-contratuais-e-os-desafios-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "XXVII Congresso Notarial Brasileiro encerra edição em Recife com debates sobre novas atribuições e inovação digital",
+      "descricao": "O segundo dia do congresso do CNB/CF abordou a atuação notarial em precatórios, proteção patrimonial, provas digitais e avanços do e-Notariado. A programação também tratou de regulação e de questões ligadas ao mercado imobiliário.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "fonte": "Colégio Notarial do Brasil (CNB/CF)"
+    },
+    {
+      "titulo": "XXVII Congresso Notarial Brasileiro reúne notários em Recife e destaca novas atribuições e segurança jurídica",
+      "descricao": "A abertura do congresso nacional do CNB/CF reuniu cerca de 600 profissionais e autoridades para debates sobre a atividade notarial. Entre os temas apresentados estavam modernização dos serviços, inovação tecnológica e novas atribuições dos tabelionatos.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-reune-notarios-em-recife-e-destaca-novas-atribuicoes-e-seguranca-juridica/",
+      "fonte": "Colégio Notarial do Brasil (CNB/CF)"
+    },
+    {
+      "titulo": "CNB/CF disponibiliza Central Nacional de Prevenção de Fraudes para reforçar segurança dos atos notariais",
+      "descricao": "O CNB/CF disponibilizou no e-Notariado uma central para consulta e comunicação de indícios de fraude ligados a atos notariais. A publicação esclarece que os alertas apoiam a análise da serventia, mas não comprovam fraude nem impedem automaticamente a prática do ato.",
+      "data_publicacao": "2026-12-14T00:00:00-03:00",
+      "url": "https://www.anoregsp.org.br/noticias/99708/cnbcf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais?filtro=1",
+      "fonte": "ANOREG/SP (fonte: CNB/CF)"
+    }
+  ]
+}
