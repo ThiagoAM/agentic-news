@@ -1,82 +1,89 @@
 {
-  "data-busca": "2026-12-31T10:11:08-03:00",
+  "data-busca": "2027-01-01T10:06:52-03:00",
   "noticias": [
     {
-      "titulo": "STJ julga fracking, modelo Airbnb e cessão de precatórios em 2027",
-      "descricao": "O STJ poderá fixar em 2027 uma tese vinculante sobre a possibilidade de aluguel de curta temporada em condomínios residenciais por plataformas como o Airbnb. O tema aparece entre os casos previstos para análise pela corte no próximo ano.",
-      "data_publicacao": "2026-12-31T08:45:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-31/stj-julga-fracking-modelo-airbnb-e-cessao-de-precatorios-em-2027/",
+      "titulo": "Rio das Ostras começa 2027 com obras para melhorar a vida da população",
+      "descricao": "A Prefeitura anunciou o início, em 4 de janeiro, de obras de urbanização, pavimentação, drenagem, calçadas e ciclovia no Âncora e no Village. O plano também prevê reforma e ampliação do Estádio Emília Rosa Guimarães.",
+      "data_publicacao": "2026-12-29T10:14:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-comeca-2027-com-obras-para-melhorar-a-vida-da-populacao/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Rio das Ostras se prepara para a virada e planeja calendário turístico de 2027",
+      "descricao": "Reunião entre a Prefeitura e representantes do turismo apresentou o planejamento da virada e propostas para o calendário de 2027. Também foram discutidos projetos de infraestrutura e ações para reduzir a sazonalidade da atividade local.",
+      "data_publicacao": "2026-12-28T16:44:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-se-prepara-para-a-virada-e-planeja-calendario-turistico-de-2027/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Sala do Empreendedor supera mil atendimentos e fortalece negócios",
+      "descricao": "O balanço dos seis primeiros meses registrou 1.089 interações, envolvendo 504 pessoas físicas e 369 pessoas jurídicas, além de 53 processos de inscrição. As dúvidas mais frequentes trataram de legislação, formalização, tributação, emissão de notas e planejamento.",
+      "data_publicacao": "2026-12-28T12:05:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/sala-do-empreendedor-supera-mil-atendimentos-e-fortalece-negocios/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Cláusula de destinação impede locação por curto período?",
+      "descricao": "Artigo reúne precedentes do STJ sobre locações de curta duração em condomínios residenciais e a controvérsia submetida ao Tema 1.443. Enquanto o repetitivo aguarda julgamento, o precedente citado exige autorização expressa na convenção, aprovada por quórum qualificado.",
+      "data_publicacao": "2026-12-25T15:33:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Município divulga plano de interdição de ruas para Réveillon",
-      "descricao": "Rio das Ostras programou bloqueios em trechos do Bosque, Centro, Boca da Barra e Costazul para organizar a circulação durante a virada. As interdições começam às 5h de 31 de dezembro e seguem até o meio-dia de 1º de janeiro.",
-      "data_publicacao": "2026-12-30T10:28:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/municipio-divulga-planejamento-de-interdicao-de-ruas-para-o-reveillon/",
+      "titulo": "SAAE realiza serviços de manutenção em Rio das Ostras",
+      "descricao": "O SAAE realizou reparos e limpeza da rede de drenagem em Nova Cidade, Enseada, Village e no Centro. As equipes também atuaram na desobstrução de caixas-ralo e poços de visita e na limpeza dos canais Serramar e Mar do Norte.",
+      "data_publicacao": "2026-12-23T15:42:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/saae-realiza-servicos-de-manutencao-em-rio-das-ostras/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Rio das Ostras abre espaços culturais neste sábado, dia 2",
-      "descricao": "O Centro Ferroviário de Cultura, a Casa de Cultura Dr. Bento Costa Júnior e o Museu de Sítio Arqueológico Sambaqui da Tarioba recebem visitantes em 2 de janeiro. A Prefeitura divulgou os horários de funcionamento de cada espaço para o primeiro sábado do ano.",
-      "data_publicacao": "2026-12-30T09:12:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-abre-espacos-culturais-neste-sabado-dia-2/",
-      "fonte": "Prefeitura de Rio das Ostras"
-    },
-    {
-      "titulo": "Réveillon: Emissário e Mirante da Baleia fechados para instalação de fogos",
-      "descricao": "A Prefeitura informou que o Píer de Costazul e o Mirante da Baleia terão interrupções temporárias de acesso para a montagem da estrutura dos fogos. O comunicado indica os horários de fechamento de cada ponto e orienta a população a respeitar os bloqueios.",
-      "data_publicacao": "2026-12-30T11:55:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/pier-de-costazul-e-mirante-da-baleia-fechados-para-instalacao-dos-fogos-do-reveillon/",
-      "fonte": "Prefeitura de Rio das Ostras"
-    },
-    {
-      "titulo": "Ocupação hoteleira no Réveillon: capital chega a 96,60% na virada e Arraial do Cabo lota hotéis",
-      "descricao": "Pesquisas do HotéisRIO e da ABIH-RJ apontaram reservas próximas da lotação na capital e ocupação entre 90% e 100% em destinos do interior fluminense. Rio das Ostras aparece no levantamento com 92% de ocupação para o período da virada.",
-      "data_publicacao": "2026-12-30T14:02:00-03:00",
-      "url": "https://www.portalviu.com.br/economia/ocupacao-hoteleira-no-reveillon-capital-9660-arraial-do-cabo-100",
-      "fonte": "Portal Viu"
-    },
-    {
-      "titulo": "Turistas no Rio: Setur-RJ projeta fim de ano recorde e 2,5 milhões de estrangeiros em 2026",
-      "descricao": "A Secretaria de Estado de Turismo estima que o Rio de Janeiro feche 2026 com cerca de 2,5 milhões de visitantes internacionais, após receber mais de 2,18 milhões entre janeiro e novembro. O balanço também aponta aumento da oferta de assentos aéreos no período de festas e atividade de cruzeiros no Píer Mauá.",
-      "data_publicacao": "2026-12-24T00:00:00-03:00",
-      "url": "https://sindhoteisrj.com.br/noticias/rio-turistas-fim-de-ano-recorde-setur-rj-2-5-milhoes-estrangeiros-2026",
-      "fonte": "HotéisRIO (fonte: Setur-RJ e TurisRio)"
-    },
-    {
-      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
-      "descricao": "O CNJ manteve a exigência de decisão judicial transitada em julgado para inventário em cartório quando o testamento foi revogado ou caducou, rejeitando pedido apresentado pelo Colégio Notarial do Brasil. O artigo explica o alcance da regra enquanto não houver mudança normativa.",
-      "data_publicacao": "2026-12-23T06:31:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+      "descricao": "A análise explica como as novas regras fiscais podem afetar contratos de locação, administradoras e a emissão de documentos fiscais a partir de 2027. O texto também aborda opções tributárias, divisão de encargos e cuidados com informações e pagamentos.",
+      "data_publicacao": "2026-12-22T13:17:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Cartilha digital orienta tabeliães sobre escritura pública de cessão de crédito de precatório",
-      "descricao": "O CNB/CF disponibilizou uma cartilha técnica atualizada conforme a Resolução CNJ 705/2026, em vigor desde 18 de dezembro. O material reúne orientações para a análise, lavratura e encaminhamento das escrituras de cessão de créditos de precatórios.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://cnbsp.org.br/2026/12/23/cartilha-digital-orienta-tabeliaes-sobre-escritura-publica-de-cessao-de-credito-de-precatorio/",
-      "fonte": "Colégio Notarial do Brasil – Seção São Paulo (fonte: CNB/CF)"
-    },
-    {
-      "titulo": "4º Enac: gabarito definitivo e resultados preliminares já estão disponíveis",
-      "descricao": "O CNJ informou que o gabarito definitivo e os resultados preliminares da quarta edição do Exame Nacional dos Cartórios podem ser consultados no portal da FGV. A homologação do resultado definitivo está prevista para 18 de janeiro de 2027.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.cnj.jus.br/4o-enac-gabarito-definitivo-e-resultados-preliminares-ja-estao-disponiveis/",
-      "fonte": "Conselho Nacional de Justiça"
+      "titulo": "Turismo do Rio brilha no exterior e puxa ocupação no interior",
+      "descricao": "O levantamento citado pela matéria aponta mais de dois milhões de visitantes internacionais no Estado entre janeiro e outubro de 2026, além de ocupação hoteleira média de 76,71% no interior durante o feriado de novembro. A reportagem também descreve ações estaduais para divulgar destinos fora da capital.",
+      "data_publicacao": "2026-12-15T00:00:00-03:00",
+      "url": "https://rjcostaverde.com.br/2026/12/15/turismo-do-rio-brilha-no-exterior-e-puxa-ocupacao-no-interior/",
+      "fonte": "RJ Costa Verde"
     },
     {
       "titulo": "CNB/CF disponibiliza Central Nacional de Prevenção de Fraudes para reforçar segurança dos atos notariais",
-      "descricao": "A ferramenta do e-Notariado permite que tabeliães consultem comunicações anteriores de suspeitas de fraude ligadas a pessoas envolvidas em atos notariais. O CNB/CF esclarece que um alerta é apenas um elemento de análise e não comprova fraude nem impede automaticamente o ato.",
+      "descricao": "O CNB/CF disponibilizou no e-Notariado uma central para consulta e registro de comunicações sobre possíveis fraudes ligadas a atos notariais. A própria ferramenta informa que um alerta não comprova fraude nem bloqueia automaticamente a prática do ato.",
       "data_publicacao": "2026-12-14T00:00:00-03:00",
       "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
       "fonte": "Colégio Notarial do Brasil – Conselho Federal"
     },
     {
-      "titulo": "Recebíveis imobiliários na transição tributária para 2027",
-      "descricao": "O artigo diferencia as regras aplicáveis a aluguéis recebidos na passagem de 2026 para 2027 e examina a convivência temporária de PIS/Cofins, CBS e IBS. Entre os pontos descritos, receitas anteriores podem permanecer sujeitas às contribuições antigas no regime de caixa, enquanto o IBS segue regra própria para pagamentos feitos em 2027.",
-      "data_publicacao": "2026-12-03T19:17:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
+      "titulo": "XXVII Congresso Notarial Brasileiro encerra edição em Recife com debates sobre novas atribuições e inovação digital",
+      "descricao": "O balanço do segundo dia do congresso reúne debates sobre precatórios, proteção patrimonial, mercado imobiliário, provas digitais, gestão e ferramentas do e-Notariado. A programação foi promovida pelo CNB/CF com participação de representantes do notariado de várias regiões.",
+      "data_publicacao": "2026-12-04T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
+      "fonte": "Colégio Notarial do Brasil – Conselho Federal"
+    },
+    {
+      "titulo": "Sobrepartilha de bem conhecido, o que a lei não diz e a reforma não resolve",
+      "descricao": "O artigo examina divergências sobre a possibilidade de sobrepartilhar bens conhecidos que ficaram fora do inventário e diferencia a omissão da intenção de apropriação. Também discute como essas leituras afetam a partilha sucessória e o registro dos bens.",
+      "data_publicacao": "2026-12-03T11:26:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
       "fonte": "ConJur"
+    },
+    {
+      "titulo": "Governo do Estado promove mês de shows e atividades culturais no MIS Copacabana",
+      "descricao": "A Secretaria estadual de Cultura abriu programação pública temporária no MIS Copacabana enquanto seguem as etapas de museografia e obras estruturais. A previsão informada para a inauguração definitiva do equipamento é maio de 2027.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
+      "fonte": "Secretaria de Estado de Cultura e Economia Criativa do Rio de Janeiro"
+    },
+    {
+      "titulo": "XXVII Congresso Notarial Brasileiro reúne notários em Recife e destaca novas atribuições e segurança jurídica",
+      "descricao": "O primeiro dia do congresso incluiu oficinas sobre usucapião, adjudicação, precatórios e alienação fiduciária, além de demonstrações de serviços digitais. A cobertura também registra a discussão nacional sobre segurança jurídica e novas atribuições notariais.",
+      "data_publicacao": "2026-12-03T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-reune-notarios-em-recife-e-destaca-novas-atribuicoes-e-seguranca-juridica/",
+      "fonte": "Colégio Notarial do Brasil – Conselho Federal"
     }
   ]
 }
