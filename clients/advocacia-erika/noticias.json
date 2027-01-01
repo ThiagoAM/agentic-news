@@ -1,81 +1,81 @@
 {
-  "data-busca": "2026-12-31T10:00:26-03:00",
+  "data-busca": "2027-01-01T10:06:52-03:00",
   "noticias": [
     {
-      "titulo": "STJ julga fracking, modelo Airbnb e cessão de precatórios em 2027",
-      "descricao": "O STJ poderá fixar em 2027 uma tese vinculante sobre a possibilidade de aluguel de curta temporada em condomínios residenciais por plataformas como o Airbnb. A matéria integra a lista de casos pendentes da corte para o próximo ano.",
-      "data_publicacao": "2026-12-31T08:45:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-31/stj-julga-fracking-modelo-airbnb-e-cessao-de-precatorios-em-2027/",
+      "titulo": "Distratos imobiliários crescem e desafiam segurança contratual",
+      "descricao": "Artigo relata a alta dos distratos imobiliários em 2026 e examina como a causa do rompimento afeta a devolução de valores. O texto também compara entendimentos do STJ sobre retenções em contratos submetidos à Lei do Distrato.",
+      "data_publicacao": "2026-12-29T00:00:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-29/a-escalada-dos-distratos-e-os-limites-da-seguranca-contratual/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "Reforma tributária em 2027: o que muda para quem possui, aluga ou vende imóveis?",
-      "descricao": "O artigo explica que o Cadastro Imobiliário Brasileiro identifica os imóveis, mas não substitui a matrícula nem transforma automaticamente o proprietário em contribuinte de IBS e CBS. Também descreve os critérios de receita e quantidade de imóveis que podem enquadrar pessoas físicas com atividade de locação.",
-      "data_publicacao": "2026-12-30T13:56:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/471342/reforma-tributaria-em-2027-o-que-muda-para-quem-possui-imoveis",
+      "titulo": "Imposto sobre herança vai subir? O ITCMD e a LC 227/26",
+      "descricao": "A análise aborda as normas gerais da LC 227/2026 para o ITCMD, incluindo progressividade e critérios de avaliação, cuja aplicação depende da legislação estadual. O texto também discute presunções relativas a transferências onerosas entre parentes.",
+      "data_publicacao": "2026-12-29T13:27:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/470178/imposto-sobre-heranca-vai-subir-o-itcmd-e-a-lc-227-26",
       "fonte": "Migalhas"
     },
     {
-      "titulo": "O ajuste fiscal pede atenção do mercado imobiliário e dos cartórios",
-      "descricao": "O texto examina o projeto que prevê retenção de Imposto de Renda sobre rendimentos de LCI, CRI e LIG e ainda aguarda sanção. O autor aponta possíveis reflexos no custo de captação e nas condições de financiamento imobiliário, além de efeitos sobre negócios que chegam aos cartórios.",
-      "data_publicacao": "2026-12-30T13:48:00-03:00",
-      "url": "https://www.migalhas.com.br/depeso/470397/o-ajuste-fiscal-pede-atencao-do-mercado-imobiliario-e-dos-cartorios",
+      "titulo": "Cláusula de destinação impede locação por curto período?",
+      "descricao": "Artigo acompanha a controvérsia sobre locações de curta duração em condomínios residenciais e o tema repetitivo em análise no STJ. Até o julgamento do Tema 1.443, o precedente citado exige autorização expressa na convenção, aprovada por quórum qualificado.",
+      "data_publicacao": "2026-12-25T15:33:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+      "descricao": "A análise discute efeitos da reforma tributária sobre contratos de locação e administradoras a partir de 2027, incluindo emissão fiscal e opções tributárias. O texto aborda a divisão contratual de encargos, a gestão documental e o tratamento dos pagamentos de aluguel.",
+      "data_publicacao": "2026-12-22T13:17:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Imunidade de ITBI alcança todo o capital integralizado, afirma juíza",
+      "descricao": "Decisão de Porto Alegre anulou guias de ITBI cobradas na integralização de capital e apontou a necessidade de comprovar excedente tributável em procedimento administrativo com contraditório. A reportagem relaciona o entendimento ao Tema 1.348 do STF e ao Tema 1.113 do STJ.",
+      "data_publicacao": "2026-12-16T08:23:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Possibilidade de lavrar escritura impede usucapião extrajudicial?",
+      "descricao": "Artigo analisa como a existência de um título lavrável se relaciona com pedidos de usucapião extrajudicial e com a justificativa prevista no Código Nacional de Normas. A análise distingue o controle do procedimento registral da verificação dos requisitos materiais da posse.",
+      "data_publicacao": "2026-12-16T18:23:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
+      "fonte": "ConJur"
+    },
+    {
+      "titulo": "Dois pesos, duas medidas: O IBS e a CBS nascem no contrato, mas o redutor de ajuste dependeria do cartório?",
+      "descricao": "O artigo interpreta a regra de transição do IBS e da CBS para imóveis detidos em 31 de dezembro de 2026 e discute se o redutor de ajuste exige registro na matrícula. A argumentação considera o fato gerador contratual e as remissões da lei aos instrumentos de aquisição.",
+      "data_publicacao": "2026-12-15T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/amp/depeso/470594/dois-pesos-duas-medidas-o-ibs-e-a-cbs-nascem-no-contrato",
       "fonte": "Migalhas"
     },
     {
-      "titulo": "Ocupação antiga de terreno não autoriza ampliar construção sobre lote vizinho",
-      "descricao": "O TJ-SP manteve a reintegração de posse de parte de um terreno após considerar comprovados o cercamento anterior e a ampliação posterior da ocupação sobre a área contígua. O acórdão registra que a antiguidade da posse de uma área não legitima sua expansão sobre imóvel vizinho possuído por terceiro.",
-      "data_publicacao": "2026-12-30T11:48:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-30/ocupacao-antiga-de-terreno-nao-autoriza-ampliar-construcao-sobre-lote-vizinho/",
+      "titulo": "A preferência na aquisição de imóveis locados: Entre a literalidade da lei e a interpretação recente dos Tribunais",
+      "descricao": "Artigo revisita o direito de preferência do locatário na venda de imóvel e distingue seus efeitos sobre adjudicação e pedidos de indenização. Também trata da publicidade registral e da prova necessária para sustentar cada medida.",
+      "data_publicacao": "2026-12-10T00:00:00-03:00",
+      "url": "https://www.migalhas.com.br/coluna/migalhas-edilicias/470149/a-preferencia-na-aquisicao-de-imoveis-locados-a-literalidade-da-lei",
+      "fonte": "Migalhas"
+    },
+    {
+      "titulo": "Ação renovatória nos contratos built to suit",
+      "descricao": "O artigo examina a aplicação da ação renovatória a contratos built to suit, em que o imóvel é construído ou reformado para atender a um usuário específico. A análise considera o investimento feito sob medida, o prazo de amortização e a distribuição contratual de riscos.",
+      "data_publicacao": "2026-12-07T10:21:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-07/acao-renovatoria-nos-contratos-built-to-suit/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "FAQ da reforma tributária examina o redutor de ajuste e o registro de imóveis",
-      "descricao": "A edição atualizada em 30 de dezembro analisa como comprovar a propriedade de imóveis para constituir o redutor de ajuste, inclusive em aquisições por contrato particular e cisões. O material afirma que a legislação consultada não define um procedimento específico e recomenda confirmação administrativa antes de concluir se o registro é dispensável ou se sua ausência elimina o redutor.",
-      "data_publicacao": "2026-12-30T00:00:00-03:00",
-      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/perguntas-e-respostas-rtc-cfc-rfb-1.pdf/#page=160",
-      "fonte": "Receita Federal / CFC / Fenacon"
+      "titulo": "A doação de bens no IBS e na CBS depois das alterações de dezembro de 2026",
+      "descricao": "O texto examina alterações nos regulamentos do IBS e da CBS sobre doações de bens, conceito de brinde e tratamento de créditos tributários pelo destinatário. A análise se baseia nas mudanças normativas publicadas em dezembro de 2026.",
+      "data_publicacao": "2026-12-07T16:09:00-03:00",
+      "url": "https://www.migalhas.com.br/depeso/469986/a-doacao-de-bens-no-ibs-e-na-cbs-depois-das-alteracoes-de-dezembro",
+      "fonte": "Migalhas"
     },
     {
-      "titulo": "Novas regras para controle financeiro e fiscalização tributária dos cartórios já estão em vigor",
-      "descricao": "O Provimento CNJ 259/2026 atualizou as regras de escrituração de receitas e despesas das serventias e revogou o Provimento 45/2015. A norma detalha comprovantes e despesas admitidas, prevê conservação documental por ao menos cinco anos e orienta a fiscalização das corregedorias sem substituir a competência da administração tributária.",
-      "data_publicacao": "2026-12-14T00:00:00-03:00",
-      "url": "https://www.cnj.jus.br/novas-regras-para-controle-financeiro-e-fiscalizacao-tributaria-dos-cartorios-ja-estao-em-vigor/",
-      "fonte": "Conselho Nacional de Justiça"
-    },
-    {
-      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
-      "descricao": "A análise trata da decisão do CNJ que manteve a exigência de decisão judicial transitada em julgado para inventário em cartório quando o testamento foi revogado ou caducou. O texto reúne os documentos e pedidos judiciais que podem ser necessários enquanto a regra permanece em vigor.",
-      "data_publicacao": "2026-12-23T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Ato Conjunto RFB/CGIBS nº 25 estabelece parâmetros para operações imobiliárias",
-      "descricao": "A norma fixa faixas percentuais para estimar o valor de mercado em locações, arrendamentos e cessões de imóveis sem preço de mercado ou por valor inferior a ele. Para locações, os intervalos mensais variam conforme o uso residencial, não residencial ou rural do imóvel.",
-      "data_publicacao": "2026-12-22T00:00:00-03:00",
-      "url": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-25-de-22-de-dezembro-de-2026-752398913",
-      "fonte": "Diário Oficial da União"
-    },
-    {
-      "titulo": "Tema 1.348 definiu quem é imune ao ITBI, mas não quanto",
-      "descricao": "O artigo analisa a imunidade do ITBI na integralização de imóveis ao capital social e a discussão ainda aberta sobre a parcela do valor protegida quando há diferença entre o valor atribuído pelos sócios e a avaliação municipal. O levantamento citado mostra decisões divergentes nos tribunais estaduais e destaca a dependência do procedimento de avaliação em cada caso.",
-      "data_publicacao": "2026-12-14T19:23:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Ata notarial: uma inovação probatória no contencioso do IPTU",
-      "descricao": "O artigo relata uma sentença de primeiro grau que considerou a ata notarial prova relevante sobre o uso do imóvel e afastou lançamentos complementares de IPTU após uma revisão cadastral remota. A própria análise ressalva que a decisão ainda pode ser recorrida e que outras disputas podem exigir prova técnica.",
-      "data_publicacao": "2026-12-11T00:00:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Tratamento de recebíveis imobiliários na transição tributária",
-      "descricao": "O texto examina o tratamento de aluguéis recebidos na passagem de 2026 para 2027 e diferencia as regras do PIS/Cofins, da CBS e do IBS. Entre os pontos descritos, a tributação de receitas de 2026 pelo regime de caixa pode continuar no recebimento, enquanto o IBS segue regra própria quando o pagamento ocorre em 2027.",
-      "data_publicacao": "2026-12-03T11:26:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
+      "titulo": "Entrega das chaves a terceiro e a sobrevivência da posse indireta",
+      "descricao": "O comentário distingue a desocupação física da restituição formal da posse ao fim de uma locação, inclusive quando as chaves são entregues a terceiros. O texto revisa precedentes sobre aceitação, consignação das chaves e encerramento da relação contratual.",
+      "data_publicacao": "2026-12-02T19:19:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-02/a-entrega-das-chaves-a-terceiro-e-a-sobrevivencia-da-posse-indireta/",
       "fonte": "ConJur"
     }
   ]
