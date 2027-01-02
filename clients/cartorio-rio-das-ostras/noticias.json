@@ -1,89 +1,89 @@
 {
-  "data-busca": "2027-01-01T10:06:52-03:00",
+  "data-busca": "2027-01-02T10:06:50-03:00",
   "noticias": [
     {
+      "titulo": "TJ-SP anula cobrança de ITBI feita antes do registro de imóvel em cartório",
+      "descricao": "A 15ª Câmara de Direito Público do TJ-SP manteve a extinção de uma execução fiscal de ITBI porque o lançamento ocorreu antes do registro da transferência imobiliária. O colegiado também elevou para 15% os honorários sucumbenciais.",
+      "data_publicacao": "2027-01-02T07:55:00-03:00",
+      "url": "https://conjur.com.br/2027-jan-02/tj-sp-anula-cobranca-de-itbi-feita-antes-do-registro-de-imovel-em-cartorio/",
+      "fonte": "ConJur"
+    },
+    {
       "titulo": "Rio das Ostras começa 2027 com obras para melhorar a vida da população",
-      "descricao": "A Prefeitura anunciou o início, em 4 de janeiro, de obras de urbanização, pavimentação, drenagem, calçadas e ciclovia no Âncora e no Village. O plano também prevê reforma e ampliação do Estádio Emília Rosa Guimarães.",
+      "descricao": "A Prefeitura informou que começará intervenções de urbanização, pavimentação e drenagem no Âncora e no Village, além de melhorias no estádio municipal. O anúncio também inclui a preparação de uma área para motorhomes na Praia do Abricó.",
       "data_publicacao": "2026-12-29T10:14:00-03:00",
       "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-comeca-2027-com-obras-para-melhorar-a-vida-da-populacao/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Rio das Ostras se prepara para a virada e planeja calendário turístico de 2027",
-      "descricao": "Reunião entre a Prefeitura e representantes do turismo apresentou o planejamento da virada e propostas para o calendário de 2027. Também foram discutidos projetos de infraestrutura e ações para reduzir a sazonalidade da atividade local.",
-      "data_publicacao": "2026-12-28T16:44:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-se-prepara-para-a-virada-e-planeja-calendario-turistico-de-2027/",
-      "fonte": "Prefeitura de Rio das Ostras"
-    },
-    {
       "titulo": "Sala do Empreendedor supera mil atendimentos e fortalece negócios",
-      "descricao": "O balanço dos seis primeiros meses registrou 1.089 interações, envolvendo 504 pessoas físicas e 369 pessoas jurídicas, além de 53 processos de inscrição. As dúvidas mais frequentes trataram de legislação, formalização, tributação, emissão de notas e planejamento.",
+      "descricao": "O balanço dos primeiros seis meses da Sala do Empreendedor contabilizou mais de mil interações, com orientações sobre legislação, formalização e desenvolvimento de negócios. A Prefeitura também aponta novas parcerias e capacitação como caminhos para ampliar o atendimento.",
       "data_publicacao": "2026-12-28T12:05:00-03:00",
       "url": "https://www.riodasostras.rj.gov.br/sala-do-empreendedor-supera-mil-atendimentos-e-fortalece-negocios/",
       "fonte": "Prefeitura de Rio das Ostras"
     },
     {
-      "titulo": "Cláusula de destinação impede locação por curto período?",
-      "descricao": "Artigo reúne precedentes do STJ sobre locações de curta duração em condomínios residenciais e a controvérsia submetida ao Tema 1.443. Enquanto o repetitivo aguarda julgamento, o precedente citado exige autorização expressa na convenção, aprovada por quórum qualificado.",
+      "titulo": "Rio das Ostras se prepara para a virada e planeja calendário turístico de 2027",
+      "descricao": "A Prefeitura reuniu representantes do setor turístico para avaliar 2026 e discutir o Réveillon e o calendário de eventos de 2027. Entre os objetivos apresentados estão reduzir a sazonalidade e ampliar a movimentação de negócios e visitantes ao longo do ano.",
+      "data_publicacao": "2026-12-28T16:44:00-03:00",
+      "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-se-prepara-para-a-virada-e-planeja-calendario-turistico-de-2027/",
+      "fonte": "Prefeitura de Rio das Ostras"
+    },
+    {
+      "titulo": "Locação por curta temporada em condomínio residencial: precedente da 2ª Seção e o Tema 1.443 do STJ",
+      "descricao": "O artigo analisa o precedente do STJ sobre locação de curta temporada em condomínios residenciais e a exigência de autorização expressa na convenção. A controvérsia também foi afetada ao Tema 1.443, ainda pendente de julgamento de mérito.",
       "data_publicacao": "2026-12-25T15:33:00-03:00",
       "url": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
       "fonte": "ConJur"
     },
     {
-      "titulo": "SAAE realiza serviços de manutenção em Rio das Ostras",
-      "descricao": "O SAAE realizou reparos e limpeza da rede de drenagem em Nova Cidade, Enseada, Village e no Centro. As equipes também atuaram na desobstrução de caixas-ralo e poços de visita e na limpeza dos canais Serramar e Mar do Norte.",
-      "data_publicacao": "2026-12-23T15:42:00-03:00",
-      "url": "https://www.riodasostras.rj.gov.br/saae-realiza-servicos-de-manutencao-em-rio-das-ostras/",
-      "fonte": "Prefeitura de Rio das Ostras"
+      "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
+      "descricao": "O artigo examina a decisão do CNJ que condiciona o inventário extrajudicial com testamento revogado ou caduco a uma decisão judicial transitada em julgado. Também discute o alcance da Resolução CNJ 695/2026 e os limites da alteração proposta para a via notarial.",
+      "data_publicacao": "2026-12-23T06:31:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/",
+      "fonte": "ConJur"
     },
     {
-      "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
-      "descricao": "A análise explica como as novas regras fiscais podem afetar contratos de locação, administradoras e a emissão de documentos fiscais a partir de 2027. O texto também aborda opções tributárias, divisão de encargos e cuidados com informações e pagamentos.",
-      "data_publicacao": "2026-12-22T13:17:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+      "titulo": "CNB/CF apresenta cartilha para escritura pública de cessão de crédito de precatório",
+      "descricao": "O Conselho Federal do Colégio Notarial do Brasil publicou uma cartilha nacional sobre a escritura pública de cessão de crédito de precatório, atualizada conforme a Resolução CNJ 705/2026. O material percorre a análise do processo, a lavratura do ato e as providências posteriores.",
+      "data_publicacao": "2026-12-22T00:00:00-03:00",
+      "url": "https://www.notariado.org.br/wp-content/uploads/2026/11/Versao-digital-CNBCF-%E2%80%94-Cartilha-Cessao-de-Credito-de-Precatorio-versao-2-ajusta.pdf#page=1",
+      "fonte": "Colégio Notarial do Brasil – Conselho Federal (CNB/CF)"
+    },
+    {
+      "titulo": "Possibilidade de lavrar escritura impede usucapião extrajudicial?",
+      "descricao": "O artigo examina quando a possibilidade de formalizar um negócio por escritura pode impedir a usucapião extrajudicial. A análise destaca a exigência de justificar o obstáculo à escrituração e compara decisões registrais e judiciais recentes.",
+      "data_publicacao": "2026-12-16T18:23:00-03:00",
+      "url": "https://conjur.com.br/2026-dez-16/possibilidade-de-lavrar-escritura-impede-usucapiao-extrajudicial/",
       "fonte": "ConJur"
+    },
+    {
+      "titulo": "DER-RJ inicia obra que vai melhorar ligação da Região Serrana com o Norte e Região dos Lagos",
+      "descricao": "O DER-RJ iniciou a pavimentação e a drenagem de quase dez quilômetros da RJ-162 entre Casimiro de Abreu e a zona rural de Macaé, além de retomar a construção da Ponte do Baião. O projeto busca melhorar a ligação entre regiões fluminenses e facilitar o transporte e o turismo.",
+      "data_publicacao": "2026-12-15T14:14:00-03:00",
+      "url": "https://www.der.rj.gov.br/detalhe_noticia.asp?ident=1059",
+      "fonte": "DER-RJ"
     },
     {
       "titulo": "Turismo do Rio brilha no exterior e puxa ocupação no interior",
-      "descricao": "O levantamento citado pela matéria aponta mais de dois milhões de visitantes internacionais no Estado entre janeiro e outubro de 2026, além de ocupação hoteleira média de 76,71% no interior durante o feriado de novembro. A reportagem também descreve ações estaduais para divulgar destinos fora da capital.",
+      "descricao": "A reportagem relaciona premiações internacionais da capital ao crescimento de visitantes e à movimentação turística no interior fluminense. Também informa que o estado superou dois milhões de turistas estrangeiros entre janeiro e outubro de 2026 e registra ocupação hoteleira elevada em destinos do interior.",
       "data_publicacao": "2026-12-15T00:00:00-03:00",
-      "url": "https://rjcostaverde.com.br/2026/12/15/turismo-do-rio-brilha-no-exterior-e-puxa-ocupacao-no-interior/",
-      "fonte": "RJ Costa Verde"
+      "url": "https://errejotanoticias.com.br/turismo-do-rio-brilha-no-exterior-e-puxa-ocupacao-no-interior26/",
+      "fonte": "ErreJota Notícias"
     },
     {
       "titulo": "CNB/CF disponibiliza Central Nacional de Prevenção de Fraudes para reforçar segurança dos atos notariais",
-      "descricao": "O CNB/CF disponibilizou no e-Notariado uma central para consulta e registro de comunicações sobre possíveis fraudes ligadas a atos notariais. A própria ferramenta informa que um alerta não comprova fraude nem bloqueia automaticamente a prática do ato.",
+      "descricao": "A Central ligada ao e-Notariado permite que tabeliães consultem ocorrências de suspeita relacionadas ao CPF de pessoas envolvidas em atos notariais e comuniquem novos indícios. O CNB/CF esclarece que um alerta oferece contexto para análise e não comprova fraude nem impede automaticamente o ato.",
       "data_publicacao": "2026-12-14T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
-      "fonte": "Colégio Notarial do Brasil – Conselho Federal"
+      "url": "https://www.anoreg.org.br/site/cnb-cf-disponibiliza-central-nacional-de-prevencao-de-fraudes-para-reforcar-seguranca-dos-atos-notariais/",
+      "fonte": "CNB/CF (via ANOREG/BR)"
     },
     {
-      "titulo": "XXVII Congresso Notarial Brasileiro encerra edição em Recife com debates sobre novas atribuições e inovação digital",
-      "descricao": "O balanço do segundo dia do congresso reúne debates sobre precatórios, proteção patrimonial, mercado imobiliário, provas digitais, gestão e ferramentas do e-Notariado. A programação foi promovida pelo CNB/CF com participação de representantes do notariado de várias regiões.",
+      "titulo": "XXVII Congresso Notarial Brasileiro encerra edição com debates sobre novas atribuições e inovação digital",
+      "descricao": "O encontro nacional reuniu notários, especialistas e autoridades para discutir a atuação em precatórios, o mercado imobiliário, a preservação de provas digitais e atualizações do e-Notariado. A programação também abordou regulação e práticas de gestão para os tabelionatos.",
       "data_publicacao": "2026-12-04T00:00:00-03:00",
       "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-encerra-edicao-em-recife-com-debates-sobre-novas-atribuicoes-e-inovacao-digital/",
-      "fonte": "Colégio Notarial do Brasil – Conselho Federal"
-    },
-    {
-      "titulo": "Sobrepartilha de bem conhecido, o que a lei não diz e a reforma não resolve",
-      "descricao": "O artigo examina divergências sobre a possibilidade de sobrepartilhar bens conhecidos que ficaram fora do inventário e diferencia a omissão da intenção de apropriação. Também discute como essas leituras afetam a partilha sucessória e o registro dos bens.",
-      "data_publicacao": "2026-12-03T11:26:00-03:00",
-      "url": "https://conjur.com.br/2026-dez-03/sobrepartilha-de-bem-conhecido-o-que-a-lei-nao-diz-e-a-reforma-nao-resolve/",
-      "fonte": "ConJur"
-    },
-    {
-      "titulo": "Governo do Estado promove mês de shows e atividades culturais no MIS Copacabana",
-      "descricao": "A Secretaria estadual de Cultura abriu programação pública temporária no MIS Copacabana enquanto seguem as etapas de museografia e obras estruturais. A previsão informada para a inauguração definitiva do equipamento é maio de 2027.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
-      "fonte": "Secretaria de Estado de Cultura e Economia Criativa do Rio de Janeiro"
-    },
-    {
-      "titulo": "XXVII Congresso Notarial Brasileiro reúne notários em Recife e destaca novas atribuições e segurança jurídica",
-      "descricao": "O primeiro dia do congresso incluiu oficinas sobre usucapião, adjudicação, precatórios e alienação fiduciária, além de demonstrações de serviços digitais. A cobertura também registra a discussão nacional sobre segurança jurídica e novas atribuições notariais.",
-      "data_publicacao": "2026-12-03T00:00:00-03:00",
-      "url": "https://www.notariado.org.br/xxvii-congresso-notarial-brasileiro-reune-notarios-em-recife-e-destaca-novas-atribuicoes-e-seguranca-juridica/",
-      "fonte": "Colégio Notarial do Brasil – Conselho Federal"
+      "fonte": "Colégio Notarial do Brasil – Conselho Federal (CNB/CF)"
     }
   ]
 }
